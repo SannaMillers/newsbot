@@ -1,6 +1,6 @@
-# Rechtslage 28.11.2026 14:12
+# Rechtslage 29.11.2026 14:15
 
-138 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
+117 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
 
 ---
 
@@ -18,12 +18,33 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32025R0040R(08)
 
 https://dserver.bundestag.de/btd/21/094/2109447.pdf
 
-### Bundestag beschließt neue Steuern und Entlastungen – die Rechnung für Millionen Deutsche - Frankfurter Rundschau
+### Kommt die Steuerreform zum 1. Januar? Nicht beschlossen, Union will Kindergeld und Reichensteuer trennen - Nacionale
+*GN Novelle Reform - 29.11. 09:56*
+
+Kommt die Steuerreform zum 1. Januar? Nicht beschlossen, Union will Kindergeld und Reichensteuer trennen Nacionale
+
+https://news.google.com/rss/articles/CBMitgFBVV95cUxQem5LWVl5NU44eHptUUVodHBreEQ5eUhXUC1zeWFmWi1hN2lYZGRjUmtOMk1Uc1FUREZvZUxSWDlycWtzcFBBZkhQODEwWFQtSUx4ZFRoMEVzR1VSUnNOMEt1cXJlc2h4b0NfMVQwcDVpZ0c5c2lYUGF3WDJuUVBkbDdqUjF2X0FEc0Nfa2VxVkpXMUltemJ6em1pVVRDc1JYckp5TXlQWFFMTV9SWkhZa2taQ3pMdw?oc=5
+
+### Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt - Ledger
+*GN Steuer und Arbeit - 29.11. 09:16*
+
+Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt Ledger
+
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSVkyeUF1c294V1duaUtlN3dnaDMtdGIxMVRmcFJ3cDI3NlZILUZSajhicG43Z0hwdmZZWm5EX2VGT0tmaENDd3ZaNldlVW1Gb2VWYWNrcVV5OFk0?oc=5
+
+### Bundestag beschließt neue Steuern – was für Millionen Deutsche jetzt teurer wird - Merkur
 *GN Steuer und Arbeit - 28.11. 06:59*
 
-Bundestag beschließt neue Steuern und Entlastungen – die Rechnung für Millionen Deutsche Frankfurter Rundschau
+Bundestag beschließt neue Steuern – was für Millionen Deutsche jetzt teurer wird Merkur
 
-https://news.google.com/rss/articles/CBMitAFBVV95cUxPNjl3SDMzbzA0OXpXUW5fdVduWXBkYnhGMmh4YjcxSndDTkxSbGpUV0tXMlZFaG9oNjZqQlI4QVc3T1lkLVJCMGRWbVNNTFp1T1p0dmNoN0d3SzdXWVhzV21DUC1fYWZHV2xHSndDVUdxRjB1Y2s5M2pPNUJKdDlVb0VyWXF5elp4cDdOYldSNThWZUZFY3dwci1fTDdleXF4clN5M0RSU0ptUWotdElJeFNINkM?oc=5
+https://news.google.com/rss/articles/CBMiugFBVV95cUxQYm5QcEk4UkZybnZLY2RMV2Z5ekYwbmcxdDVkSU9XQ1Rhb3c4b3NKQjBodU5fckIwOWc3YXZwUld6SF9USENLdUNuaU1zOWpRMUZZR2gtWTM5d3RJa0pYdERZaE5JVFdRTEh1UkdrMGF5RVBqaWl3bTZ3ajlXT2s4UUZVQWI2OXFGSHpWSXQ5N0hIdnQzb0xzWDgySzF4TWptY3Zlejd0NGxuVm80bnFjcjhxbVVFaHd6YkE?oc=5
+
+### Durchbruch bei der „Rente mit 63“? Das steht in Schweitzers Reform-Plan - Hamburger Abendblatt
+*GN Novelle Reform - 27.11. 18:25*
+
+Durchbruch bei der „Rente mit 63“? Das steht in Schweitzers Reform-Plan Hamburger Abendblatt
+
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXl2UDl0eEQ4aFo5N19MVmM1bzNDd21RcndtYVVNRG9BcU1WemliMmw1QUlBaWpMYlBFSUZNYUI0UHgyNzFNX3ZrSWtxcE4xUTY5ZnZuTUpMNThiUl80R3hOSGNPQzZyTTJpZVdmaUQ3RHJsRnZKX0NmaUhWZ1JpbmNUTVU4dVlsVkEzSzhTYjRXcFE0bF84V2dKdGpYU1NnMm8zem4tYmFUS29QLXVTT1lnVE1DbU5DUDhLdS0xSFJGUWw0NkQyRA?oc=5
 
 ### Durchbruch beim Rentenstreit? Arbeitsminister legt Reform-Plan vor, Rente mit 63 soll bleiben - Berliner Zeitung
 *GN Novelle Reform - 27.11. 18:16*
@@ -32,15 +53,8 @@ Durchbruch beim Rentenstreit? Arbeitsminister legt Reform-Plan vor, Rente mit 63
 
 https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2VoVkdtbldaRS0yaWt2U004UGZjRG5Sanh0Nlh1M3I0ejJ2X1FhQ1l6d3p0bjhuWllJTE95UHZBY1RDbld4a0tHbUs1OENfLXJjV0ZMNUptaXFaSlc1a05OLVlkakhSMmJqSEJfUVdHcFBHcFJlUXIwV19KNUtHSHZjYWx5QW9VV1RLeVh5N3YyckU1b000NmZyOUFDTXNwMlg3ZDA3T2NRV3lZQWdsM0VNNWpkWUU?oc=5
 
-### Grundsicherung: Bundestag beschließt Nullrunde bis Mitte 2028 – warum sich der Januar-Bescheid trotzdem ändern kann - Gegen Hartz IV
-*GN Bundestag Gesetz - 27.11. 16:31*
-
-Grundsicherung: Bundestag beschließt Nullrunde bis Mitte 2028 – warum sich der Januar-Bescheid trotzdem ändern kann Gegen Hartz IV
-
-https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOFVlakpnM19jQUhIdzl0WHJ5bm5ZX25oOEZzUkdhTGNXUnAxWVZvUGNlbFphZEtvdzhRaFpGcHF5S3NQNk4wRDRLQUpJRGRRS3N6TzFabVEwV0Q5ZUJ2eElMak1mQ0VXRDdyZk5SRGpDQUtmSGdLZi1VUC1hTmxsU3FVNFViNGh3TGNBNXp3bHREZEU5RGpYMEdBZk9wSGdydURpNEM5Q3hHZ2xXckhpd3FUMlNoTEt6UktzQWd6NXlFMGZpRmk1YWZRMnVxSlBndjlta0FUOG5pdDlrZVdn?oc=5
-
 ### Steuern - Bundestag beschließt Senkung der Stromsteuer und die Zuckersteuer - UNTERNEHMEN-HEUTE.de
-*GN Bundestag Gesetz - 27.11. 14:12*
+*GN Steuer und Arbeit - 27.11. 14:12*
 
 Steuern - Bundestag beschließt Senkung der Stromsteuer und die Zuckersteuer UNTERNEHMEN-HEUTE.de
 
@@ -68,30 +82,32 @@ Mammut-Etat im Bundestag: Koalitionszwist über Steuerreform überschattet Haush
 https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnlPMFIxcGNYallyX19nelVzM1diUm13aW04dHFRMkhGY2l3VzNKUlJJY2JzTXZ4ZDNNc1Z6djdqbkhTVDdpWjlrSXJ0RWQ5ZnNET0Y3Zi1jbE9lNmN1b2FZbDJtU2lzMmlnVjduYkNZeEdCbGtVUnFsUlpZeGhqeFg3ZUkyc2QtZ3g1Ymlael82elQ0UkpXbXpSWjc5b0FGcXJBUk82RGN4OEhxZm9OMQ?oc=5
 
 ### Haushalt 2027: Abstimmung im Bundestag – welche neuen Steuern und Entlastungen sollen kommen? - Lausitzer Rundschau
-*GN Steuer und Arbeit - 27.11. 07:04*
+*GN Novelle Reform - 27.11. 07:04*
 
 Haushalt 2027: Abstimmung im Bundestag – welche neuen Steuern und Entlastungen sollen kommen? Lausitzer Rundschau
 
 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRk5oMVJWbGR5NWpIT0w3VkMtOWRmWWx3ejJQUzh1WkRfQUZic0I1Q2JWUnIzbVA1QjFSLVo3QldMeDkzVW9NWnRwLXluVmU2WUVlN0dVdzhYWHNpRXI0WTh2aVRyTmhHOVVMN0k5b2M2ZEVVQVJROEQyT0ZQWEN1Umo4SERGZ0dLbk94MlVWdzI5U2FkQjZVakFIYl9teUNrWFZJM21xUmc3VXRaMDdEemRHUzJMeU9xekxyRXNDNmVQR0NmNmpWcWxuNXBzWGluQTcxVC05dm5xRktacjc0ZXdR?oc=5
 
-### Bis zu vier Jahre ohne Festvertrag: Bundeskabinett beschließt umstrittene Arbeitsrechts-Reform - Merkur
-*GN Steuer und Arbeit - 26.11. 10:33*
+### Rente mit 63: Union legt „Respekt-Rente“ vor, SPD nennt sie „nicht hinnehmbar“ – wie viel Reform ist vor dem Kabinett im Dezember noch drin? - AktienCheck.de
+*GN Novelle Reform - 27.11. 06:20*
 
-Bis zu vier Jahre ohne Festvertrag: Bundeskabinett beschließt umstrittene Arbeitsrechts-Reform Merkur
+Rente mit 63: Union legt „Respekt-Rente“ vor, SPD nennt sie „nicht hinnehmbar“ – wie viel Reform ist vor dem Kabinett im Dezember noch drin? AktienCheck.de
 
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1M3YTJNcGxrTzVGemhmSEhFTDVzeHpSN3pVRzAwMm83cXFKaE15SlZEMzlFdElmZDlJQ1RFSjAxOS1kQUtzZEpudUVFUlhkT1RvWU5zWWFUb3lSbnFyQ1d5SHJDVWc1Vk00WVlNNVExSHp2ODRNeGpEVi0wUVhuS1A2TEU4bzV6bmxFOUhoZi1JcTBxVmVWRXB3X09tMWJRQ0FqWldWV1VZS2s?oc=5
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2hTWHBjRENGMTVaSEp0OFZFa0pvNGxERnR2ZTlnN2Rjcm93RmlQb0ZITmJNRmJad2p3WlphZ2ZBMHNmZW54Z1Y5Qy1mMkNvdjZZT3g3ejVlN2hUZzVHMTMweVJ3Z2dVcUhjRXFoaWxsU1lVQURWTFMwdWZuaFFWZWVKMzZaM2dvdGNENElzb2JCNC1GVHFrajRSV1hPSnNQQzFST2ZVT2lzaDA?oc=5
 
-### Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt - Ledger
-*GN Steuer und Arbeit - 25.11. 20:25*
+### Führerschein-Reform: Wieso Fahrstunden mit den Eltern umstritten sind - ka-news
+*GN Novelle Reform - 29.11. 04:46*
 
-Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt Ledger
+Führerschein-Reform: Wieso Fahrstunden mit den Eltern umstritten sind ka-news
 
-https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSVkyeUF1c294V1duaUtlN3dnaDMtdGIxMVRmcFJ3cDI3NlZILUZSajhicG43Z0hwdmZZWm5EX2VGT0tmaENDd3ZaNldlVW1Gb2VWYWNrcVV5OFk0?oc=5
+https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1hmQlRCMGpGdjJURks0el9MVVBXX2t3ZURSQlkxRWVxdFlBQkVBTFQ4S0R0NWoydXNncDBGOU51M0JwTmE0a19wR21uNlk4NTVPZExqMlBEb2FhVW1JOFFVQ0xOZl9KYzVVQmNOOW5SaTR2YlpXVldibjB6cG9Sak5uNW01UklaWkJvcmlwMUp1T0p5b0dxdmwtV0ZHdHFfVi1NMTlfSzVMYUdEUFc4?oc=5
 
-### 21/9411: Beschlussempfehlung und Bericht zu dem Antrag der Abgeordneten Peter Felser, Stephan Protschka, Danny Meiners, weiterer Abgeordneter und der Fraktion der AfD - Drucksache 21/8559 - Forstliche GAK-Förderung zukunftsfähig aufstellen und weiterentwickeln - Finanzierung des Förderbereichs Forsten dauerhaft und ausschließlich im Haushalt des für Landwirtschaft zuständigen Bundesministeriums verankern (PDF)
-*BT Drucksachen - 25.11. 11:00*
+### Führerschein-Reform: Was sich bald bei Prüfungen und Fahrstunden ändern soll - ka-news
+*GN Novelle Reform - 29.11. 04:22*
 
-https://dserver.bundestag.de/btd/21/094/2109411.pdf
+Führerschein-Reform: Was sich bald bei Prüfungen und Fahrstunden ändern soll ka-news
+
+https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlVUZHdrbVBKVjllRTNpcjhpLXEyLWEyNlRsMklmazJoSm9rNFE4QW1IM3E3Qnd6c3VHT2FmY200d2tpQmFHWDZmc2I2bWh4X1Blckl0T1ZTNzBOTzh1RDY3RGhyX0QxZFB0dnQ2Z0RDWmhhNVZRdk1wY2xwbXU0VnlWNURFaVJUN0ZWZDJFUDZTQ0Y2Yks0MjJqTnZqZGxtSlJoWkVlZXNUYVRBUldWWTgxSm1HLUJ3XzVYdVJlM1ZhTzMxY09rZFlpMmZ4Mm9ic2I0?oc=5
 
 ### Pflegereform: Warum der Bundesrat Handschuhe und Desinfektionsmittel weiter gesondert finanzieren will - DerWesten
 *GN Bundestag Gesetz - 28.11. 07:58*
@@ -128,12 +144,12 @@ Zuckersteuer beschlossen: »Zeitenwende in der Ernährungspolitik« Gütsel
 
 https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWE9PNTRrY0Q4ZTN1YWNLaS1SZ2tWY1Z5WnpZYnIwLVNZam1VUzE5MlpETFV4TWYzemNhM2U2R1RqY09DamZwRlJId1FMVUwyZ2czcDRMclI4LXM5MUV0SmI5OTc4M25jTkRDVHJ4ZWttb0s1ZEdpd0EyaFNCVTFFNi15amx0cmpuMGttNC1BaXgwX2pWazdBQXFDMGZmcENWNzc1TkdDcUI?oc=5
 
-### § 33 Grundbuchrecht / 1. Gesetzliches Rangverhältnis - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 27.11. 18:58*
+### Gesetzesradar öffentlicher Dienst / 3.9 Grundfreibetrag 2025 und 2026 - Haufe. Intelligenz, die bewegt.
+*GN Recht Fachpresse - 28.11. 01:48*
 
-§ 33 Grundbuchrecht / 1. Gesetzliches Rangverhältnis Haufe. Intelligenz, die bewegt.
+Gesetzesradar öffentlicher Dienst / 3.9 Grundfreibetrag 2025 und 2026 Haufe. Intelligenz, die bewegt.
 
-https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXZFZjhRSnR3dWh3QWU1aGJXaDZ0WjhqeC1WUjNocm5FbllYSUNyV1ZMa1ZXckZFUUczLWhCY0R5bnBLUUpIbnhzV0Z3aGlOVHJPMW9VUVh1Y1VLV19IaWZLZmxrX2I5ZUVFcnIzQkhmVmJMc3JDUjU3MnVpRFVhVFhHWUZINkJBLWNrRy1wXzA1bzBnTlNxenRfU2I?oc=5
+https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2tNSWhWc3gyUkhBajVXZ2UwaEtndHFxdVNQdi1CdGJsemRBMEVhbWlITENLR0UzTENHVmlrUHRVUEZiSjMteHNPbVJ6TDVQZ3A5bGRNQmJNbWE0RUZnLW5WWW5PM3JPVmp2b0htbnVIS1ViR3BJeE9ieEdnZWE2cXktaGpHLXJPTFNfLV9DMTVDeHl1LWJJRFcwRjJYZk1uNDdDZzVhM2ZfUlVZbGdFSFJaRVlQUQ?oc=5
 
 ### Rekordhaushalt und Rekordschulden: Bundestag beschließt Etat 2027 - ZDFheute
 *GN Bundestag Gesetz - 27.11. 16:23*
@@ -148,13 +164,6 @@ https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEV5MWEtZUhuSXpZZ0ozSWdHRU1
 Bundestag beschließt Etat 2027 - neuer Streit um Einkommensteuerreform STERN.de
 
 https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGRlWVNHX2tTalljb0hTT3poNHFscy1pOERWX3QyZUZOaUlQeEpZWDBYamdMRmpWRWVJTzlwVkJTdnNSRno4dl9yMzN4MXQtcUw4WEM3Q3hVdHY5QWhVei1pU01sVWlxb2plNE1oR3hJQmxtakpudm9FNjFyaG1oVDkwS1FRYW5IUm14VFhPNi0tNDRZVmVQZDBkT2hrOFZLQTI5eG5ad215cnFYeWFGVQ?oc=5
-
-### ÜBERSICHT - Bundestag beschließt Etat 2027 - neuer Streit um Einkommensteuerreform - UNTERNEHMEN-HEUTE.de
-*GN Steuer und Arbeit - 27.11. 15:15*
-
-ÜBERSICHT - Bundestag beschließt Etat 2027 - neuer Streit um Einkommensteuerreform UNTERNEHMEN-HEUTE.de
-
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mQV93QjIzeGhSR09PSThfVlplTk9UTFE5WUl3dUZYeEZIMk9hQlpGU25VYlhpX0M4S0RNR2FwQUlZanVtNnlIMXdjWThLX3RjWU95NzhqZ2d1enNzNElMTUpB?oc=5
 
 ### Haushalt 2027: Bundestag beschließt Haushalt für 2027 - DIE ZEIT
 *GN Bundestag Gesetz - 27.11. 15:01*
@@ -233,13 +242,6 @@ Budget von mehr als 500 Milliarden - Bundestag stimmt über den Haushalt 2027 ab
 
 https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZXM3NHpzLVEydnF6Mjl0c3V3ZVpncXVUbS1iVHIwdGJlNkNLWXZlcXhQZG90UDMyYVB6X3FhSWJTZ2hxVmxhTjhzSGNNamttci0yRG96dDhTdnM1RW1CWDg5dmNsTG0zMUo2Tk9WR0NFcTJWaW1uQWQ1MUduQnQ5TzJWOVBROHRuWVNF?oc=5
 
-### Termine - Bundesratspräsident Hendrik Wüst reist nach Paris - Bundesrat
-*GN Bundesrat - 27.11. 13:33*
-
-Termine - Bundesratspräsident Hendrik Wüst reist nach Paris Bundesrat
-
-https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXZuMWI5REtoa1VGVldyaWxlNGVJamltMThiRlNjS24wSTE1dDI4UHpPUmJfaGNnRjYtWVNuOW1HcVNod2pJaDZERVM1QjB2RkFLYUprbHBNNTIxdngxcDNya3g1eTFKNFFjc3FISXFCeVZ3Ym8yaUFJSGpGY2JKcUhfX1M4SE1Sa0VVUmI1eEFhZw?oc=5
-
 ### Bundestag beschließt Ausgaben von 555,94 Milliarden Euro für 2027
 *BT Aktuelle Themen - 27.11. 11:40*
 
@@ -254,19 +256,19 @@ Ohne Aussprache hat der Bundestag am Freitag, 27. November 2026, in zweiter Bera
 
 https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-zweite-lesung-1232354
 
+### Bundestag stimmt über Haushalt ab - aber nicht nur - Aachener Zeitung
+*GN Steuer und Arbeit - 27.11. 09:36*
+
+Bundestag stimmt über Haushalt ab - aber nicht nur Aachener Zeitung
+
+https://news.google.com/rss/articles/CBMipwFBVV95cUxPblhlTDE0T09IeUl2bXV2Y3I3NURsNjRaemdNMkpSY2JMODRoS2NmM2sxZ3dzd3V1Wl9CQTdUSHhtTGhYYk5pbTc1VWVUQVJyU2VVWFV1QnpfYW9Gbmowa2l3bUdoVG9SWWNLU2FaZVJidFpHMUhaTWVERVl6dElRX05QVTVPSngtRDU5amtTaVBadlc5a1c0TEJ2QWZYb1ZsUnV6U0x0SQ?oc=5
+
 ### Pflegereform 2027: Wann wird entschieden? Welche Termine jetzt wichtig sind und wann die nächste Reform kommt - Allgäuer Zeitung
 *GN Novelle Reform - 27.11. 05:12*
 
 Pflegereform 2027: Wann wird entschieden? Welche Termine jetzt wichtig sind und wann die nächste Reform kommt Allgäuer Zeitung
 
 https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclRPOWtLZmpMN0Rlamw0bFZHTFFHUmdYSzJOOGtjOHRtTEpyVVBucDdvRWQxc3g2T3BDTEdQcDQ1WFpJaDJUUHJCTE9fWFd2RGhjek5qOEY3V0ZhT2lYQVZKaE1QY0xieDEtQXpNV3FaZVlGRWY1LTJDa1lxOUt4eFM0RGtja0dRUnMtRF9EeEloNVhlS2RUTkJzbERkLUNGVWI4TnctN2s1QWIwbmxjTnFQeUlfTXNoMkgwS1pJWFY?oc=5
-
-### Führerschein-Reform: Was sich bald bei Prüfungen und Fahrstunden ändern soll - ka-news
-*GN Novelle Reform - 27.11. 04:22*
-
-Führerschein-Reform: Was sich bald bei Prüfungen und Fahrstunden ändern soll ka-news
-
-https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSTNxSHU5ZXMwYW52Vm9lVzlFWWJNa0J5Zms4b3ZrdWl6dmVNYjNjd1VGbzZ3LVgxUE1CbmIyQVlHdXUwS2NlMU9FUm15MTFDc1AxMXhBc1o4VEpFMW1ta0EzTHhESFRuTUxUX1pjTFRLb3JpWVVWbG93T09kZ1I4cHRTZDhvdTg4Rk1BMFdiNlI2S29kdWRUM29SeUROS2EwSEdWZVBfRHRxNmkxWnY4QWFSY0JGY1NaUm1RMEVhUkhxYWVSaHlkZ2IxS2lIdzk5VkZz?oc=5
 
 ### Würzburg: Waffenverbot am Hauptbahnhof tritt in Kraft - Radio Gong Würzburg
 *GN tritt in Kraft - 27.11. 04:20*
@@ -275,26 +277,12 @@ Würzburg: Waffenverbot am Hauptbahnhof tritt in Kraft Radio Gong Würzburg
 
 https://news.google.com/rss/articles/CBMikAFBVV95cUxOMGZqTUxSZWJNWGtXRkZMckxpRXZxUzA2SjlXNUN5cEFLYk9KSG9FNTFqOGlHaVJPR2ltSTk0VVAyVG9KTjcyRHN4YVZnVmV1Q2h5eGNCdkpEQ2tWaTA3cGVESnhHb2FOMkdfbDNWWFFlWFNTY0M1djRUVVByenVfSm5pTldPSklWTHBFUUFqamY?oc=5
 
-### Gesetzesradar öffentlicher Dienst / 1.5 Betriebliche Mitbestimmung - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 27.11. 02:48*
-
-Gesetzesradar öffentlicher Dienst / 1.5 Betriebliche Mitbestimmung Haufe. Intelligenz, die bewegt.
-
-https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEcxbmItRjZ3dnNBNGhIRTRERFFIVHVRTmhCeXdzNm9oV2plLTV2cnF2X0hiNTBXZFVmME9pSmF2VS00RlF5SkF6YWppMFloLUw3cWtxYjMxTzQ2V0dUTEhuZldyeVVLU0h2cldrcUJLTjJwTHF0a0hsa2RWalRabDlES2VaWnZ2SXJyWG41T2FYVFBVQ01PRFlyUTNYVVRpc3AtUU40SUFwUUQ3dEYtenV3?oc=5
-
 ### Pflegeversicherung: „Schwarz-Rot darf die Reform nicht im Hauruckverfahren durchs Parlament peitsche - AerzteZeitung.de
-*GN Bundestag Gesetz - 26.11. 19:00*
+*GN Novelle Reform - 26.11. 19:00*
 
 Pflegeversicherung: „Schwarz-Rot darf die Reform nicht im Hauruckverfahren durchs Parlament peitsche AerzteZeitung.de
 
 https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNDRXQ0VaUVNSbzYwek9HVm9DLXZBUHRDZFBHMzF4azhfMGktSVpoU1lqeHQ2cVBGRlA0ejNBRGplYU91U3ZCOVNnOXQxM1RIY3BLRmhJRVBmWWI3SVhMVjNzY1o5LTlMSmZUMmI5ZkE0Q1Z3NGs5NU1PaHc2dnNsS3hrb0ZTWGZwOEpMOUt6Um1ZRGRyZUI5U01IdWh3TmRUNXBNcW41NmN6NW1jOWpiRzFKM2JqZHdHZ08yUTNKMlloQnRQMWQ5YnJybGRsRHp6WFZPS0p6dHRnM3UxbGl1WA?oc=5
-
-### Gesetz zur Weiterentwicklung der Grunderwerbsteuer - Verlag CH Beck GmbH & Co. KG
-*GN Recht Fachpresse - 26.11. 17:27*
-
-Gesetz zur Weiterentwicklung der Grunderwerbsteuer Verlag CH Beck GmbH & Co. KG
-
-https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVlMUElPTGtVWFBKcnE1SUtMUUJIQWhBMGtyQWNGLXpEQ0RfalpYVHpJYzF2aE5LbS16TjhNR09TMzdRT05TSzdZeXdlSjE1WmdtNno4MEZJcW03eFRKdWxPMnA2c0xIaU5yQk9UaTdtNURaNFl1VDlBS2lvZGViUWJxMlYtbTlDd2JGZXBZSENVR0U3bXI1cDUwc3BhSkdjVVYwTllQZm5wdw?oc=5
 
 ### Pflegeneuordnungsgesetz: Bundesrat warnt vor Schwächung der Alltagsunterstützung - EU-Schwerbehinderung
 *GN Bundestag Gesetz - 26.11. 15:50*
@@ -302,13 +290,6 @@ https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVlMUElPTGtVWFBKcnE1SUtMUUJ
 Pflegeneuordnungsgesetz: Bundesrat warnt vor Schwächung der Alltagsunterstützung EU-Schwerbehinderung
 
 https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU2d4VjRzME1jS1J4LVlVb0l0N3Y1cHVFZmpINmxjdzQ4Q0xBS1REU21yeUlyb0JHNnMwYWpLUU5ZVzFKU2JBQkpjSHRwWW5nSU9XOXVIYnE5aUJzblIyMEpNVEpkOXVjblhqN0ZvaWVfZjNBcmFiSUl2YUJ4NUdpcERsTnJYQzNUbFhFNktIOWpFQVpFVjdlRWhxZ1BYVldEUV9qYTQxYk0zNDhKNFJkNWxRSzk2ZE9yaTBUUmN0dEpsWTdGNGg5anlBeTNLY1NmdWphT1NGaU1PWmZERjlv?oc=5
-
-### EU-Parlament verabschiedet Reform des Arzneimittelrechts - zm-online
-*GN EU-Verordnung - 26.11. 13:00*
-
-EU-Parlament verabschiedet Reform des Arzneimittelrechts zm-online
-
-https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0M0bU1XaTdMdll5QmtaQ21jOXFtTktGZUYyRDB3WVVyWFR3MWR1aTE3b3EyeWZrN21kNm1IR1ctNTJRT2c4YTdjNWlyNjZVcDF1V21ZRVQyQk5udTd3Rm5aY1NLbU9TRm1scnVUWm52TXZ2Ny1WSjIxSTFjSjFvQUp4QUNGZFNiRF9xS2tSa3ZELXJmelpZLQ?oc=5
 
 ### 21/9000: Unterrichtung Bericht über die Evaluations- und Prüfaufträge zur Novelle des Berufsbildungsgesetzes 2020 Auswirkungen und Umsetzung ausgewählter Regelungen (PDF)
 *BT Drucksachen - 26.11. 11:00*
@@ -328,86 +309,6 @@ https://www.bundestag.de/presse/pressemitteilungen/2026/pm-261126-liegenschaften
 Welche neuen Gesetze treten in Kraft? Was ändert sich für Sie im Alltag? Hier finden Sie eine Übersicht der gesetzlichen Neuregelungen Monat für Monat.
 
 https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-442800
-
-### DFB-Bundestag am 18. Dezember: Diese Proteste drohen bei der Regionalliga-Abstimmung - Frankfurter Rundschau
-*GN Novelle Reform - 26.11. 08:17*
-
-DFB-Bundestag am 18. Dezember: Diese Proteste drohen bei der Regionalliga-Abstimmung Frankfurter Rundschau
-
-https://news.google.com/rss/articles/CBMitwFBVV95cUxNUFdtU2pqU2l5MHV5ZlRjVGdPY2xRdkZuR1BiZlFUck80T0ItQVdTZHFUQ1FscjNSOURpblZoalhwcEg4MXZoeExFTElpcEhXMWRDTmpRSlpzc0xtNTNzckZqLVF4WmR0dTNtaUtwbGZkZFp2MGR3THhOYjU0bDhkUVhVcFdrSE1YUzBNLU1SYzBnNW1nYkd6WDZONmJ6YXJZdl9XdmtVbkxVbTVpZWoxYlcyUnEwRkk?oc=5
-
-### Bundestag gibt Haushalt 2027 grünes Licht – Streit um Einkommensteuerreform schwelt weiter - Börsen-Zeitung
-*GN Novelle Reform - 26.11. 08:00*
-
-Bundestag gibt Haushalt 2027 grünes Licht – Streit um Einkommensteuerreform schwelt weiter Börsen-Zeitung
-
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdWF3aXRCeGZzblJzVm1HMGdhN1hqRjFOR25Pd0N1VDFLOGxZd2laVDIwUFg4MEY1RVNNSVpCa01xWlFzZkc4dUNfbkNvUWdqSmhwd3kwUVRKU182ZVAtM1BFMkFkcmdtV3N6SVVNdzcxNHh5eDR5aC1sbHhOQkhDekQ4RnRZMTBreXhtbzNZWmZvNjU5X0xEaDJ4MkdweDBEQnBmNWE3MFB0LVI1WVZqOW1TZ0s0LWpueWk5VWZ1bnpYd1lQXzg5T3dyUURacVhWZUdxb0lB?oc=5
-
-### November-Stadtrat in Halle (Saale): Haushalt beschlossen, Bettensteuer steigt, Lange Nacht der Ausbildung kommt - Du bist Halle
-*GN Steuer und Arbeit - 26.11. 03:21*
-
-November-Stadtrat in Halle (Saale): Haushalt beschlossen, Bettensteuer steigt, Lange Nacht der Ausbildung kommt Du bist Halle
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTRPSHhMMk9FUThxQ05aNFRweDI4WGJNRGVId0FreEhrRmt2VjBZVHRrQmplemJueTRMZ2Q2akVTUEdpaEJKNlJuSHZzOGJRaGI2YUZ0dFJ1VE05UHNmNmlxMTN1SVRnZDJwQ1RoUmRJNW9MYzlleXhVV3lRT3kwVmkxa19wMXl3d0NkZ0pDYi15a0pXemVZWGRWT0U2VlRaSmk0Rk56RQ?oc=5
-
-### Prostitution: Abgeordnete fordern Reform des Prostitutionsrechts - DIE ZEIT
-*GN Novelle Reform - 26.11. 01:00*
-
-Prostitution: Abgeordnete fordern Reform des Prostitutionsrechts DIE ZEIT
-
-https://news.google.com/rss/articles/CBMisgFBVV95cUxOQnl2UEJwRkJfTnFJczl4ZlFuOFlWWGpEdjgteXFJYUpyNTFMTUVwWjV1ZlBJalRtdnItd0kxUWhpN3pKcUFxcHdYdWIxTUV4MThkekRqTHdFYjNJcU5jUWtsV1Azd0tHWGlNY252UGdlTmdxYzNHQVBwcEtwYVVfVzRyY3pXX1RhQ0Y4LS16Rm8xUTFLV1JacmF3U3R5N0FuUlFzMW1aazFlb0RUa2RvSC1R?oc=5
-
-### „Dieses Gesetz muss gestoppt werden“ - taz.de
-*GN Bundestag Gesetz - 25.11. 20:19*
-
-„Dieses Gesetz muss gestoppt werden“ taz.de
-
-https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhU0JaMnJyWHN3RjBhZEN4aFpUdlhiUFRqWlNpMUNpSFJwNVVJUDdFaTV2RXFRakZqUDRhbUJyYVRLTlQwTGkxS05jZmJSR0Y0bWhCSmRQcDBVVUZ3b0JWSnRn?oc=5
-
-### Bundesregierung beschließt Reform von Elterngeld und Mutterschutz - SW1.News
-*GN Novelle Reform - 25.11. 16:09*
-
-Bundesregierung beschließt Reform von Elterngeld und Mutterschutz SW1.News
-
-https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUY3WkRaLWV2dGFBNzY5OWNGdjlQaDM2WjI0S3VsVTJhcjJFZG5QZ1FzVnJ4YWxveGpmc045VW5nWC1EYkpMajZUM2xXVnVtcFk3X19BWkgxdDRoYjladkxhT1A0a3FFd0RMdDdmbHYxa014ZTZJTEtPai1qcHdNQ2RXbExCWl96Z1I4RV8wTXpkeWJZODRiT0xlbV8ydEVlWXhUNnVB?oc=5
-
-### Regionalliga-Reform: WDFV einstimmig für das Kompassmodell - SZ.de
-*GN Novelle Reform - 25.11. 14:50*
-
-Regionalliga-Reform: WDFV einstimmig für das Kompassmodell SZ.de
-
-https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOERLTGxYOFlwS0RHYTk2V095c3U3MFpMX2wyQjZONnpGQk53eFNEX2dMWWZ6NnhUTlFNZTYtd1VkeDZOOC1vekhMWjBXMjR0TTJWbmdUaktTdzJGLUVGUjFJVE1jWm94RXRrV3FXejhsNVpoVGtVZHhWOGstVjhtekxCM1pQNE5aUlFDWWhidjVQWW1hd3pYbF9lWmlRQzFNM3otUHVCU2w5TDdyTlBmSEdDalNZakV4NGZmcjR0Y1JFT0hhVE5WV0VSWUxUMkJKem54d3hBc281T2ZqYVJyODJFQjhOd2wyZkhvelNSN0FyOUh2YUE?oc=5
-
-### Q&A zur Reform des Nachrichtendienstrechts nach Bundestagsbeschluss - BPtK
-*GN Novelle Reform - 25.11. 14:23*
-
-Q&A zur Reform des Nachrichtendienstrechts nach Bundestagsbeschluss BPtK
-
-https://news.google.com/rss/articles/CBMipgFBVV95cUxQN1hpSDByQ05zYlc5NUVEdkV4ZVpQUVVaM2FxaGkwRlFyN3BHZ3I2OE43Z2xxeU1WVXJpbHlnazJQMU1PNkN4cWZ1a0ZPQ3AzM2FxSThrOXZsS3Y5WHFjaE9ITkh2RGtoUDdQY3c5bGRkWTY2SzM0RFlKYmNZVmthUGpFeU9WekNmTG1xY2p0YlpvSHpkNjVXMXh1Zlk1TEpsTmdNZE5B?oc=5
-
-### Ukraine verabschiedet Krypto-Gesetz mit Börsenlizenzierung und Gewinnbesteuerung - TradingView
-*GN EU-Verordnung - 25.11. 14:12*
-
-Ukraine verabschiedet Krypto-Gesetz mit Börsenlizenzierung und Gewinnbesteuerung TradingView
-
-https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NU05UbXB5THBzWXdBcmVHRTJ1aXZGVzczZ2JyNHBZWkltbTdPR0FmZG9YbTg4aTl0UzdkR1Ixd2FlREp1WlJWdk0ySlE0Ylo1QUtVRmZBWE5uNkVZbXlLUHFhdlNGcnM?oc=5
-
-### 21/9405: Beschlussempfehlung und Bericht zu dem Gesetzentwurf der Abgeordneten Karl Bär, Dr. Zoe Mayer, Dr. Ophelia Nick, weiterer Abgeordneter und der Fraktion BÜNDNIS 90/DIE GRÜNEN - Drucksache 21/5481 - Entwurf eines Gesetzes zur Änderung des Pflanzenschutzgesetzes (PDF)
-*BT Drucksachen - 25.11. 11:00*
-
-https://dserver.bundestag.de/btd/21/094/2109405.pdf
-
-### 21/9404: Beschlussempfehlung und Bericht zu dem Antrag der Abgeordneten Dr. Zoe Mayer, Karl Bär, Dr. Ophelia Nick, weiterer Abgeordneter und der Fraktion BÜNDNIS 90/DIE GRÜNEN - Drucksache 21/8402 - Mindesthaltungsstandards für alle landwirtschaftlich und in Aquakultur gehaltenen Tiere zügig einführen (PDF)
-*BT Drucksachen - 25.11. 11:00*
-
-https://dserver.bundestag.de/btd/21/094/2109404.pdf
-
-### TA Luft: Bundesrat stimmt zehn neuen Anleitungen für Industrieanlagen zu - ad-hoc-news.de
-*GN Bundesgesetzblatt - 25.11. 01:44*
-
-TA Luft: Bundesrat stimmt zehn neuen Anleitungen für Industrieanlagen zu ad-hoc-news.de
-
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY2U3dWZ6bGJOVzY1R2sweEdZNEpfc3paa09jZ2xvU056bXF6aGdNTlgtV2FnX0JZRmJxcnlZNEFlOHFMdlZYaWxLNmxwQW1zaUJUZ24xZjRVUDFpRmoyRmtMMUd5Y3JMWlNTQ2VaV0E2MWtveWlIZTVwVzFEcHZTc0hsYl9uVE85cFJJSzl1bnI3Zlg0S25SVVc4SDhmU0hTTm1LSkltSlpoSEhYYjM3LVZmNjFQT2Rac3Vv?oc=5
 
 ### Etat im Zeichen von Wohlstand und Sicherheit
 *BReg Artikel - 27.11. 11:45*
@@ -507,22 +408,13 @@ Der Bundestag hat am Mittwoch, 25. November 2026, in zweiter Beratung den Etat d
 
 https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-entwicklung-1232316
 
-### Breite Expertenkritik am Pflegeneuordnungsgesetz
-*BT Aktuelle Themen - 25.11. 14:00*
-
-Die von der Bundesregierung vorgelegte Pflegereform wird von mehreren Fachverbänden scharf kritisiert. Zwar sehen Pflegefach- und Sozialverbände in der geplanten Reform sinnvolle Regelungen, warnen aber vor einer Überforderung der Pflegebedürftigen und pflegenden Angehörigen. Kritisch gesehen werden unter anderem die Neustrukturierung der Leistungen in verschiedenen Budgets und die Verschiebung der geplanten Dynamisierung von Leistungen auf 2029. Die Sachverständigen äußerten sich am Mittwoch, 25. November 2026, in einer öffentlichen Anhörung des Gesundheitsausschusses zum Pflegeneuordnungsges
-
-https://www.bundestag.de/dokumente/textarchiv/2026/kw48-pa-gesundheit-1233486
-
-### Wir können „ein freies, ein gerechtes und ein soziales Land“ bleiben
-*BReg Artikel - 25.11. 10:21*
-
-Deutschland stehe vor großen Herausforderungen, betonte Bundeskanzler Merz in seiner Rede zum Bundeshaushalt 2027 im Deutschen Bundestag. Trotz aller Schwierigkeiten berücksichtige das Haushaltsgesetz „die Sorgen, die viele Menschen in unserem Land haben“.
-
-https://www.bundesregierung.de/breg-de/aktuelles/haushalt-2027-bundeskanzler-2462540
-
 
 ## EU-Recht
+
+### CELEX:32026R2534: Regulation (EU) 2026/2534 of the European Parliament and of the Council of 21 October 2026 amending Regulation (EU) 2017/2107 laying down management, conservation and control measures applicable in the Convention area of the International Commission for the Conservation of Atlantic Tunas (ICCAT), Regulation (EU) 2018/975 laying down management, conservation and control measures applicable in the South Pacific Regional Fisheries Management Organisation (SPRFMO) Convention Area, Regulation (EU) 2019/833 laying down conservation and enforcement measures applicable in the Regulatory Area of the Northwest Atlantic Fisheries Organisation, Regulation (EU) 2021/56 laying down management, conservation and control measures applicable in the Inter-American Tropical Tuna Convention, Regulation (EU) 2022/2056 laying down conservation and management measures applicable in the Western and Central Pacific Fisheries Convention Area, Regulation (EU) 2022/2343 laying down management, conservation and control measures applicable in the Indian Ocean Tuna Commission (IOTC) Area of Competence, and Regulation (EU) 2023/2053 establishing a multiannual management plan for bluefin tuna in the eastern Atlantic and the Mediterranean
+*EUR-Lex Amtsblatt L - 26.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2534
 
 ### CELEX:32024D2840R(01)
 *EUR-Lex Amtsblatt L - 26.11. 23:00*
@@ -545,16 +437,6 @@ The corrigendum does not concern the English version.
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32024D1455R(01)
 
-### CELEX:32026R2534: Regulation (EU) 2026/2534 of the European Parliament and of the Council of 21 October 2026 amending Regulation (EU) 2017/2107 laying down management, conservation and control measures applicable in the Convention area of the International Commission for the Conservation of Atlantic Tunas (ICCAT), Regulation (EU) 2018/975 laying down management, conservation and control measures applicable in the South Pacific Regional Fisheries Management Organisation (SPRFMO) Convention Area, Regulation (EU) 2019/833 laying down conservation and enforcement measures applicable in the Regulatory Area of the Northwest Atlantic Fisheries Organisation, Regulation (EU) 2021/56 laying down management, conservation and control measures applicable in the Inter-American Tropical Tuna Convention, Regulation (EU) 2022/2056 laying down conservation and management measures applicable in the Western and Central Pacific Fisheries Convention Area, Regulation (EU) 2022/2343 laying down management, conservation and control measures applicable in the Indian Ocean Tuna Commission (IOTC) Area of Competence, and Regulation (EU) 2023/2053 establishing a multiannual management plan for bluefin tuna in the eastern Atlantic and the Mediterranean
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2534
-
-### CELEX:32026D2611: Commission Implementing Decision (EU) 2026/2611 of 26 November 2026 amending Implementing Decision (EU) 2024/2944 as regards harmonised standards for domestic cooking appliances burning gas and automatic shut-off valves for gas burners and gas appliances, drafted in support of Regulation (EU) 2016/426 of the European Parliament and of the Council
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2611
-
 ### CELEX:32026R2092: Commission Delegated Regulation (EU) 2026/2092 of 18 September 2026 amending Delegated Regulation (EU) 2022/1644 as regards certain criteria for the selection of samples
 *EUR-Lex Amtsblatt L - 26.11. 23:00*
 
@@ -564,6 +446,11 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2092
 *EUR-Lex Amtsblatt L - 26.11. 23:00*
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2642
+
+### CELEX:32026D2611: Commission Implementing Decision (EU) 2026/2611 of 26 November 2026 amending Implementing Decision (EU) 2024/2944 as regards harmonised standards for domestic cooking appliances burning gas and automatic shut-off valves for gas burners and gas appliances, drafted in support of Regulation (EU) 2016/426 of the European Parliament and of the Council
+*EUR-Lex Amtsblatt L - 26.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2611
 
 ### CELEX:32026R2617: Commission Delegated Regulation (EU) 2026/2617 of 9 July 2026 supplementing Regulation (EU) 2024/3012 of the European Parliament and of the Council by establishing the certification methodologies for carbon farming activities
 *EUR-Lex Amtsblatt L - 26.11. 23:00*
@@ -663,33 +550,6 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2637
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2636
 
-### CELEX:32026R2628: Commission Implementing Regulation (EU) 2026/2628 of 22 November 2026 on the approval of an amendment to the product specification of the traditional speciality guaranteed Rögös túró
-*EUR-Lex Amtsblatt L - 24.11. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2628
-
-### CELEX:31998L0056R(02)
-*EUR-Lex Amtsblatt L - 24.11. 23:00*
-
-The corrigendum does not concern the English version.
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:31998L0056R(02)
-
-### CELEX:32026D2544: Commission Implementing Decision (EU) 2026/2544 of 10 November 2026 on the clearance of accounts of the paying agencies of Member States concerning expenditure financed by the European Agricultural Fund for Rural Development (EAFRD) in the last execution year of the EAFRD 2014–2022 programming period (16 October 2024–31 December 2025) (notified under document C(2026) 7928)
-*EUR-Lex Amtsblatt L - 24.11. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2544
-
-### CELEX:32026D2612: Commission Implementing Decision (EU) 2026/2612 of 19 November 2026 amending Implementing Decision (EU) 2024/3238 concerning certain emergency measures relating to infection with peste des petits ruminants virus in Bulgaria and repealing Implementing Decision (EU) 2024/3109 (notified under document C(2026) 8418)
-*EUR-Lex Amtsblatt L - 24.11. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2612
-
-### CELEX:32026D2623: Council Implementing Decision (EU) 2026/2623 of 23 November 2026 amending Implementing Decision (EU) 2026/919 approving assistance to Ukraine in implementing the Ukrainian Financing Strategy
-*EUR-Lex Amtsblatt L - 24.11. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2623
-
 ### Kommission bereitet vorübergehende Flexibilität für Plug-in-Hybrid-Elektrofahrzeuge vor
 *EU-Kommission - 27.11. 23:00*
 
@@ -756,12 +616,33 @@ https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2591
 
 ## Steuern und Abgaben
 
-### Jahressteuergesetz 2026 / 7.3 Steuergeheimnis (§ 30 Abs. 6 AO) - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 28.11. 09:31*
+### Bundesregierung: Die SPD riskiert die Rentenreform. Das ist ein schwerer Fehler - Meinung - SZ.de - SZ.de
+*GN Novelle Reform - 29.11. 10:15*
 
-Jahressteuergesetz 2026 / 7.3 Steuergeheimnis (§ 30 Abs. 6 AO) Haufe. Intelligenz, die bewegt.
+Bundesregierung: Die SPD riskiert die Rentenreform. Das ist ein schwerer Fehler - Meinung - SZ.de SZ.de
 
-https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlRUc2hKYzlvMWEzakhYTEJfTll6UDVoSXMwUE1oSklLRGhZVk9jU28ybzR1X2JhSWtTYjRUeENZdlBLcVo5YTY2d0MwU0J0TEpsd0RJUFhwOFRnU1dWRzRzeGNqMUJfUWY3d2RaejQwb0lxWkl3U1FwSFNJRlpFOXlNUEdvcTZuWXdVa2xDQ2htY0loelhfU1p5YXBYa1ktTjVwZw?oc=5
+https://news.google.com/rss/articles/CBMilAFBVV95cUxOOG4wNEFBQmx6UHdZMkVRdmIwV2ZfcllfdUhyOXlLOGJRbDE3TnhHQndKY3FLMExCYmZQNkh5M1VxOHkzRnpGdF82bDAzN2VDZUFMeGdfeWZHMUM2SVFfRV9XLWRwMFNNSlk1Zl9sLWh0RkdpLWRzaFo2dlpEWm8tY2liWWs2bk9rbHo2N2NTajVTWTJW?oc=5
+
+### Rente: Neues Verbot der Merz-Regierung – es trifft zahlreiche Empfänger ab Januar - futurezone.de
+*GN Bundesgesetzblatt - 29.11. 07:15*
+
+Rente: Neues Verbot der Merz-Regierung – es trifft zahlreiche Empfänger ab Januar futurezone.de
+
+https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeTN0WHdMOFYxRy1yckdYWTViMVpob2tPWW14MWk5aHB3OHBCbDBFckoxbmZTcVNOTE5hc0k2ZmtDV2J5cjFuVGVDTHRuSWxlMXM4Zkc3MXhVZ1hSTVp1Mzd2T0Nqb3h3VXJwd1Nyc2UwTFpkeFROM2N0eGFiTGJVZ2JiaVFPMWlPNDJYN3JVTW51U2lXdGVKNC12U200eGFmZldZMEFMT0lpYmV3a2xVMG9vejFhSWN2dy1XRlVKaE0zUTNCemU3NVFDNnY2MHpteTJIVXpKQVdtN0oxUmxV?oc=5
+
+### Rentenpläne: Wiese fordert Kabinettsbeschluss vor Weihnachten - ad-hoc-news.de
+*GN Novelle Reform - 28.11. 12:05*
+
+Rentenpläne: Wiese fordert Kabinettsbeschluss vor Weihnachten ad-hoc-news.de
+
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEIxazlHNXZwSjZOaEE4bXY4S1lodVc5WlEydG9DN0h2Rm1ZdEpXTkFyVllMNGlWZS10dTNtVnQzR3ZiNkJRSW5uejFzbUhkbDVDNHhiQlVWU3hiSmJocURybV9IZFlUR3Y3aXdxMFY4WS1CRGc3YjhOY3o2S1lVYlhHelFMcUFrTjNMSlpRZ2J1MFlwTUFGcHI5QzJOZ214M3FCSHA1aWw?oc=5
+
+### Rentenreform: Wie die Rente vom "Gesamtkunstwerk" zum Koalitions-Spaltpilz verkam - WiWo
+*GN Novelle Reform - 28.11. 10:25*
+
+Rentenreform: Wie die Rente vom "Gesamtkunstwerk" zum Koalitions-Spaltpilz verkam WiWo
+
+https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVlkbndYSHJaRkwtblB0NnpVR1hBbDdfMXMzWjI3blgya2VTR2k5S0pnRVJETWs2TjJFb3BMemU5T3I2WG5jTFBabnFNbXU1VkoxbmVjWHRCcVM5SVpudmhad0s1T0RBNXJGN3dfc3c2STYxZlJMTXBHeGlDQmZ1WC1KSEhibGFHaE16bVBNS0hvS3pleFBtc0ZVcDdQYlpCYk5fRVVwMU5BLVp3UGNRZ1F1bHAzSWFuUDUyWlVZTnFseWRMNnptZ19pRDlXQQ?oc=5
 
 ### Schweitzer startet mit Rentenreform in Berlin: Das plant der neue Arbeitsminister - SWR
 *GN Bundestag Gesetz - 28.11. 04:05*
@@ -770,12 +651,26 @@ Schweitzer startet mit Rentenreform in Berlin: Das plant der neue Arbeitsministe
 
 https://news.google.com/rss/articles/CBMingFBVV95cUxNT09vbmMzTXBkanpNbFQwemMyaUdtYUZFMTBUaGNQZ2ExMXpHMkZWWEh1R05FeE1OMldPZGdjdTBwZjFkSy0tYm5qbjJJMnBmNGdfNFlXU2E2M2x2eHR6UEJvNF9nV3Z5NWlfWlFLaHBMTk84VVFXZlVnT3ZqMzl0WEREeWM4ZnVLS0FhTmtFa3FYU0Zidlg5Q3BKTm5EQQ?oc=5
 
+### Ar­beits­mi­nis­ter legt Re­form­ent­wurf für Rente vor - Die Rheinpfalz
+*GN Novelle Reform - 27.11. 17:52*
+
+Ar­beits­mi­nis­ter legt Re­form­ent­wurf für Rente vor Die Rheinpfalz
+
+https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDNZaHNrZVlHaXNHSm0wVzhwX1N5ZVh3dHowb0lNcjhRWmd1MVF3cmwyOWNremRRN2VRaDhLdXVHU0J3LXctYTItNUJHQlBubk90cU1fSDBISzNqOFZmalpJeU5GeEFOTzc5M3pqVmFnSVZmRm8tb2NEWmtMU2YtU1ZfSG01STlaejNhZE1adEVPYXIycnRLSFpBTDkyRmpjNW1SWmZFS3FyTzZYZ0lmcUFYaVlIZw?oc=5
+
 ### Rente mit 63: Schweitzer will abschlagsfreie Frührente einschränken - FAZ
 *GN Bundestag Gesetz - 27.11. 16:23*
 
 Rente mit 63: Schweitzer will abschlagsfreie Frührente einschränken FAZ
 
 https://news.google.com/rss/articles/CBMivwFBVV95cUxQdkpmeXd2ak9rcXJjUFZKZ0hFd3Y3RDFaUFhJU1k4bXdLWTFGUThGSU9uT2MzYWJhak84M1hzNkxJbWdBa2dBaWc3X2s3SUhlQ25IU2w0VTNxYWducWFfel9IZlp1UkdtSFB0NUdZa3Mzckh2YS1QMEJONklMaEJ5WlRZRGdtX1hWNV9vMVdpYnU3ejNjTGxUWmYxVWVFVmI4cVpRTG9Gd3N6empLOHpHek5tNEN6R2ZleGU4UUltRQ?oc=5
+
+### Rentenreform wird zum Streitfall – Minijobs könnten ihren Sonderstatus verlieren - Business Insider Deutschland
+*GN Novelle Reform - 27.11. 16:10*
+
+Rentenreform wird zum Streitfall – Minijobs könnten ihren Sonderstatus verlieren Business Insider Deutschland
+
+https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEhJNDc1SDBuRzJKTUtmZ0xDaHNHTWQ1Q011RFBMU0dXLWI2aXJVNFBfcGY5NGdySDFhVDlETHg5OXVxRTk2QXJLOHVTdmtOb1BPZC1WeElFaVJkeV84Z2Q3SEVTRllSaHV2aG9raERhUFpuY0s0SDBLQ3l1ZGNCNDhvQXlZNmd3bE1KZEdaT3luZU50Y0JKTXFZY1hNT2FJX3VXOG9LdlZfc055SURyQXpKbEZ2OWRDMWVQSmY2WjVhV25jeEw4?oc=5
 
 ### Rentenreform: Schweitzer begrenzt Rente nach 45 Beitragsjahren - ad-hoc-news.de
 *GN Novelle Reform - 27.11. 14:41*
@@ -805,19 +700,26 @@ Rentenreform im Überblick: Was die Rentenpläne für die Bürger bedeuten - Pol
 
 https://news.google.com/rss/articles/CBMiqgFBVV95cUxQellLaHU2VjZGMzBBc2Q5dmZfaGY2bHpxWldzcUhxcWNsalhwVU9xRzZTdnBmNTdCOGNRNUZzSVlrSkpRQjZ2enRrNk5SVUhaQ1hnaHpWWDdtMVZtQ0ZjNXFtYnhuT05wVkxuTmwyRzhQNlZmSzhNaFBGQkZVOFlxXzNEazVQaTZ2azNzZ2ozOU1aZjFLQzdTeTZsY3MwMHp1T0pYb1VHN19Ndw?oc=5
 
+### Wichtige Änderung beim Finanzamt zum 1. Januar 2027: Was Steuerzahler jetzt wissen müssen - CHIP
+*GN Steuer und Arbeit - 27.11. 11:50*
+
+Wichtige Änderung beim Finanzamt zum 1. Januar 2027: Was Steuerzahler jetzt wissen müssen CHIP
+
+https://news.google.com/rss/articles/CBMihwJBVV95cUxQTDRYX1d5UjUzRWdjNmVtaFItSi1oTkZYN19hRi1vOVVfVFItdzgyTkhZZTlEbTZNcWJwc0NJUmljMDloSTZucHNBdlhtVEhUdjBQTkE0QzF1YVpHOWRfeFptUDhSeWZnRV9VbEgtWVAwYXBkb1g2Zmx6d1pVYUpzRnRXUEN4QTN5aVFlQ0pCOEVHM1hJMnMycThvTDhub05Za01rcmU1Z21lYkJKbUM2NUZDOG5KYVRETzlFb1UxQTlzbWdZMzRJTnZwRnR1cUdrWmpTcms3QUV0WXJfX1dYek0zaDE5eFd6SGN3R01ONFBYNmVIS09QaHNOZVVUSHROZGdFeFE4bw?oc=5
+
 ### Steuerstreit: Union macht der SPD ein Angebot – doch die Reichensteuer bleibt umkämpft - Joyn
-*GN Steuer und Arbeit - 27.11. 10:22*
+*GN Steuer und Arbeit - 27.11. 09:24*
 
 Steuerstreit: Union macht der SPD ein Angebot – doch die Reichensteuer bleibt umkämpft Joyn
 
-https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHNvZy11V0VWTHl1LTQ4VzA1OGRKVjRQWlpSY2tiMmZBZUZYMy02Q0pRelE4ZXRTRnR6b2w1UHV4ZF9ReUFxMlhGYkM1dUZ0bE9XTUI3bENGT3c1dUVBVXc5VFgzVGhNbWpBdnhielF4T2VjN1d2aXJfSVVua1dkQkFybG8wQ1JuME9paks2VDYtRWZxeTI3SQ?oc=5
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZW5WaDliTVVDYnJFVEFmbldnOHFkMzRiMFBxdVJYUkN2X2tvUmhLcVppa2taX3BvTzcwbWlvXzAyUEFmdS1CdE5BM0tMR2V4SU5GNjdCZUlCZ2tlWTNfUm9UTkpMcm5qcHhNUXZJZE1NQmFjVzZUZmVUZFZXM3N0VmJFV1NVUmFOLThXM0FjWDlLMW4yQVAzREdDY19kNGpldUd0X2lGajctUQ?oc=5
 
-### ZDF-Politbarometer: Zweifel an baldiger Rentenreform - ZDFheute
-*GN Novelle Reform - 27.11. 07:07*
+### Steuererklärung für Rentner: Ab dieser Grenze müssen Sie 2026 aktiv werden - CHIP
+*GN Steuer und Arbeit - 27.11. 08:00*
 
-ZDF-Politbarometer: Zweifel an baldiger Rentenreform ZDFheute
+Steuererklärung für Rentner: Ab dieser Grenze müssen Sie 2026 aktiv werden CHIP
 
-https://news.google.com/rss/articles/CBMingFBVV95cUxPMnBERGg1TlBLZ25LRHRZQ0Z3WVNuN01NakpCVVRqODBldERmZ0xacFpqMEpnRkFvRDFMX1oxdi15NWhwLXBPdFJsYTBHbHRIc1dZaWszdTRzcWdQVjVpOUstWThYU2sySS1ibFV5Y004enRZTjI2TFhHSFZlNUxTLWNoNURfNDNWTldXNklXdkdNZ1g3cVhQS0hkYUE5Zw?oc=5
+https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaW5XSXgzN0YwSnY3WjJRUjhjRnJtUFRfclAxSTQtUWNLMlZfeVhHODJEMGFGMWZpWEl5Sjg5amhOTjBYS295VHF0cjE1ckVlMmlfSXBuQUFRZWdrMHl6c2QzdDJPRHR5aUtLc0c0ODgxcjB1SGg2UGFjbGhsSkh4eFh3ME9zZkJzTU1ZakhRNHoxX2xiSmliaHpJOElod2hCbWo2V2stYUlnaWY4VXg0MFBaNW14a1c3eTBDclRwS2p3MnFoUU1YLWRNZDN3OVJuWkNKOFo1amhONEY0eWJYc3lOYmxQbEV1Wk5kQzEwMmlrSmZldmc?oc=5
 
 ### Wochenzeitung „Das Parlament“: CDU-Haushaltspolitiker Gutting lehnt weitere Steuererhöhungen ab
 *BT Pressemitteilungen - 27.11. 05:45*
@@ -826,20 +728,6 @@ Vorab-Meldung zu einem Interview in der nächsten Ausgabe der Wochenzeitung „D
 
 https://www.bundestag.de/presse/pressemitteilungen/2026/pm-261126-vorab-gutting-1238476
 
-### Grundsicherung im Alter und bei Erwerbsminderung / 3 Lebensunterhalt - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 27.11. 01:27*
-
-Grundsicherung im Alter und bei Erwerbsminderung / 3 Lebensunterhalt Haufe. Intelligenz, die bewegt.
-
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc1A1RXJnUzNWUklTTlpuLURGdlEyQ1lPa1lTTEJZOGQ5UHJyUmxxUncwWUtMdk1XdGxycmQ3WGpJTXNQSEMtSGVLdXRKcGFDcnd2MElhWFB6UTZmZURhZW1xSXMwdGNVMnJhSmp5V05zdVRMbGdCR0NMbnM4SFdnZzM2OG9nUExtQUZHenFwMzc1NjVpUE9meDlIbVZteTM5SzQxY2k4S1VqaGhkSGhfTUVKNFdjTFdGd3BHLUlNZTM?oc=5
-
-### Steuerberatungsgesetz / §§ 49 - 55h Dritter Unterabschnitt Berufsausübungsgesellschaften - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 26.11. 19:42*
-
-Steuerberatungsgesetz / §§ 49 - 55h Dritter Unterabschnitt Berufsausübungsgesellschaften Haufe. Intelligenz, die bewegt.
-
-https://news.google.com/rss/articles/CBMixgFBVV95cUxNT00tTmh4MmJpUUZ4dkVwekxwS2hfaTNBdTYxelJGSnM2dkdJVllZQmtTd3MtcjV5bFhRekJrYjMzenB3RGhPZXlzUlJ2ejhzWndEU29PQmhUaUNaYTdPWlpIcUd3LWVja1lfUGxtZEVvMU1ZQ0NCX3VHM3I3eVo2QkFLNkMxV1hYQm0za1I3cTU3bFY3dmUzcFM5TXl4dUlLV21pRjJHV1YwNzZUc1Q5YjQxLWNyNHM1dE5oUHZZTzRzeFY4cmc?oc=5
-
 ### Millionen Bürger betroffen: Papier-Steuererklärung vor dem Aus - CHIP
 *GN Steuer und Arbeit - 26.11. 18:40*
 
@@ -847,47 +735,19 @@ Millionen Bürger betroffen: Papier-Steuererklärung vor dem Aus CHIP
 
 https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTWNlRkMyaW5hOXhEbUZpTGdFYktDY1lCSHJNZTRyY0tsME0yOEZCSE1qNGJYbnEtTkpQaVloMGFEb1JaMGZMZWoxRmJ4azRXQVM5eXZKaUo5dHZOZmRhNWRwdVY2ZGxFbDlJbzlpMmdZNjRGalJxOW1GZE9uX0FYaVlzc2dVZHhDY2hnSzlxOERPb0pTX2RRQ3htX0Z4d3BLMW9YSlNJNmxDd2xfWkdETlNMejFzTnhmSm8ta1U3ZzVmVEFXNmdkVjdYbFlnUWVHcVR6OEs5eW85Y3BxU1VzNERtSHM?oc=5
 
-### Wie Kanzleien Steuerfachangestellte erfolgreich recruitieren | Steuern - Haufe. Intelligenz, die bewegt.
-*GN Steuer und Arbeit - 26.11. 08:47*
+### Wann muss ein Familienunternehmen seine Steuerberechnungsmethode ändern, wenn sein Umsatz 3 Milliarden VND übersteigt? - Vietnam.vn
+*GN Steuer und Arbeit - 26.11. 17:13*
 
-Wie Kanzleien Steuerfachangestellte erfolgreich recruitieren | Steuern Haufe. Intelligenz, die bewegt.
+Wann muss ein Familienunternehmen seine Steuerberechnungsmethode ändern, wenn sein Umsatz 3 Milliarden VND übersteigt? Vietnam.vn
 
-https://news.google.com/rss/articles/CBMiugFBVV95cUxQdW41UVY4Z0E5SjUwTkRFYzNvMC1Mek1XWlh5RWtaSHdROFhucnBIR1IyS0xaeUplTWlwa3JTUUxTZ0xkYVZZal95MVBiMHExUG9wVWV6Skt0cjdIUUY2RWg3WGtEYkZTLTFNMy1xczdXZTFfbUVkQ3kzaW9kTzZrRHN3aDF3RWtZeXV1UjYxamhoQnBqd2VNbDhZTG1SQXlEbjUwSnZOcEh1eVhaTUV3OEI4RmVfb0pMYVE?oc=5
+https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjBXZ0NxWGJKRlhzazktaDVpaHJiSFh3OGMtMk02NlJScG1GZ0FEQ0NmVThMaEJOQV9iLTRjeGowa1c2ak1TVlotNzZENEhRTWlTeEdldnFyV2s4XzVKbGFzTDVUME5USWpqQURrTm91NHN1U3N6OEhoX1FhVlZ5TWYzUVBWTk40Y0RldWhMd0lNcG9BekE?oc=5
 
-### Rente mit 63 abschaffen? Diese Kompromisse diskutieren SPD und Union - vorwärts.de
-*GN Novelle Reform - 26.11. 08:00*
+### Ab 2027 gilt ein neuer Mindestlohn für Azubis - Haufe. Intelligenz, die bewegt.
+*GN Bundesgesetzblatt - 26.11. 08:00*
 
-Rente mit 63 abschaffen? Diese Kompromisse diskutieren SPD und Union vorwärts.de
+Ab 2027 gilt ein neuer Mindestlohn für Azubis Haufe. Intelligenz, die bewegt.
 
-https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGFkZlB6b0xrb2pvRV8xRkNVczFSQm01NDFQMGxRMXlWQlJ1QWY4MXNOQl9QVU9pTzYyMHZIQ2xfQk83U1hyWUJKTmRYVnhhRzJBYmc1eGhXR3o4RFRBM3FBNTFMV184Q2tPeEdscGVYOUVJVV9hSVNmN3MyR0MteDB0UnNSbDMwOWhIdElkY3ByUHlnWjJCdm4tUQ?oc=5
-
-### Doch kein Aus für steuerfreie Kryptogewinne? Das ist der neue Zeitplan - Börse Online
-*GN Steuer und Arbeit - 26.11. 05:00*
-
-Doch kein Aus für steuerfreie Kryptogewinne? Das ist der neue Zeitplan Börse Online
-
-https://news.google.com/rss/articles/CBMi2AFBVV95cUxQak1BTXdyZWVlV0xaZTBwSHVBVWYxdkhyR3pDRWhFaUktaFJ2QUJKSy00UEFSajlXbUFhMjFSdmdkVUxYYmNLemE5YzlsN3E1MENtR3RtbkkzWXNFMF83NTFaOHE5NXVEUGxidzI0a2h6Z0hMV3VkbDBqZkdJM05NQTlaUzBGcVluVjRPcE9UYVpsQ19FREV3dmMtSHNjMzJzZmJiZ3J1VXVNVU4tYk9TQTJfSjFIaUJXdzhSNlF0ZXJ0V0ZlbmlXclAzLUtDUUM0SVdzdW1OeFk?oc=5
-
-### Steuer- und Arbeitsmarktreform: Union will Steuerreform erst 2027 beschließen – und auch nur bei SPD-Gegenleistung - RP Online
-*GN Steuer und Arbeit - 25.11. 20:30*
-
-Steuer- und Arbeitsmarktreform: Union will Steuerreform erst 2027 beschließen – und auch nur bei SPD-Gegenleistung RP Online
-
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVJWMk5WclkzalZpYXAwRGYzckplTVdCdXVoSUY2Z0RYWVBDVm5Zc2kyWDdIZ2JicG9iQkxoRVhEQ2pZNGRjRzNGaS16Y29sUl81OEU5aHpQcjdsRDVEaUUtR1g3RnFjMnlleWZvdHdsa29hY0ltblQzV2RzOEEzYWhyaFUwLWl1cHpWaDNlWmF5RGI5TW5xUzJuMXdzTjR3bE9pUGFNUmY5VFl2ZmZwMXpFc3RZRDBq?oc=5
-
-### Steuerreform 2027: Mehr Kindergeld für Familien – doch beim Handwerkerbonus kürzt die Regierung - Frankfurter Rundschau
-*GN Steuer und Arbeit - 25.11. 17:59*
-
-Steuerreform 2027: Mehr Kindergeld für Familien – doch beim Handwerkerbonus kürzt die Regierung Frankfurter Rundschau
-
-https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2ZyVGJhUUc0b2hneTBqQzIteUZ3X0NJX0tfZVVSXzJ1bHBNc3Z1UjZ1VFY5T3FrbnN3QkVrbkpIRXo4dkp5WnBPTy1XN2ZsdS03STAtQmwzb05UUV9CMzF4TnE4YXltcmhLUVhacXNMWWtRVEJQWWlzX1ZBVjlpb1liREEzVlh1ekVpZzBjTXZkeTl2Uk50ZEZBb0JDVzQxTFZ4NnROZUVXNHVu?oc=5
-
-### Trotz Nachbesserungen: BWS fordert Stopp der Steuermaßnahmen - Spirituosen-Journal
-*GN Steuer und Arbeit - 25.11. 14:37*
-
-Trotz Nachbesserungen: BWS fordert Stopp der Steuermaßnahmen Spirituosen-Journal
-
-https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEdEdkI0U1JFbmE2VXB2V0hmVWlaTTNRZ3MzTFh6eDJDcEVvM1hiMUZDT2NrS1YzeFF3Rl9uVGt0NDc2aE5EMEJHY2t4QkZfMWVPb3lqRE9WREl0Wl9tMVdEamFRbDMzODdxdkxPQWk5aFgwMWV1RGtCeHZYXzMyZjhRdVY4NFhaUHotOWZ4UnVYR3lmN2dkTUVacDRud3hSc2FyMDNR?oc=5
+https://news.google.com/rss/articles/CBMijwFBVV95cUxQQU8yVmtWb2V1X0w5NHRwdElYZGpzV1EzbXZGZHR1QU9vRGhaeXRWNUxPSW56bjlJQ01VcDhmM0JYYjlBa0VqMGVteW5Ta3R0blc5cXVEdENFZFRWcnVaTTJZeE1ONms3elpjZU5hVndIVGtpd1cwblJEVEprOFI3ZjNRMVJOYjhKZ051Y3lXZw?oc=5
 
 
 ## Arbeit und Unternehmen
@@ -925,6 +785,13 @@ https://www.bundestag.de/presse/hib/kurzmeldungen-1238870
 
 
 ## Pflichten und Fristen
+
+### Legal Counsel (m/w/d) - Verträge und Compliance - Legal Tribune Online
+*GN Recht Fachpresse - 28.11. 05:15*
+
+Legal Counsel (m/w/d) - Verträge und Compliance Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOYll0UDlacWxGaWF2dUZoRlNjeGJTNWttYVVCREV1RUdWNmNzUl93eF9EeEIzZzB1ckVkVjhWUnVUX08tRFRvREY4NTFpbWRKVGtrREFQaVVNSDVsMVNwLXEzUm9ScnctbkR2MXVLR3dPQWhmRFdfMlpiZHI1WHRKY0M5LTBJRjdLWDZ5UmU1dGF2NkpYbFZ5SG9TRS13RGpQdzhNT2xUTmxNLW1vQ2xiNEpPdVc?oc=5
 
 ### AfD will weniger Sanktionen der Unfallversicherungsträger
 *BT heute im bundestag - 27.11. 14:06*
