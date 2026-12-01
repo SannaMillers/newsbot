@@ -1,6 +1,6 @@
-# Rechtslage 30.11.2026 16:55
+# Rechtslage 01.12.2026 23:52
 
-87 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
+92 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
 
 ---
 
@@ -13,12 +13,19 @@ The corrigendum does not concern the English version.
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2202R(02)
 
-### CELEX:32025R0040R(08): Berichtigung der Verordnung (EU) 2025/40 des Europäischen Parlaments und des Rates vom 19. Dezember 2024 über Verpackungen und Verpackungsabfälle, zur Änderung der Verordnung (EU) 2019/1020 und der Richtlinie (EU) 2019/904 sowie zur Aufhebung der Richtlinie 94/62/EG (ABl. L, 2025/40, 22.1.2025)
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+### Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt - Ledger
+*GN Steuer und Arbeit - 01.12. 17:05*
 
-The corrigendum does not concern the English version.
+Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt Ledger
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32025R0040R(08)
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSVkyeUF1c294V1duaUtlN3dnaDMtdGIxMVRmcFJ3cDI3NlZILUZSajhicG43Z0hwdmZZWm5EX2VGT0tmaENDd3ZaNldlVW1Gb2VWYWNrcVV5OFk0?oc=5
+
+### Steuerbonus Sanierung: Bundestag kürzt Höchstbetrag von 40.000 auf 30.000 Euro - Netz Trends
+*GN Bundestag Gesetz - 30.11. 14:55*
+
+Steuerbonus Sanierung: Bundestag kürzt Höchstbetrag von 40.000 auf 30.000 Euro Netz Trends
+
+https://news.google.com/rss/articles/CBMidkFVX3lxTE5oUXp5b3h5WVA1NFZTWkRqNDFsZk8wSV9zbVc1Q3RnUXJxZ0RJWm5yYzFIZi1taXZYRk5lWjVSdHgwN1VRNTQ0OUpST0o2bXZVckJzYWI5dzc2TG9xZXY5NWVlY1UwZEhjV1I4SWNlSTk5NGtXYmc?oc=5
 
 ### Kommt die Steuerreform zum 1. Januar? Nicht beschlossen, Union will Kindergeld und Reichensteuer trennen - Nacionale
 *GN Bundestag Gesetz - 29.11. 09:56*
@@ -27,40 +34,103 @@ Kommt die Steuerreform zum 1. Januar? Nicht beschlossen, Union will Kindergeld u
 
 https://news.google.com/rss/articles/CBMitgFBVV95cUxQem5LWVl5NU44eHptUUVodHBreEQ5eUhXUC1zeWFmWi1hN2lYZGRjUmtOMk1Uc1FUREZvZUxSWDlycWtzcFBBZkhQODEwWFQtSUx4ZFRoMEVzR1VSUnNOMEt1cXJlc2h4b0NfMVQwcDVpZ0c5c2lYUGF3WDJuUVBkbDdqUjF2X0FEc0Nfa2VxVkpXMUltemJ6em1pVVRDc1JYckp5TXlQWFFMTV9SWkhZa2taQ3pMdw?oc=5
 
-### Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt - Ledger
-*GN Steuer und Arbeit - 29.11. 09:16*
+### „Best of 2026“ Aktuelle Rechtsprobleme und Rechtsprechung im Bau- und Architektenrecht – Teil I - LTO.de
+*GN Recht Fachpresse - 01.12. 23:15*
 
-Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt Ledger
+„Best of 2026“ Aktuelle Rechtsprobleme und Rechtsprechung im Bau- und Architektenrecht – Teil I LTO.de
 
-https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSVkyeUF1c294V1duaUtlN3dnaDMtdGIxMVRmcFJ3cDI3NlZILUZSajhicG43Z0hwdmZZWm5EX2VGT0tmaENDd3ZaNldlVW1Gb2VWYWNrcVV5OFk0?oc=5
+https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYjZIMl9BRUZzNlVFaW5GRE9BT2hLRElHTDRhbEpPdmNOcHVwbHNvSGw0RUZ3WlNwVjgxd0J0R21IM0xZS29WTlJMclJ2eEQtalROcVdTb1lXMy12djc4c0ZjdExWNlhWSEpOZWZIbWsxQTBVdnFLOWliaExFb2xoYlpHUmt2SEdHTnhSdFE5QWhBS3VXT0F5WnljcGV5bzlRV3ZGM0ZKaGxWa2pDOEtFQmxFeG12UWpHYS1mVnJpTjdmbFJoZnNDWDd6Q1pEMVRrM2tXTWUtT0RJaTA?oc=5
 
-### Bundestag beschließt neue Steuern – was für Millionen Deutsche jetzt teurer wird - Merkur
-*GN Steuer und Arbeit - 28.11. 06:59*
+### Aufweichung der Klimaziele - Bayerns umstrittenes neues Klimagesetz tritt in Kraft - Deutschlandfunk
+*GN tritt in Kraft - 01.12. 18:14*
 
-Bundestag beschließt neue Steuern – was für Millionen Deutsche jetzt teurer wird Merkur
+Aufweichung der Klimaziele - Bayerns umstrittenes neues Klimagesetz tritt in Kraft Deutschlandfunk
 
-https://news.google.com/rss/articles/CBMiugFBVV95cUxQYm5QcEk4UkZybnZLY2RMV2Z5ekYwbmcxdDVkSU9XQ1Rhb3c4b3NKQjBodU5fckIwOWc3YXZwUld6SF9USENLdUNuaU1zOWpRMUZZR2gtWTM5d3RJa0pYdERZaE5JVFdRTEh1UkdrMGF5RVBqaWl3bTZ3ajlXT2s4UUZVQWI2OXFGSHpWSXQ5N0hIdnQzb0xzWDgySzF4TWptY3Zlejd0NGxuVm80bnFjcjhxbVVFaHd6YkE?oc=5
+https://news.google.com/rss/articles/CBMimAFBVV95cUxPNHlBSm5hR2wzZlktNDItcmJodllyckpwTDdtSUdoWnU2VU5oVmZ1WUN0OV9DUzlFTnV2WjVuLWhMR2JJWWR1WE9OT095RjZwZEpWTlJQbjJMb05ESHNxZUowdXRaenNRQkt5T2tfQ0V3bi1jVzl2V25tZFAyZnU1VFJVaUhkN05OVHhFRjM1N203RDJBVWNxaA?oc=5
 
-### Kommission akzeptiert Verpflichtungen von Meta im Rahmen des Gesetzes über digitale Dienste zur Vereinfachung der Meldung illegaler Inhalte und zur Anfechtung der Moderation von Inhalten
-*EU-Kommission - 30.11. 07:57*
+### Festakt am BGH: Limperg geht, Angerer kommt - LTO.de
+*GN Recht Fachpresse - 01.12. 17:20*
 
-European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat sich heute von Meta dazu verpflichtet, den Nutzern von Instagram und Facebook in der EU leicht zugängliche Melde- und Abhilfemechanismen und interne Beschwerdemanagementsysteme zur Verfügung zu stellen, wie es das Gesetz über digitale Dienste (DSA) vorschreibt.
+Festakt am BGH: Limperg geht, Angerer kommt LTO.de
 
-https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2616
+https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3JzS1lTLS1KOTdEVUI3dHNfeDlQakpWcWxOdjlTeE5WT0dUR0NxaUVkMFk5S3JrMlRmczJ0NG5zMUF5YTNaQm92MFUzQkpQeld5S1hCRG5ZVEFKVDVxeWxmVk5EeTI1dmNDTjlPVkFhSTM3dzIzX0FkRXlXel9ha0xfZlBtYktraEEyRVdB?oc=5
 
-### Vorstände sollen in die gesetzliche Vorsorge - Börsen-Zeitung
-*GN Bundesgesetzblatt - 30.11. 15:36*
+### Bayern: Umstrittenes Klimagesetz tritt in Kraft – Klimaneutralität erst 2045 statt 2040 - Bayern - SZ.de - SZ.de
+*GN tritt in Kraft - 01.12. 14:00*
 
-Vorstände sollen in die gesetzliche Vorsorge Börsen-Zeitung
+Bayern: Umstrittenes Klimagesetz tritt in Kraft – Klimaneutralität erst 2045 statt 2040 - Bayern - SZ.de SZ.de
 
-https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmN4OFFpWTBvVlpJMHZ0U1dCZ0JIajdISXBnc25la3owRGFCaEYxak5zdjZTNW4tQW5GRnlIQXJGaWVPbmlZV3BKYVhXWnluQU9vWVBPbnlGN2hFdnNnWmJlTENGcEpxSmtkZDJqTTFfQ2lIOEhpakVOWE9zOXhHN3VjSS1FdEFFVUY3SWRNVUstWXJHdzJ5aTlQM0g?oc=5
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVllZS2hBZjJoQ0x4LUhJSXN2QlJjNG1lYUpHUU4ycXk4cDlBOGxzLW5TZ3YzUFQxR1AwS3NybzFJbjVKdWRRZmtNR3kxdEZkR1FfbGN6LWZKRkdUQnhLNTljaTN6THRJOU5xaTNDa29Lejhkb2ZjaVZTS0RvS0ZteWtydUlqV0hpT1lR?oc=5
 
-### Sirios Resources wird zu Sirios Mining: Aktienzusammenlegung 15:1 tritt in Kraft - aktien.news
-*GN tritt in Kraft - 30.11. 15:26*
+### Cannabis-Legalisierung - Seite 4107 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
+*GN Recht Fachpresse - 01.12. 13:36*
 
-Sirios Resources wird zu Sirios Mining: Aktienzusammenlegung 15:1 tritt in Kraft aktien.news
+Cannabis-Legalisierung - Seite 4107 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
 
-https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHgzVkpyQVBnNEpaNXdWbm9UM2lIcUxFVjl4dTI1b0RDTGpLallhYXRlRjBXNGRrOWMzWW1HZWpkNVVqZ1JtRmhtOFdaekNhb1J4eXQ2RVMyN01EdzdsRDJMTWdIVmxrVFE1Q3dhWTUwRE9vZjFYa0VXdF9sbkFYWFVXejIyanU0d05ZOWJMcmN4dzBUdG5iMDdSajgyOUpJRFpibQ?oc=5
+https://news.google.com/rss/articles/CBMifEFVX3lxTE1TeWthSUpVekFTNVAxN0FXbk4xRV81S3dnRzFDbUVHNDE2c3ZlRVhfcUN2VXRQUl9oeWtER20yci1odWx5Z2JGWlVFRmxoOWo1Z3lmRWZzSmQ3a3FqTDFKamZqZS1zMjVfX1hoS2NUM0xXZDZWMWFaQ09nMnE?oc=5
+
+### Pflegereform 2027: Wann wird entschieden? Welche Termine jetzt wichtig sind und wann die nächste Reform kommt - Allgäuer Zeitung
+*GN Novelle Reform - 01.12. 11:59*
+
+Pflegereform 2027: Wann wird entschieden? Welche Termine jetzt wichtig sind und wann die nächste Reform kommt Allgäuer Zeitung
+
+https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbld0M2lIQUd1blg0YlRjTzllZ2RJcGk0eDNKWElvS0NqMXkwa09SaGhTWnJCS3pfZXdlVkpZRG1iYVoyU1dtX3ZwcEREdWdXMFVoOVBXX0RSVllpWVJXTHpFellYeHJWZ2o1TFdoS0pRdVdWdVh4Yi1Fc0REbmRCelA2OW51UXFrOUk2Qy1Va0V2eks4STlpN3h4SngxMGZveUJjcmpPRTl2NHNobUdpdHE5Z2FtbGd0ZG5yaEhtZ1Y?oc=5
+
+### Bayern schwächt Klimaziele ab: Umstrittenes Gesetz tritt in Kraft - Hit Radio FFH
+*GN tritt in Kraft - 01.12. 08:08*
+
+Bayern schwächt Klimaziele ab: Umstrittenes Gesetz tritt in Kraft Hit Radio FFH
+
+https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmxETWZLbm5hNkpOZnFFVGxpel9HaEx1emlhUWZPT0xlWTJFQU1sdS1JWkdUNnh1ODhmY3BidTdDUW5yNWRRZVU1RUItMlU2aHduVW1JSEhVWXZJWV9rTnZSZ01DOE84aWc1Mm1uWVpyZ19kazJJTEpnOXF6UVNXd29YaTVKMDhYdTd4cTh6cmJJVGhwTmluemRCQ0llazBhNnJRbm95VmJuUmVsdkJYUmlR?oc=5
+
+### Diese Gesetzesänderungen treten im Dezember in der Schweiz in Kraft - Watson
+*GN EU-Verordnung - 01.12. 07:05*
+
+Diese Gesetzesänderungen treten im Dezember in der Schweiz in Kraft Watson
+
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0JPVXpUTHdTN2lESEI5VnFFQjJyY0VhVnYxcXYzQUsxWE9qMERGSGp6Rld1dFQ1Rnh5cWFONVdsTnB2RkhfM19lTmhobnNfTFVqbXQwb1RsYk5ITGpuemRjNzRFY2U4RjlPUHJKVTNpRFhVSlZ2YnpleWMyNzdWVlZkWXhsOVViMGlQY1Q5MGxrMXVqbEp1UHQxMnNkWHFqVUdoenJfMlE?oc=5
+
+### Bund haftet für Impf­schäden / Pro­zess­auf­takt am IStGH gegen Duterte / Urteil gegen Sar­kozy bestä­tigt - LTO.de
+*GN Recht Fachpresse - 01.12. 06:25*
+
+Bund haftet für Impf­schäden / Pro­zess­auf­takt am IStGH gegen Duterte / Urteil gegen Sar­kozy bestä­tigt LTO.de
+
+https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3dPTWt2UG5wYkpiRlA4SVI1cmhod2pxMmZLaElZeXdjWmxZbWhVMm93UkptbTRUNG5zOWVsdVQxSU1sRGhJbXRLUDBBZUtNZV9fem1QRFRiSFJMdWJvVEhTNlIxUVdDN1J5b3JxbUxsbDd1Q1U4QVJHVjk0N3ctM1NkNWlCQU11Sy1JR1ZJd3VmYkhubTlXR2JmUTNZcElyaGgteURQTHM2a3BsMmF3UFNWeER3M3NyQ0E?oc=5
+
+### Klimaneutralität gestrichen? Bayerns umstrittenes neues Klimagesetz tritt in Kraft - Abendzeitung München
+*GN tritt in Kraft - 01.12. 06:15*
+
+Klimaneutralität gestrichen? Bayerns umstrittenes neues Klimagesetz tritt in Kraft Abendzeitung München
+
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVmZZMlpNRXlpNlZxZDZWVVRTSzY5T0pwYmNhcVljY2JWcXJuekJIS3JVQjhaQm5sYWJGTDNBY3dDeHZST3BGLWZNVno4cWNFN0xzSjM0VDRueHFlTG9CSUJjV01pZTAxYk1OazloQjIyWUZpTE1YVWVWSWZQUjd6bElDdldNMW9KMUlHSWo0NHQ3WVRfSzhlWDR3dnJzaHhvVE5oZnduOTZRdWtvcXhNMzlwOExPZndRd1lOMUlxSERiSnZKOVo2VFdHc1VEZTNzY2ZvUA?oc=5
+
+### Sat.1 NRW - Bundestag stimmt für Führerscheinreform - Joyn
+*GN Novelle Reform - 01.12. 00:40*
+
+Sat.1 NRW - Bundestag stimmt für Führerscheinreform Joyn
+
+https://news.google.com/rss/articles/CBMingFBVV95cUxPWDZhVUZVQkRWLWNvaU9IZ3NkamhRYWpXTzlBNElFT1BWQzNBSkRseUx3RnNGdnZlLXZ2V0RpRGRlQkU2X2lLU0NveUs1WmY0NTlFOHdlSlRaZk1iaXpOSjBBaDduN055T05iSGt6VXg1SnVxeDBEVEVBRnVGcnpsdnlBNjlTVmQ2V3Z4R2tIRTNqZ2FwUVduUFFBRFJOUQ?oc=5
+
+### Gesetzesradar öffentlicher Dienst / 1.15 Pflegeversicherungsreform 2027 - Haufe. Intelligenz, die bewegt.
+*GN Recht Fachpresse - 30.11. 21:49*
+
+Gesetzesradar öffentlicher Dienst / 1.15 Pflegeversicherungsreform 2027 Haufe. Intelligenz, die bewegt.
+
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTEhUMU91UEhYeWx3em40cFNfQk5HeDNxdmM2cHhaMWxfaGFmMExsZXN2RnEzUjNoMTl6YlVWMjE2azZqdDBDLS1qUHI0cTd0LWxCcGo0ZzY0Um5FbWN2WkZIeTMzRVdYdnJjYzE3bXFrZlZ4YWkwTXZDR01vR2l3ajZQZk9fNlJDX0pZWk1ORjk5eVRMU2pJT19nZ19ZT3Ftbm5iOWhGQURxdUpYNlktMXE3d0psemZ4?oc=5
+
+### Bundeshaushalt 2027: Bundestag beschließt mit 317 zu 260 Stimmen – wer zahlt, wer profitiert an der Börse? - AktienCheck.de
+*GN Bundestag Gesetz - 30.11. 21:24*
+
+Bundeshaushalt 2027: Bundestag beschließt mit 317 zu 260 Stimmen – wer zahlt, wer profitiert an der Börse? AktienCheck.de
+
+https://news.google.com/rss/articles/CBMirgFBVV95cUxOY2tsZlRsUndfUG04cjJwZHl6bWE0T29CTGZPWFBlT0NyUGpBbTNqQ0EwS2M1RGZWeVY1M01wVzlfcVhmOXdEQlBkWm1UV1dpVXZjTjI2UF9VVGEzUEw2alBtRWNkX0VJaDM5ajJXRXFuVkRQOVpoaDJ4SkJXSkNLR0xZQy0tTnl4VzRYdll1UTV6MHFlMlBDNl9kTjdpRHNBR1NqOUJ2eURNYklxVHc?oc=5
+
+### BGH klärt Grundsatzfrage: Bund haftet für Corona-Impfschäden - LTO.de
+*GN Recht Fachpresse - 30.11. 15:07*
+
+BGH klärt Grundsatzfrage: Bund haftet für Corona-Impfschäden LTO.de
+
+https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1JfWjhNOFFQRXYyWWRPRXJJOHdDdmRIUHVpa1oyejk3bDRWemFDWlRaUW1kcWVzVnYwbjhjRzRPRHQ3SC15Rjh6eFFmRkZMd1FFd1pZSW5Rb05RbTJtTnlkNzZVc09GN1BVOXhIUVZvcUpiYTgwbEpqV0xQbFNocVRHQVhPZTJKTmpQRFh2SEY0a1RYbTdCZm1fVEU?oc=5
 
 ### Der Bundeshaushalt 2027 ist im Bundestag beschlossen. Aber wie sieht es eigentlich im Auswärtigen Amt aus? Wir geben einen Überblick. @aussenminister hat in seiner Rede im Bundestag die besondere Rolle des Auswärtigen Amts unterstrichen. Damit d - Instagram
 *GN Bundestag Gesetz - 30.11. 14:27*
@@ -68,6 +138,13 @@ https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHgzVkpyQVBnNEpaNXdWbm9UM2l
 Der Bundeshaushalt 2027 ist im Bundestag beschlossen. Aber wie sieht es eigentlich im Auswärtigen Amt aus? Wir geben einen Überblick. @aussenminister hat in seiner Rede im Bundestag die besondere Rolle des Auswärtigen Amts unterstrichen. Damit d Instagram
 
 https://news.google.com/rss/articles/CBMiUkFVX3lxTE01UUp4d3ZhNGpNR1dRRlhQMGpsUFNRSm9qTkVNeGZZR3BZbVVSM0c5UWowc0I0VnYzR0FBVldWLXJMcXZla25sa0ZRTmpqdVFzTkE?oc=5
+
+### Fällt der Entlastungsbetrag 2027 weg? Bei Pflegegrad 1 laut Entwurf ja – beschlossen ist das noch nicht - Nacionale
+*GN Bundestag Gesetz - 30.11. 14:25*
+
+Fällt der Entlastungsbetrag 2027 weg? Bei Pflegegrad 1 laut Entwurf ja – beschlossen ist das noch nicht Nacionale
+
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTVVfcklBTWZyZHlqTUVKVWVlNkRTQjMzRElfS2xsaEZlQVMwM3o2LVpOenVoMkkxVEdFR2VpS2VpQV8zTTd6S3gySzRhazdfbTlzRWUtY08xOVpHTFdRV0d6ZHpJc1MwbFZKY29EQU1WNG05WHRadkg3U0pnbkdJQ1ZjM2lVZWpEM0FVYldzVC05NTNjTGk3YzU5ejBGTG01RnBaOVBMdlZwY0tyTUZ4YWJBeU1GdlFEUm53UVl5cWZMQQ?oc=5
 
 ### Pflegereform: Warum der Bundesrat Handschuhe und Desinfektionsmittel weiter gesondert finanzieren will - DerWesten
 *GN Bundestag Gesetz - 30.11. 13:10*
@@ -88,14 +165,7 @@ https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUJEaTRta1NTRlR0YVYyS0kzTWJ
 
 BGG-Reform: Behindertenbeauftragter warnt vor Rückschritten bei der Inklusion EU-Schwerbehinderung
 
-https://news.google.com/rss/articles/CBMi2gFBVV95cUxOam03cnRjVzB0TTFCYlJMNFo0Q3FsOVlNZVdzUElLMzNuM3lrT0VnS05YSi1VWUFsb0xMNlBCZmJBNGpiUlRJWER3UUFybnJkTHN1dXBVQmdCRlhnZ05nSXdUVWVRdjk2MjN2TkJ3S0J6WGJpYW1Pd0JkdF9qaFVJTVJHVXBVbFVodW1fNEo5czVRSjRTN1Uxd19VbDNuR1ZBY182UW9BNXk4d3BiYXdJVVRsRDZjaURqNVVqLWdfdkFJeWNNZmtZMkZuWmxZYnRMajhyN0FpSkdwUQ?oc=5
-
-### Tägliche Nachrichten 30 / 11 / 2026
-*EU-Kommission - 30.11. 10:59*
-
-European Commission Nachrichten des Tages Brussels, 30 Nov 2026 Kommission akzeptiert Verpflichtungen von Meta im Rahmen des Gesetzes über digitale Dienste zur Vereinfachung der Meldung illegaler Inhalte und zur Anfechtung d...
-
-https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2625
+https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQms2akltTktmWi11dVk4aDZDaGxXR0RrcFVDSlhOY1FDTlA5dUJaTE5QRWNuS1NndmVLa2tEX3V1Ul9rTXY3TWZVeXNPblkyaXMwVjhBZ0dqYlFYUWVKMFhEWGVTYlBWVGNGM1hjcEVkNkNTQUtHOEJLeVBoWlpOdGI2YjVpVkRpRWV4ZXRlblVZSmZBRU05S1VOb0VyeUJaVUpFMm5tZ09nX1VCc3pyTC05SHB0a3pDZFdZQ2k5WnVxMktNQTJ1R1BsVnl4cldwdERfMDU2Nmg4S3g1SDhZcUoxQWFxQmRNUHc?oc=5
 
 ### Zucker, Spirituosen, Strom: Bundestag beschließt Änderungen für 2027 - rundschau.de
 *GN Novelle Reform - 30.11. 08:54*
@@ -105,18 +175,25 @@ Zucker, Spirituosen, Strom: Bundestag beschließt Änderungen für 2027 rundscha
 https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWVRZzBFWG1EMDRBQ2R2RWJBRXFOa3JOTThwcG1XV296M0xuZGZvNnJQVVZhY2NYeWMxWG5qRDg5V2VQdExxdUpFYXh2M3F4eWlwZlpHVnBFcThvSGxlMXd5N01KaU5sTzVrSTZ4eml0U2ZndWV0bEgycDZZbFRadTB0WlVDSTR2SU9qeHozZ3lkMzBSckFUdVZEVQ?oc=5
 
 ### Einkommensteuer: Das sind die Reform-Pläne der Regierung für 2027 - wmn.de
-*GN Novelle Reform - 30.11. 08:53*
+*GN Steuer und Arbeit - 30.11. 08:53*
 
 Einkommensteuer: Das sind die Reform-Pläne der Regierung für 2027 wmn.de
 
 https://news.google.com/rss/articles/CBMizAFBVV95cUxNVWJFUmpnSFZDZGxJMXhZVGx2UlBPbnlBdUdXZWJ4dTZuR0pYTEgwWUItc0xiaVF0ZzFqQ253cmNSUzUzWlZDRDhrTFhCeGhDX0FtVjFLRWVsdlJwdGNpMVFhNlp3d1AzVjlSNkxIUVZCQkp5Z2RuRkJ6NmlHSXZmaXpEVHJEOHpaU2ZwZHFWNjBzSG1GRk1uZnFvazVvdTNFWXVrdk1BNjhVeWFlM1dVZm10NnZiSFZhTVp5cHZldm5GMUVPcWVFN3ZTeS0?oc=5
 
-### Pflegereform 2027: Wann wird entschieden? Welche Termine jetzt wichtig sind und wann die nächste Reform kommt - Allgäuer Zeitung
-*GN Novelle Reform - 30.11. 05:14*
+### Vorstände sollen in die gesetzliche Vorsorge - Börsen-Zeitung
+*GN Bundesgesetzblatt - 30.11. 07:36*
 
-Pflegereform 2027: Wann wird entschieden? Welche Termine jetzt wichtig sind und wann die nächste Reform kommt Allgäuer Zeitung
+Vorstände sollen in die gesetzliche Vorsorge Börsen-Zeitung
 
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTFVZkR0OWdKZlpnU1FLeDdEeFlXakFDblhpbEdxS0VMNWZSRDE4ZkFpel9sX0JLUTFuWXowMjJtaG1mZjh5STMyZm0wVjlQcFo3R25yLW9DUC03QjdOc181SXlIOUo4TmJKVTVGMzdYT1czMFdVS3kyU1NteWs4anU4OG4xREZvbW9ZOFlBX1VmMVExby1WWFp3aVdzZkJTWmM5QXdBZENrajhsa3BaREY5VHBYWURLUk01SlVmcnU?oc=5
+https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmN4OFFpWTBvVlpJMHZ0U1dCZ0JIajdISXBnc25la3owRGFCaEYxak5zdjZTNW4tQW5GRnlIQXJGaWVPbmlZV3BKYVhXWnluQU9vWVBPbnlGN2hFdnNnWmJlTENGcEpxSmtkZDJqTTFfQ2lIOEhpakVOWE9zOXhHN3VjSS1FdEFFVUY3SWRNVUstWXJHdzJ5aTlQM0g?oc=5
+
+### Gesetzgeber führt Hinweispflicht der Krankenkassen bei Beitragserhöhungen wieder ein - Haufe. Intelligenz, die bewegt.
+*GN Recht Fachpresse - 30.11. 05:00*
+
+Gesetzgeber führt Hinweispflicht der Krankenkassen bei Beitragserhöhungen wieder ein Haufe. Intelligenz, die bewegt.
+
+https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXRVbHlRcVhTbFVER2FoVUNkYy1LYXRJcl96Rk5Cd2J0SFE4RnVrUE5SLUdNMFZjUGlYYzBtQW56MTlGdmtYSjg3WFZ2VGd6cW15WkxERTVlTUxvWUY0cUwxYThlNFBUclI5TFhBRWlfX0p2ZEZQRExJaDFkdWJsdWVXV29icFV1S1kxWm01RjA5cHhtTlFvYndrS0Vmc3AxZE9rSlNXY1NmclZKVjhLUmlpZlFBR1J0Qk4ycXV5WU5TQUN6WFlTMmlR?oc=5
 
 ### Widerstand gegen Linnemanns Pflegereform: MV-Sozialministerin droht mit Stopp im Bundesrat – Protest angekündigt - Frankfurter Rundschau
 *GN Bundestag Gesetz - 29.11. 18:27*
@@ -125,6 +202,27 @@ Widerstand gegen Linnemanns Pflegereform: MV-Sozialministerin droht mit Stopp im
 
 https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1dwczdzVlU3M3owNklnaUVXOTBNcHM5QWJ4VEh2bkZZU0lhQlNvcmdtcDRnMjYyYnNWSlY5T19ZbXlGa3RQZkJod3RKYXA3WmRzUjh5OHdqMnMycDlGRUtzWUF2MnBaTUhLelRpRF9NMFlrM1QwOU1zREwwOWd5LTdCa2Z1WHh5SkVLd0xhMGZmTFFEbnFwNG9HcVlucERYQXc?oc=5
 
+### «Sieg für den Bundesrat»: Was das Ja zum Kriegsmaterialgesetz bedeutet - St. Galler Tagblatt
+*GN Bundestag Gesetz - 29.11. 16:26*
+
+«Sieg für den Bundesrat»: Was das Ja zum Kriegsmaterialgesetz bedeutet St. Galler Tagblatt
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxOQkRxUlFQVWV6bWdQMWE4N0Fob3cxdFRUbUxwUmNxa1BZWkMtdnhkU3JCVk9GeTZqZkVUdEpVRXhfb1JHdHhQQ3VCYmVsWVBTUHVfckYwYzBDQTMwSlhvZE9xdmdWVy1aQmtRSmJvUlNFTzdtU20zTk5FNldaLU9lSHZUVWRYNmNXQ2pqUjhINUdZckhGUEd4RmNHcWc1S1lhUEdCY3JnS050U1M0YmhfYw?oc=5
+
+### Digitale-Versorgung-Gesetz: Koalition legt Änderungsanträge vor - Aerzteblatt.de
+*GN Bundestag Gesetz - 29.11. 14:59*
+
+Digitale-Versorgung-Gesetz: Koalition legt Änderungsanträge vor Aerzteblatt.de
+
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGR3dDRTck5iMk41T19wdV9Mby0xd3hESWdXUTZSSjJEaFVVOXgtZ1N4c0lwNmRubXdjSkVIN1BSaHJ6bFRpZkRzTGxLSk1Nc0ZkSXZCUDI5V3RWUlY2WkdFbVF0M1V6bEtyVVlJYTZSdklSb3ZoTS1yd0R4X0JHdUtjd2dabzhfcGsxUXVSdkY2Z090VjVGT2xXSUdfNEs4NWJVNnNDZUJlb0FCd2g3N1I0MVdtVjNzdHMwbG1tcURuWXdqQ3V3YlkyaWxJS1Bw?oc=5
+
+### Nach dem Ja zu mehr Kriegsmaterialexporten steht der Bundesrat unter Zugzwang - Luzerner Zeitung
+*GN Bundestag Gesetz - 29.11. 14:12*
+
+Nach dem Ja zu mehr Kriegsmaterialexporten steht der Bundesrat unter Zugzwang Luzerner Zeitung
+
+https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1B3Z0dlNU04Y2hRWGJ1Qmd3MFVpbzhmWS1pOW9NeG1LZGdPUzNEQlNTMDZLUHdNYWpBVmZlQ1NESm9hcFY4SXRvMElpUXViUWZRcjRrX2ZJV1duVDZPdFVnU1VEcFF6akk1NmhtUWpCbG9ZREJFOWFlVThaMEtNZXNrNGpJc2ROc2RjdGlINFVJYmEzS0t2MFhqTEk?oc=5
+
 ### Schwerin droht mit Nein im Bundesrat zum Pflegeneuordnungsgesetz - upday News
 *GN Bundestag Gesetz - 29.11. 07:27*
 
@@ -132,66 +230,12 @@ Schwerin droht mit Nein im Bundesrat zum Pflegeneuordnungsgesetz upday News
 
 https://news.google.com/rss/articles/CBMipAFBVV95cUxNRzZNSG9zSFdSNTlyM2Y2RHV6MjN2eHR0Y19DVEtEeWdJb2RfMGo0ZHBkNFJCVjNjQmI1OTUxeElmbUNYWXdEUDVSWE9xQjJiUU1kWGN2OVZxWjdmWWgxaEpYdVBLNC1GVnctelcwMFFsYl9LOXhsRzhEbmZqYXMzV09TQTI5WnVDSEc1a1ZCNHVqR190bEtnd0pwdW9VZGVfTGEwNg?oc=5
 
-### Führerschein-Reform: Wieso Fahrstunden mit den Eltern umstritten sind - ka-news
-*GN Novelle Reform - 29.11. 04:46*
-
-Führerschein-Reform: Wieso Fahrstunden mit den Eltern umstritten sind ka-news
-
-https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1hmQlRCMGpGdjJURks0el9MVVBXX2t3ZURSQlkxRWVxdFlBQkVBTFQ4S0R0NWoydXNncDBGOU51M0JwTmE0a19wR21uNlk4NTVPZExqMlBEb2FhVW1JOFFVQ0xOZl9KYzVVQmNOOW5SaTR2YlpXVldibjB6cG9Sak5uNW01UklaWkJvcmlwMUp1T0p5b0dxdmwtV0ZHdHFfVi1NMTlfSzVMYUdEUFc4?oc=5
-
 ### Führerschein-Reform: Was sich bald bei Prüfungen und Fahrstunden ändern soll - ka-news
 *GN Novelle Reform - 29.11. 04:22*
 
 Führerschein-Reform: Was sich bald bei Prüfungen und Fahrstunden ändern soll ka-news
 
 https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlVUZHdrbVBKVjllRTNpcjhpLXEyLWEyNlRsMklmazJoSm9rNFE4QW1IM3E3Qnd6c3VHT2FmY200d2tpQmFHWDZmc2I2bWh4X1Blckl0T1ZTNzBOTzh1RDY3RGhyX0QxZFB0dnQ2Z0RDWmhhNVZRdk1wY2xwbXU0VnlWNURFaVJUN0ZWZDJFUDZTQ0Y2Yks0MjJqTnZqZGxtSlJoWkVlZXNUYVRBUldWWTgxSm1HLUJ3XzVYdVJlM1ZhTzMxY09rZFlpMmZ4Mm9ic2I0?oc=5
-
-### Regionalliga-Reform: Deutscher Fußball vor DFB-Bundestag vor Zerreißprobe - FAZ
-*GN Novelle Reform - 28.11. 06:42*
-
-Regionalliga-Reform: Deutscher Fußball vor DFB-Bundestag vor Zerreißprobe FAZ
-
-https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM3NVbklXQmRJYWh3Rmp6QmxUbzZhSHJ5LUJTcVMyRXlxMWhtNVBwcDNpVTkxWURsOUtPa2szbG1BTU8yRXpTQ1YyU2RPamUtVnJVTXRjbFhDZmJuS1dLZnlMN2Q4SC15Yk81c01YOC1Tam5QZkl0c2h0MjBKRmx2cFQwOVZZRk9GTlgzcDZVRVF0VFBiUkZRRDJwOWtNMnM4bmtqenpnN1I5MDljSVcxLXZ1T0xYbG9rNHpneDdfeE5iUUJWNEU1b1FnZlFsZzRBcnNv?oc=5
-
-### Bundesrat: Wichtiges Signal für effizienten Pflanzenschutz - Gabot.de
-*GN Bundestag Gesetz - 28.11. 06:16*
-
-Bundesrat: Wichtiges Signal für effizienten Pflanzenschutz Gabot.de
-
-https://news.google.com/rss/articles/CBMioAFBVV95cUxOWERId1JvZ1hTdGpoTFNiZTctMGxvR3d1TzZYdktkQnJNZXFYck5mQy1td01aV1Zkd2ZYQW9XdzVmNlZfU0RGZHNIRjFONnpmVFIxN3BpMEljdmZQSVp0Uk1GX3hxcmZDc2c1WjhQN3M0bWxXTElNVnBkN3JyUV9ZTFA3V185TEhXWERmanVJZkNfemdJM2tBV2pfaERJY1pT?oc=5
-
-### Haushalt durch Bundestag beschlossen - Es bleiben Fragen offen - Proplanta
-*GN Bundestag Gesetz - 28.11. 04:54*
-
-Haushalt durch Bundestag beschlossen - Es bleiben Fragen offen Proplanta
-
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeDVSbjRGVlN2amFIWFRSdFYxcS1wZEw2N1YzTUJKQ2ZRZHI2MmFBQmY5YTB5bG1ZeXNVdUptQk9qYU1LbkM4ZDlHOGF6SUpvT1FRZ2ZlWkJkVFpWOTVoNkY0WENkTVNiUEVEZ2xBa2NJYU10TkFfN293eFlUSGRjclpXbkRnMnlEalR6QmczNHo5ZDB3NzFvX3ZXWkR1WUN2alFWVVlRbURDeFlqWmF1M2hZUHhuT0JmYkhFczNPWUhNVWhSQTdmTUtNNWF0YXNxakp5WDJn?oc=5
-
-### Zuckersteuer beschlossen: »Zeitenwende in der Ernährungspolitik« - Gütsel
-*GN Steuer und Arbeit - 28.11. 03:23*
-
-Zuckersteuer beschlossen: »Zeitenwende in der Ernährungspolitik« Gütsel
-
-https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWE9PNTRrY0Q4ZTN1YWNLaS1SZ2tWY1Z5WnpZYnIwLVNZam1VUzE5MlpETFV4TWYzemNhM2U2R1RqY09DamZwRlJId1FMVUwyZ2czcDRMclI4LXM5MUV0SmI5OTc4M25jTkRDVHJ4ZWttb0s1ZEdpd0EyaFNCVTFFNi15amx0cmpuMGttNC1BaXgwX2pWazdBQXFDMGZmcENWNzc1TkdDcUI?oc=5
-
-### § 33 Grundbuchrecht / 1. Gesetzliches Rangverhältnis - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 27.11. 18:58*
-
-§ 33 Grundbuchrecht / 1. Gesetzliches Rangverhältnis Haufe. Intelligenz, die bewegt.
-
-https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXZFZjhRSnR3dWh3QWU1aGJXaDZ0WjhqeC1WUjNocm5FbllYSUNyV1ZMa1ZXckZFUUczLWhCY0R5bnBLUUpIbnhzV0Z3aGlOVHJPMW9VUVh1Y1VLV19IaWZLZmxrX2I5ZUVFcnIzQkhmVmJMc3JDUjU3MnVpRFVhVFhHWUZINkJBLWNrRy1wXzA1bzBnTlNxenRfU2I?oc=5
-
-### 21/9467: Kleine Anfrage Erkenntnisse über Auswirkungen des Gesetzes zur Beschleunigung des Wohnungsbaus und zur Wohnraumsicherung - Belebung für den Wohnungsbau oder Instrument mit wenig Wirkung (PDF)
-*BT Drucksachen - 27.11. 11:00*
-
-https://dserver.bundestag.de/btd/21/094/2109467.pdf
-
-### Evaluation des Berufsbildungsgesetzes
-*BT heute im bundestag - 30.11. 14:26*
-
-Bildung, Familie, Senioren, Frauen und Jugend/Unterrichtung Die Bundesregierung hat den Bericht über die Evaluations- und Prüfaufträge zur Novelle des Berufsbildungsgesetzes (BBiG) 2020 als Unterrichtung vorgelegt.
-
-https://www.bundestag.de/presse/hib/kurzmeldungen-1239144
 
 ### Bundeszuschuss entlastet bei Stromkosten
 *BReg Artikel - 30.11. 09:30*
@@ -217,7 +261,7 @@ https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-krisenvorsorge-123852
 ### Abstimmung über das Baugesetzbuch-Upgrade
 *BT Aktuelle Themen - 30.11. 01:59*
 
-Der Bundestag entscheidet am Donnerstag, 7. Dezember 2026, über den Gesetzentwurf der Bundesregierung zur Modernisierung des Städtebau- und Raumordnungsrechts (21/6588(Dokument, öffnet ein neues Fenster), 21/7735(Dokument, öffnet ein neues Fenster)), das sogenannte Baugesetzbuch-Upgrade. Dazu wird der Ausschuss für Wohnen, Stadtentwicklung, Bauwesen und Kommunen eine Beschlussempfehlung abgeben und der Haushaltsausschuss einen Bericht gemäß Paragraf 96 der Geschäftsordnung des Bundestages zur Finanzierbarkeit vorlegen. Außerdem wird über drei Anträge der Fraktion Bündnis 90/Die Grünen abgestim
+Der Bundestag entscheidet am Donnerstag, 10. Dezember 2026, über den Gesetzentwurf der Bundesregierung zur Modernisierung des Städtebau- und Raumordnungsrechts (21/6588(Dokument, öffnet ein neues Fenster), 21/7735(Dokument, öffnet ein neues Fenster)), das sogenannte Baugesetzbuch-Upgrade. Dazu wird der Ausschuss für Wohnen, Stadtentwicklung, Bauwesen und Kommunen eine Beschlussempfehlung abgeben und der Haushaltsausschuss einen Bericht gemäß Paragraf 96 der Geschäftsordnung des Bundestages zur Finanzierbarkeit vorlegen. Außerdem wird über drei Anträge der Fraktion Bündnis 90/Die Grünen abgesti
 
 https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-staedtebau-1238510
 
@@ -270,15 +314,79 @@ Der Bundestag debattiert am Donnerstag, 10. Dezember 2026, über einen Antrag mi
 
 https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-jugendschutz-1238528
 
-### Etat im Zeichen von Wohlstand und Sicherheit
-*BReg Artikel - 27.11. 11:45*
-
-Der Deutsche Bundestag hat den Bundeshaushalt 2027 beschlossen. Der Etat schafft die finanziellen Grundlagen, um Sicherheit, Beschäftigung und Wohlstand in Deutschland langfristig zu sichern.
-
-https://www.bundesregierung.de/breg-de/aktuelles/bundeshaushalt-2027-2446026
-
 
 ## EU-Recht
+
+### Umsetzung der Corporate Sustainability Reporting Directive
+*BT heute im bundestag - 01.12. 13:46*
+
+Recht und Verbraucherschutz/KleineAnfrage In einer Kleinen Anfrage thematisiert die Fraktion Bündnis 90/Die Grünen die bislang ausgebliebene Umsetzung der Corporate Sustainability Reporting Directive (CSRD).
+
+https://www.bundestag.de/presse/hib/kurzmeldungen-1239464
+
+### CELEX:32024D1472R(01)
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+The corrigendum does not concern the English version.
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32024D1472R(01)
+
+### CELEX:32026R2658: Commission Implementing Regulation (EU) 2026/2658 of 30 November 2026 amending Annexes V and XIV to Implementing Regulation (EU) 2021/404 as regards the entries for Canada, the United Kingdom and the United States in the lists of third countries, territories, or zones thereof authorised for the entry into the Union of consignments of poultry and germinal products of poultry, and of fresh meat of poultry and game birds
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2658
+
+### CELEX:32026R2652: Commission Implementing Regulation (EU) 2026/2652 of 25 November 2026 amending Implementing Regulation (EU) 2024/2424 as regards administrative changes to the Union authorisation for the single biocidal product SANICALCO S
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2652
+
+### CELEX:32026R2634: Commission Implementing Regulation (EU) 2026/2634 of 30 November 2026 amending Implementing Regulation (EU) 2022/1646 as regards the calculation of minimum sampling frequencies
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2634
+
+### CELEX:32026R2629: Commission Implementing Regulation (EU) 2026/2629 of 30 November 2026 amending Annexes I and XVIII to Implementing Regulation (EU) 2021/404 as regards the entry for Ceuta and Melilla in the list of third countries or territories, or zones thereof authorised for the entry into the Union of consignments of certain dairy products
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2629
+
+### CELEX:32026D2200: Political and Security Committee Decision (CFSP) 2026/2200 of 25 November 2026 extending the mandate of the Head of Mission of the European Union Integrated Border Management Assistance Mission in Libya (EUBAM Libya) (EUBAM Libya/1/2026)
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2200
+
+### CELEX:32026D2661: Council Decision (CFSP) 2026/2661 of 30 November 2026 in support of the International Partnership for Nuclear Disarmament Verification (IPNDV)
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2661
+
+### CELEX:32026D2662: Decision (EU) 2026/2662 of the European Parliament and of the Council of 25 November 2026 empowering France to accede to the Inter-American Convention for the Protection and Conservation of Sea Turtles
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2662
+
+### CELEX:32026R2651: Commission Implementing Regulation (EU) 2026/2651 of 25 November 2026 laying down rules for the application of Regulation (EU) 2024/1938 of the European Parliament and of the Council as regards the information to be provided in an application for authorisation as an establishment importing substances of human origin
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2651
+
+### CELEX:32021R2306R(07)
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+The corrigendum does not concern the English version.
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32021R2306R(07)
+
+### CELEX:32026L2653: Council Directive (EU) 2026/2653 of 30 November 2026 amending Directive 2006/112/EC as regards the extension of the application period of the optional reverse charge mechanism in relation to supplies of certain goods and services susceptible to fraud and of the Quick Reaction Mechanism against VAT fraud
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2653
+
+### CELEX:32026R2625: Commission Implementing Regulation (EU) 2026/2625 of 30 November 2026 laying down rules for the application of Directive 2009/138/EC of the European Parliament and of the Council as regards technical information for the calculation of technical provisions and basic own funds for reporting with reference dates from 30 September 2026 until 30 December 2026
+*EUR-Lex Amtsblatt L - 30.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2625
 
 ### CELEX:32026D2591: Council Decision (EU) 2026/2591 of 9 November 2026 on the signing and provisional application of the Agreement between the European Union and Australia on the participation of Australia in Union programmes
 *EUR-Lex Amtsblatt L - 29.11. 23:00*
@@ -292,11 +400,6 @@ The corrigendum does not concern the English version.
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32013R1195R(02)
 
-### CELEX:32026R2640: Commission Implementing Regulation (EU) 2026/2640 of 23 November 2026 prohibiting fishing operations for sandy ray in United Kingdom and Union waters of 6a, 6b, 7a-c and 7e-k for fishing vessels flying the flag of a Member State of the European Union, as well as fishing for such stock without a vessel in those areas
-*EUR-Lex Amtsblatt L - 29.11. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2640
-
 ### CELEX:32026R2646: Commission Implementing Regulation (EU) 2026/2646 of 23 November 2026 amending or repealing certain regulations on the classification of goods in the Combined Nomenclature
 *EUR-Lex Amtsblatt L - 29.11. 23:00*
 
@@ -307,10 +410,10 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2646
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2631
 
-### CELEX:32026R2630: Commission Implementing Regulation (EU) 2026/2630 of 22 November 2026 on the registration of the geographical indication Salam Poiana Mărului (PGI) in the Union register of geographical indications pursuant to Regulation (EU) 2024/1143 of the European Parliament and of the Council
+### CELEX:32026R2640: Commission Implementing Regulation (EU) 2026/2640 of 23 November 2026 prohibiting fishing operations for sandy ray in United Kingdom and Union waters of 6a, 6b, 7a-c and 7e-k for fishing vessels flying the flag of a Member State of the European Union, as well as fishing for such stock without a vessel in those areas
 *EUR-Lex Amtsblatt L - 29.11. 23:00*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2630
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2640
 
 ### CELEX:22026A02592: Agreement between the European Union and Australia on the participation of Australia in Union programmes
 *EUR-Lex Amtsblatt L - 29.11. 23:00*
@@ -321,6 +424,11 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026A02592
 *EUR-Lex Amtsblatt L - 29.11. 23:00*
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2627
+
+### CELEX:32026R2630: Commission Implementing Regulation (EU) 2026/2630 of 22 November 2026 on the registration of the geographical indication Salam Poiana Mărului (PGI) in the Union register of geographical indications pursuant to Regulation (EU) 2024/1143 of the European Parliament and of the Council
+*EUR-Lex Amtsblatt L - 29.11. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2630
 
 ### CELEX:32026R1763R(01)
 *EUR-Lex Amtsblatt L - 29.11. 23:00*
@@ -341,120 +449,113 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32018L0957R(02)
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2577
 
-### CELEX:32024D2840R(01)
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+### Commissioner Roswall's speech at a Press Point during a visit of the Belpaire building
+*EU-Kommission - 01.12. 16:04*
 
-The corrigendum does not concern the English version.
+European Commission Speech Brussels, 01 Dec 2026 Ladies and gentlemen, As you know we are putting the finishing touches on the new Circular Economy Act. To me this building perfectly captures what we are tryin...
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32024D2840R(01)
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2656
 
-### CELEX:32026D2296R(01)
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+### Remarks by Executive Vice-President Fitto on the 10th Cohesion Report
+*EU-Kommission - 01.12. 15:59*
 
-The corrigendum does not concern the English version.
+European Commission Speech Brussels, 01 Dec 2026 Good afternoon, First, let me apologise for the delay in presenting this important Report to the press. Unfortunately, I could not be in Strasbourg last week. T...
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2296R(01)
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655
 
-### CELEX:32024D1455R(01)
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+### Speech by Commissioner Albuquerque at the Kangaroo Group event on the Competitiveness of the Banking Sector and the Single Market in Banking
+*EU-Kommission - 01.12. 15:25*
 
-The corrigendum does not concern the English version.
+European Commission Speech Brussels, 01 Dec 2026 Good afternoon, many thanks to the Kangaroo group for organising this timely debate. It is a pleasure to be here. Happy to see so many familiar faces in the cro...
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32024D1455R(01)
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2652
 
-### CELEX:32026R2534: Regulation (EU) 2026/2534 of the European Parliament and of the Council of 21 October 2026 amending Regulation (EU) 2017/2107 laying down management, conservation and control measures applicable in the Convention area of the International Commission for the Conservation of Atlantic Tunas (ICCAT), Regulation (EU) 2018/975 laying down management, conservation and control measures applicable in the South Pacific Regional Fisheries Management Organisation (SPRFMO) Convention Area, Regulation (EU) 2019/833 laying down conservation and enforcement measures applicable in the Regulatory Area of the Northwest Atlantic Fisheries Organisation, Regulation (EU) 2021/56 laying down management, conservation and control measures applicable in the Inter-American Tropical Tuna Convention, Regulation (EU) 2022/2056 laying down conservation and management measures applicable in the Western and Central Pacific Fisheries Convention Area, Regulation (EU) 2022/2343 laying down management, conservation and control measures applicable in the Indian Ocean Tuna Commission (IOTC) Area of Competence, and Regulation (EU) 2023/2053 establishing a multiannual management plan for bluefin tuna in the eastern Atlantic and the Mediterranean
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+### Speech by Commissioner Šefčovič at the EU Investment and Business Forum in Argentina
+*EU-Kommission - 01.12. 14:05*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2534
+European Commission Speech Buenos Aires, 01 Dec 2026 Thank you Minister Quirno, and good morning, ladies and gentlemen. It is wonderful to be here in Buenos Aires, which for centuries has acted as a gateway to the...
 
-### CELEX:32026D2611: Commission Implementing Decision (EU) 2026/2611 of 26 November 2026 amending Implementing Decision (EU) 2024/2944 as regards harmonised standards for domestic cooking appliances burning gas and automatic shut-off valves for gas burners and gas appliances, drafted in support of Regulation (EU) 2016/426 of the European Parliament and of the Council
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2647
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2611
+### Global Gateway continues to mobilise growing investments and to deliver strategic benefits for the EU and its partners
+*EU-Kommission - 01.12. 13:09*
 
-### CELEX:32026R2092: Commission Delegated Regulation (EU) 2026/2092 of 18 September 2026 amending Delegated Regulation (EU) 2022/1644 as regards certain criteria for the selection of samples
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+European Commission Press release Brussels, 01 Dec 2026 Today, the Global Gateway Board reviewed progress on the implementation of Global Gateway, its growing portfolio of investment partnerships, and their contribution to shared strategic objectives. It confirmed that the EU's strategy for sustainable investment and connectivity around the world, continues to mobilise significant investments beyond its original ambition of €300 billion for the 2021–2027 period.
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2092
+https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2645
 
-### CELEX:32026D2642: Political and Security Committee Decision (CFSP) 2026/2642 of 24 November 2026 on the reconfirmation of the authorisation of the European Union military operation in the Mediterranean (EUNAVFOR MED IRINI) (EUNAVFOR MED IRINI/5/2026)
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+### Readout of the meeting between Commissioner Šefčovič and Foreign Minister Quirno
+*EU-Kommission - 01.12. 12:08*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2642
+European Commission Statement Buenos Aires, 01 Dec 2026 EU-Argentina: Commissioner Šefčovič and Foreign Minister Quirno reaffirm strong economic partnership and cooperation on sustainable trade - readout On the marg...
 
-### CELEX:32023R0956R(05)
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2643
 
-The corrigendum does not concern the English version.
+### Kommission begrüßt politische Einigung über ein digitales EU-Reisesystem für einfacheres und sichereres Reisen
+*EU-Kommission - 01.12. 11:02*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32023R0956R(05)
+European Commission Pressemitteilung Brussels, 01 Dec 2026 Die Kommission begrüßt die heutige politische Einigung des Europäischen Parlaments und des Rates über neue Vorschriften zur Einrichtung eines digitalen EU-Reisesystems. Reisende können ihre digitalen Reiseausweise erstellen und einreichen, bevor sie in den oder aus dem Schengen-Raum reisen.
 
-### CELEX:32026D2602: Commission Implementing Decision (EU) 2026/2602 of 25 November 2026 renewing the authorisation for placing on the market of products containing, consisting of or produced from genetically modified soybean MON 87769 pursuant to Regulation (EC) No 1829/2003 of the European Parliament and of the Council (notified under document C(2026) 8329)
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2641
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2602
+### Entry into force or application of EU legislation - Key milestones (1 - 31 December)
+*EU-Kommission - 01.12. 11:00*
 
-### CELEX:32026R2617: Commission Delegated Regulation (EU) 2026/2617 of 9 July 2026 supplementing Regulation (EU) 2024/3012 of the European Parliament and of the Council by establishing the certification methodologies for carbon farming activities
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+European Commission Factsheet Brussels, 01 Dec 2026 Entry into force or application of EU legislation - Key milestones (1 - 31 December) Entry into force or application of EU legislation - Key milestones (1 - ...
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2617
+https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2640
 
-### CELEX:32024L0782R(01)
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+### Kommission kommt zu dem Schluss, dass Zypern bereit ist, sich vollständig in den Schengen-Raum zu integrieren
+*EU-Kommission - 01.12. 10:58*
 
-The corrigendum does not concern the English version.
+European Commission Pressemitteilung Brussels, 01 Dec 2026 Die Europäische Kommission ist heute zu dem Schluss gekommen, dass Zypern alle erforderlichen Maßnahmen ergriffen hat, um die Voraussetzungen für eine vollständige Schengen-Mitgliedschaft zu erfüllen. Mit der heutigen Annahme schließt die Kommission einen wichtigen Schritt zur Aufnahme Zyperns in den Schengen-Raum ab. Es wird nun Sache des Rates sein, über die vollständige Anwendung des Schengen-Besitzstands in Zypern und die Aufhebung der Kontrollen an den Binnengrenzen zu entscheiden.
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32024L0782R(01)
+https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2639
 
-### CELEX:32026L2610: Directive (EU) 2026/2610 of the European Parliament and of the Council of 25 November 2026 amending Directive 1999/62/EC as regards the variation of charges for heavy-duty vehicles based on their CO2 emissions and to clarify and simplify certain provisions (Text with EEA relevance)
-*EUR-Lex Amtsblatt L - 26.11. 23:00*
+### Tägliche Nachrichten 01 / 12 / 2026
+*EU-Kommission - 01.12. 10:43*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2610
+European Commission Nachrichten des Tages Brussels, 01 Dec 2026 Kommission gibt grünes Licht für Spaniens siebten und letzten Zahlungsantrag in Höhe von 25,9 Mrd. EUR im Rahmen von NextGenerationEUGestern gab die Europäische...
 
-### Remarks by Commissioner Šefčovič at the press conference following the Foreign Affairs Council (Trade)
-*EU-Kommission - 30.11. 15:30*
-
-European Commission Speech Brussels, 30 Nov 2026 Good afternoon. Today's agenda was indeed packed, so let me focus on the main things. Beginning with EU-U.S. trade relations, where our efforts to restore stabi...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633
-
-### Introductory remarks by Commissioner Kubilius at the Implementation Dialogue on Space
-*EU-Kommission - 30.11. 14:08*
-
-European Commission Speech Brussels, 30 Nov 2026 Distinguished representatives of Europe's space industry, Ladies and gentlemen, Welcome, and thank you for being here in Brussels for this second Implementati...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2632
-
-### Kommission gibt grünes Licht für Spaniens siebten und letzten Zahlungsantrag in Höhe von 25,9 Mrd. EUR im Rahmen von NextGenerationEU
-*EU-Kommission - 30.11. 09:43*
-
-European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat heute den siebten und letzten Zahlungsantrag Spaniens in Höhe von 25,9 Mrd. EUR im Rahmen der Aufbau- und Resilienzfazilität, dem Kernstück von NextGenerationEU, teilweise grünes Licht gegeben.
-
-https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2622
-
-### Kommission gibt Rumäniens Antrag auf Abschlusszahlung in Höhe von 6 Mrd. EUR im Rahmen von NextGenerationEU teilweise grünes Licht
-*EU-Kommission - 30.11. 09:41*
-
-European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat heute den sechsten und letzten Zahlungsantrag Rumäniens in Höhe von 6 Mrd. EUR im Rahmen der Aufbau- und Resilienzfazilität, dem Kernstück von NextGenerationEU, teilweise grünes Licht gegeben.
-
-https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2621
-
-### Kommission gibt grünes Licht für Abschlusszahlungsantrag der Slowakei in Höhe von 647 Mio. EUR im Rahmen von NextGenerationEU
-*EU-Kommission - 30.11. 09:39*
-
-European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat heute den neunten und letzten Zahlungsantrag der Slowakei in Höhe von 647 Mio. EUR im Rahmen der Aufbau- und Resilienzfazilität, dem Kernstück von NextGenerationEU, teilweise grünes Licht gegeben.
-
-https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2620
-
-### Presseerklärung von Präsidentin von der Leyen mit Jim Hagemann Snabe, Beauftragter der Europäischen Kommission für industrielle KI, zum Konzept „Europas Chance für industrielle KI“
-*EU-Kommission - 30.11. 09:23*
-
-European Commission Erklärung Brussels, 30 Nov 2026 Guten Morgen. Wir sind heute hier, um die Blaupause für industrielle KI entgegenzunehmen. Die künstliche Intelligenz gewinnt für unser tägliches Leben zunehmend...
-
-https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2618
+https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2638
 
 
 ## Steuern und Abgaben
+
+### Grundsteuer in Breitungen: Hebesatz steigt, Steuer nicht unbedingt - inSüdthüringen
+*GN Steuer und Arbeit - 01.12. 16:36*
+
+Grundsteuer in Breitungen: Hebesatz steigt, Steuer nicht unbedingt inSüdthüringen
+
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2E4NXl4VEszdWVnUXUwb0NWZkNVTDF5NThBb2I0VWFtME8ybE00UlNNS05YOVFSVHJoNDBlRFFzc2NCRXpXaEZFcU16VVBMQ3doU3BGUGR0c1VVaHQxREhIZ2ZXWkZReXVadnZ6Q0ZzSzlnYmp5YjNZWVpkRkYwOGNVeENZQW1leUk2ZkZUZkViNVRJX1hOMXllbmo1WXBpRFlEc05HdUJRUld0TWpXMFpSb1N1cU9qc0RnVWZ2Tkc2VGJLYlI0WTdVa19ENzhNVnozajV2REhheGQwbmc?oc=5
+
+### Rentenreform der Merz-Regierung: Diese Jahrgänge ab 1965 sind dabei besonders betroffen - Gegen Hartz IV
+*GN Novelle Reform - 01.12. 14:28*
+
+Rentenreform der Merz-Regierung: Diese Jahrgänge ab 1965 sind dabei besonders betroffen Gegen Hartz IV
+
+https://news.google.com/rss/articles/CBMitwFBVV95cUxOOXVSbXFQWWI0RDRnS3Q4dThaa2VmTWttaEJEV0c2MEdwSmNjamQxSzUwUDhZcXhpLWVWS0RhOEZSTTllNkRPY2FZQ21JVFIyMXQ2bmEtalYxQ2U3aUkzNFRJSm1UT2hYT0xTTFhfc2FjVS1wM1R2OXFsWG5Ba1JmdjFzeHJPUmdneFV2QWZBZVNoMjBLQk5NRmdqY2x2WWVpQjJHblZMSzFmRjVjNHlVbkZxeVlONXM?oc=5
+
+### Fragen zum Wohngeld für selbstnutzende Eigentümer
+*BT heute im bundestag - 01.12. 13:46*
+
+Wohnen, Stadtentwicklung, Bauwesen und Kommunen/KleineAnfrage Um das Wohngeld für selbstnutzende Eigentümer geht es in einer Kleinen Anfrage der AfD-Fraktion.
+
+https://www.bundestag.de/presse/hib/kurzmeldungen-1239458
+
+### Abkehr von der „Rente mit 63“: Regierung einigt sich bei der Rentenreform - Politik - SZ.de - SZ.de
+*GN Novelle Reform - 01.12. 13:01*
+
+Abkehr von der „Rente mit 63“: Regierung einigt sich bei der Rentenreform - Politik - SZ.de SZ.de
+
+https://news.google.com/rss/articles/CBMiugFBVV95cUxONXppTjJqZUxxTElvN2V1VGtHYm55eGdpWVNseUViRWtnVWY1TG5ZQTlPSml0N3U3WlEyN0hIRFEwODcxbHZGa2VObGEtSURBd05ySERvaHpRdnUzZzROTjZ5aW16c0RFQW4tYVRHOUtGU285dWs5ZDFhcFE1NU5hUGVwTDZXVERNeEx0WThDOHoyeC1PWXkwMXZxejQzajY1MWxqaGttN2JKNnV0OEdwenRJUkNyWDM2QUE?oc=5
+
+### Nach Nacht-Krisengesprächen: Rente mit 63 halbiert – Ab Jahrgang 1964 erst ab 66 abschlagsfrei - Frankfurter Rundschau
+*GN Bundestag Gesetz - 01.12. 10:52*
+
+Nach Nacht-Krisengesprächen: Rente mit 63 halbiert – Ab Jahrgang 1964 erst ab 66 abschlagsfrei Frankfurter Rundschau
+
+https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjg1UUxJVWMxS0QzV1NLVWpZV2VCS1hwUGRZRS1CUUNjOVFIbk43TTJ0VFZWMFNBcTVvckZ1Qmd2dzhLM1RsemFYQ3c2Q00wSGpfU2ZtbFhOblhCOXhKdHM5cXZzVGZNMnFENWNqeUFod1dXOXY4V0s0Si1rck9hRk9YYzh0bFZCaTVhYkVwdGU0NUlEcXd5TS1mcDk0RFBwSTd3?oc=5
 
 ### Wettinger Gemeinderat warnt vor neuer Steuererhöhung - Badener Tagblatt
 *GN Steuer und Arbeit - 30.11. 16:23*
@@ -463,40 +564,12 @@ Wettinger Gemeinderat warnt vor neuer Steuererhöhung Badener Tagblatt
 
 https://news.google.com/rss/articles/CBMirwFBVV95cUxPbE1NTFFxVno1UmV3a1lVbTFENU83ems0SmJXNGZ3SHdJU2ZxRDNSTE13S0xkY0JzTjc1d0ZfQW8wMnltbFFiUHRLV2liZjFOTDMyZDJ2MXRRQ2Rjb0RHQ3k5azZzRHdPNWc5NEgtUFFhM1BpVVk4LTA3RmMzRFM0Zl8xX2F2M3R4QWxMRXFmNHF6eTVpRE1mYzJ5VmEzSjFJNVdweWJQNHQ1UkZZemJN?oc=5
 
-### Neuer Bahn-Fahrplan, digitaler Führerschein und Steuerfrist: Das ändert sich im Dezember - Joyn
-*GN Steuer und Arbeit - 30.11. 16:02*
-
-Neuer Bahn-Fahrplan, digitaler Führerschein und Steuerfrist: Das ändert sich im Dezember Joyn
-
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1dBMGs5Tm9QaFJ5blBRRkJNenBIZzREbVFaaUtYbXMxX2hmVWgyZHRIX05FZkRvVnllbFYzaUFuWFMxU3FnUVpwN3lUS2ZscDMwUjdSQVl6aFE4ZUN2UTZXZkI0X0VIdzE2QWZVSkxuVEh1Y1VLUHcwaU1OOTlpYThEZk8wbHNtaGszeG5aQU9HWENBanJEdXM0N29zT1N0RHRmRG9rLS13Zkk?oc=5
-
 ### Wohngeld mit Haken: 2027 soll es keine Kürzung geben, aber auch keine Erhöhung - Merkur
 *GN Bundestag Gesetz - 30.11. 09:26*
 
 Wohngeld mit Haken: 2027 soll es keine Kürzung geben, aber auch keine Erhöhung Merkur
 
 https://news.google.com/rss/articles/CBMixwFBVV95cUxOc3BqLVdzZHlWeC1mRlFNZVZqR04wam9TSXdPX1hlclVuNW5YOFB1Wm5qa2FhSDBGNU01aEREcmFWTEJrREhqa3lOclF5TWpuYzh3Nk1yeWVSMnZ2RU1UdnBFMGJaYm02bmpGNU1pSWRHaEdva0pCOGxVOWVSYUowYWpleVZpWFQxMWUtVTBYa2hzUVpKRGlOV3lVa2taTGYtaWxyUG8zcmFjcDNWajZubVRMeFQtM1h3eWtlTjBOMHRmNzcxZ1k0?oc=5
-
-### Rentenreform: Annika Klose bremst Merz’ Kabinettsplan - ad-hoc-news.de
-*GN Novelle Reform - 30.11. 07:55*
-
-Rentenreform: Annika Klose bremst Merz’ Kabinettsplan ad-hoc-news.de
-
-https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFh1Qlg1c0tsNFM5bmZOR2NSWmswdk1FN19ZcWhERmQ1Z1NoZGM3ZnM4REs1RFRQdndqU2EyMzJHTEFWZXZWUXU3ZmYxSHdYaVlRVXQ4ZU9mTEhjd0FIVjBzRzZIV2t3clREaEVONHlxaG00N0dMRm9ONXBoOWJJVDhmeDJZNElFUjVFZXZzcFdYSEMtT0pDNEVRTQ?oc=5
-
-### Kolumbiens Steuerplan könnte Bierpreise um fast 50 Prozent steigen lassen, warnen Händler - Vinetur
-*GN Steuer und Arbeit - 29.11. 15:42*
-
-Kolumbiens Steuerplan könnte Bierpreise um fast 50 Prozent steigen lassen, warnen Händler Vinetur
-
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUxMWTdHRFBSeGpCUDdHeVB1bEtNODExUkdiRF9kRHdLdE9lRjhLT3diSzNhRWx5U3lpdzE2dkRXeUczeHJpd01KSGpzUnJKbVk2aTBXWFl3RTNfd0tWdlEwNUNXRWdRbU8xQzZETHhRMUJESXJlUFNZakN4a0tuVnE1V3ZVSTFrTnVrS2dpWHRnRUNUWmQzVlV5OF9vY3p4djFoNFRRcnlRVDVKN3NVTGV3aXBtZWlmYklZ0gHAAUFVX3lxTE5PVG1OQkd6MDRqU2l2OUhmTlFFU1VycVBLVWNoVEl2ZVYxbWk1blRuZWNOY182Njk3R1VldlFFT2NkYUtZREpFTlFDaUJ4QlRLN3ZfQnJwRlo4cUhzQ2tPU0lWNDlicjBka2V4cFA2NVVzUmNoWmM3OW1Iek50eF9Yd1doQlpFMFpQcGlxSmgtZ0RGZThLX0xqUmxsVDBmMGdCQ2pnOTNLV2ltVFFqNUc4TFhVeGFsa2dkdm9lY3diUQ?oc=5
-
-### Bundesregierung: Die SPD riskiert die Rentenreform. Das ist ein schwerer Fehler - Meinung - SZ.de - SZ.de
-*GN Novelle Reform - 29.11. 10:15*
-
-Bundesregierung: Die SPD riskiert die Rentenreform. Das ist ein schwerer Fehler - Meinung - SZ.de SZ.de
-
-https://news.google.com/rss/articles/CBMilAFBVV95cUxOOG4wNEFBQmx6UHdZMkVRdmIwV2ZfcllfdUhyOXlLOGJRbDE3TnhHQndKY3FLMExCYmZQNkh5M1VxOHkzRnpGdF82bDAzN2VDZUFMeGdfeWZHMUM2SVFfRV9XLWRwMFNNSlk1Zl9sLWh0RkdpLWRzaFo2dlpEWm8tY2liWWs2bk9rbHo2N2NTajVTWTJW?oc=5
 
 ### Rente: Neues Verbot der Merz-Regierung – es trifft zahlreiche Empfänger ab Januar - futurezone.de
 *GN Bundesgesetzblatt - 29.11. 07:15*
@@ -505,98 +578,46 @@ Rente: Neues Verbot der Merz-Regierung – es trifft zahlreiche Empfänger ab Ja
 
 https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeTN0WHdMOFYxRy1yckdYWTViMVpob2tPWW14MWk5aHB3OHBCbDBFckoxbmZTcVNOTE5hc0k2ZmtDV2J5cjFuVGVDTHRuSWxlMXM4Zkc3MXhVZ1hSTVp1Mzd2T0Nqb3h3VXJwd1Nyc2UwTFpkeFROM2N0eGFiTGJVZ2JiaVFPMWlPNDJYN3JVTW51U2lXdGVKNC12U200eGFmZldZMEFMT0lpYmV3a2xVMG9vejFhSWN2dy1XRlVKaE0zUTNCemU3NVFDNnY2MHpteTJIVXpKQVdtN0oxUmxV?oc=5
 
-### Jahressteuergesetz 2026 / 7.3 Steuergeheimnis (§ 30 Abs. 6 AO) - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 28.11. 09:31*
+### Wirkung des Investitionsboosters nicht beziffert
+*BT heute im bundestag - 01.12. 13:46*
 
-Jahressteuergesetz 2026 / 7.3 Steuergeheimnis (§ 30 Abs. 6 AO) Haufe. Intelligenz, die bewegt.
+Finanzen/Antwort Die Bundesregierung kann die Wirkungen des sogenannten Wachstumsboosters auf Investitionen und Steuereinnahmen derzeit nicht beziffern, wie sie auf AfD-Anfrage antwortet.
 
-https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlRUc2hKYzlvMWEzakhYTEJfTll6UDVoSXMwUE1oSklLRGhZVk9jU28ybzR1X2JhSWtTYjRUeENZdlBLcVo5YTY2d0MwU0J0TEpsd0RJUFhwOFRnU1dWRzRzeGNqMUJfUWY3d2RaejQwb0lxWkl3U1FwSFNJRlpFOXlNUEdvcTZuWXdVa2xDQ2htY0loelhfU1p5YXBYa1ktTjVwZw?oc=5
-
-### Schweitzer startet mit Rentenreform in Berlin: Das plant der neue Arbeitsminister - SWR
-*GN Bundestag Gesetz - 28.11. 04:05*
-
-Schweitzer startet mit Rentenreform in Berlin: Das plant der neue Arbeitsminister SWR
-
-https://news.google.com/rss/articles/CBMingFBVV95cUxNT09vbmMzTXBkanpNbFQwemMyaUdtYUZFMTBUaGNQZ2ExMXpHMkZWWEh1R05FeE1OMldPZGdjdTBwZjFkSy0tYm5qbjJJMnBmNGdfNFlXU2E2M2x2eHR6UEJvNF9nV3Z5NWlfWlFLaHBMTk84VVFXZlVnT3ZqMzl0WEREeWM4ZnVLS0FhTmtFa3FYU0Zidlg5Q3BKTm5EQQ?oc=5
-
-### 21/9476: Antrag Steuergerechtigkeit global sichern – Steuerrahmenkonvention der Vereinten Nationen vorantreiben (PDF)
-*BT Drucksachen - 27.11. 11:00*
-
-https://dserver.bundestag.de/btd/21/094/2109476.pdf
-
-### Wochenzeitung „Das Parlament“: CDU-Haushaltspolitiker Gutting lehnt weitere Steuererhöhungen ab
-*BT Pressemitteilungen - 27.11. 05:45*
-
-Vorab-Meldung zu einem Interview in der nächsten Ausgabe der Wochenzeitung „Das Parlament" (Erscheinungstag: 28. November 2026) -- bei Nennung der Quelle frei zur sofortigen Veröffentlichung -- Der CDU-Haushalts- und Finanzpolitiker Olav Gutting will sofort nach den Haushaltsberatungen wieder mit Konsolidierungsmaßnahmen beginnen. „Ich gehöre zu denen, die sagen, gespart werden muss ab sofort“, sagte Gutting in einem Interview mit der Wochenzeitung „Das Parlament“ zum Haushalt 2027. Dass knapp ein Drittel der Ausgaben nicht durch Einnahmen gedeckt sei, könne in einer singulären Ausnahmesituati
-
-https://www.bundestag.de/presse/pressemitteilungen/2026/pm-261126-vorab-gutting-1238476
+https://www.bundestag.de/presse/hib/kurzmeldungen-1239454
 
 
 ## Foerderung
 
-### Präsidentin von der Leyen erhält Blaupause zur Förderung der europäischen Wirtschaft mit industrieller KI
-*EU-Kommission - 30.11. 08:27*
+### Kulturbauten-Initiative: Staatsminister Weimer gibt Förderzusage für das Museum für Sepulkralkultur – Staatsminister Weimer „Essentieller Teil unserer Kulturgeschichte“
+*BReg Pressemitteilung - 01.12. 15:43*
 
-European Commission Pressemitteilung Brussels, 30 Nov 2026 Kommissionspräsidentin Ursula von der Leyen hat heute von Jim Hagemann Snabe, Sondergesandter für industrielle KI, eine Blaupause erhalten, in der dargelegt wird, wie Europa industrielle künstliche Intelligenz (KI) nutzen kann, um Wachstum und Wettbewerbsfähigkeit voranzutreiben.
+Kulturstaatsminister Wolfram Weimer hat heute im Rahmen seiner Kulturbauten-Reise das Museum für Sepulkralkultur in Kassel besucht. Er übergab einen symbolischen Förderbescheid in Höhe von 7 Millionen Euro Fördermittel. Hiermit unterstützt der Bund die Sanierung und Neukonzeption des Museums. Das Museum für Sepulkralkultur ist einzigartig in Deutschland. Es präsentiert in einer Dauerausstellung die Entwicklung der Trauer- und Grabmalkultur vom Mittelalter bis zur Gegenwart. Staatsminister Weimer: „Das Museum für Sepulkralkultur bewahrt einen Teil unserer Kultur, der oft wenig Beachtung findet:
 
-https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2617
+https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-staatsminister-weimer-gibt-foerderzusage-fuer-das-museum-fuer-sepulkralkultur-staatsminister-weimer-essentieller-teil-unserer-kulturgeschichte--2463356
 
-### Fördermittel zu Stärkung der Stabilität des Libanons
-*BT heute im bundestag - 30.11. 14:26*
+### Podcast neues lernen: Zusammenarbeit erfolgreich fördern - Haufe. Intelligenz, die bewegt.
+*GN Recht Fachpresse - 01.12. 09:12*
 
-Auswärtiges/KleineAnfrage Nach deutschen Fördermitteln zu Stärkung der Stabilität des Libanons erkundigt sich die AfD-Fraktion in einer Kleinen Anfrage.
+Podcast neues lernen: Zusammenarbeit erfolgreich fördern Haufe. Intelligenz, die bewegt.
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1239158
+https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0xJSUxPSllOMzI1Wm5GRmVvVEltTjZyWlZ2a3ItekwyWnNGb2U0Z1JwRVBEenRzUk1IeGdPZlRDOFNPdHdpbU9PRjFOWEk1SXpNLU1rcjZYc3JEa1BacURHZV9YZDlXRnFNeWZBenFVLVVqVTRiMDFIbWN4bHlfWTg3V2RqYVk4bF9pM3REMWFRUlVaNG8yLVhmMkxKc2RiQkVDZGUxZEVVWmhqSHdQWnJDQVBWblJfZFE?oc=5
 
-### Staatliche Förderung für Kinder: Wer die Frühstartrente erhalten soll und die Voraussetzungen - Joyn
-*GN Bundestag Gesetz - 28.11. 11:12*
+### 21/9486: Kleine Anfrage Bilanz des ausgelaufenen Förderprogramms Lkw-Stellplätze (SteP), Ausbau der Lkw-Parkkapazitäten durch die Autobahn GmbH des Bundes sowie Sicherheit und Ausstattung von Lkw-Parkanlagen (PDF)
+*BT Drucksachen - 30.11. 11:00*
 
-Staatliche Förderung für Kinder: Wer die Frühstartrente erhalten soll und die Voraussetzungen Joyn
+https://dserver.bundestag.de/btd/21/094/2109486.pdf
 
-https://news.google.com/rss/articles/CBMilwFBVV95cUxPREpFVjl5SkREX3QtVFYxUGlBR2JEZjhpeTJSNEYyUnN1a1BCak40b2V1UnFpQ2pyMkVWN1dwTjQ3TllreWplZlRjRG56VVFnZkl1bWctcmVMRVdld3NXZ0dpd2ZWRlEybkhJNnFOZUk5R05jOVR1eWZodnZLcUY2OVZwWnI5ZVMxRVJVUmhyS2NpWlNLaEVz?oc=5
+### AfD fragt nach Mitteln für Vorhaben der Kirchen
+*BT heute im bundestag - 01.12. 13:46*
 
-### 21/9462: Kleine Anfrage Deutsche Fördermittel für Organisationen und Strukturen im Libanon (PDF)
-*BT Drucksachen - 27.11. 11:00*
+Wirtschaftliche Zusammenarbeit und Entwicklung/KleineAnfrage Nach Mitteln, Vorhaben und Verwendungsnachweisen bei der Förderung entwicklungswichtiger Vorhaben der Kirchen erkundigt sich die AfD-Fraktion in einer Kleinen Anfrage.
 
-https://dserver.bundestag.de/btd/21/094/2109462.pdf
+https://www.bundestag.de/presse/hib/kurzmeldungen-1239460
 
-### Hohe Nachfrage nach GRW-Mitteln
-*BT heute im bundestag - 30.11. 14:26*
+### AfD erkundigt sich nach Postkolonialismus-Projekt
+*BT heute im bundestag - 01.12. 11:30*
 
-Wirtschaft und Energie/Antwort Die Bundesregierung gibt in der Antwort auf eine Grünen -Anfrage Auskunft zur weiteren Entwicklung des Förderinstrumentes "Gemeinschaftsaufgabe Verbesserung der Regionalen Wirtschaftsstruktur".
+Wirtschaftliche Zusammenarbeit und Entwicklung/KleineAnfrage Um die Förderung des Projekts "Kritisches Weißsein - Postkolonialismus im entwicklungspolitischen Kontext" geht es in einer Kleinen Anfrage (21/9465(Dokument, öffnet ein neues Fenster)) der AfD-Fraktion.
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1239150
+https://www.bundestag.de/presse/hib/kurzmeldungen-1239394
 
-### Kulturbauten-Initiative: 29,26 Mio. Euro für Burg Hohnstein – Bund und Freistaat Sachsen sichern historisches Erbe
-*BReg Pressemitteilung - 27.11. 11:30*
-
-Im Rahmen der Kulturbauten-Initiative hat Burg Hohenstein heute Fördermittel in Höhe von 29,26 Millionen Euro erhalten für die denkmalgerechte Sanierung der Burganlage und die Errichtung einer Dauerausstellung über die wechselvolle Geschichte der Burg. In Vertretung von Kulturstaatsminister Wolfram Weimer überreichte Stephanie Schulz-Hombach, Leiterin der Abteilung „Infrastruktur und Bau“ bei BKM, den Förderbescheid des Bundes in Höhe von 16,26 Millionen Euro. Den Förderbescheid des Freistaates Sachsen über 13 Millionen Euro überreichte Regina Kraushaar, die Sächsische Staatsministerin für Inf
-
-https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-29-26-mio-euro-fuer-burg-hohnstein-bund-und-freistaat-sachsen-sichern-historisches-erbe-2463052
-
-
-## Pflichten und Fristen
-
-### Nachweispflicht über ausreichenden Masernschutz
-*BT heute im bundestag - 30.11. 14:26*
-
-Gesundheit/KleineAnfrage Mit der Nachweispflicht über einen ausreichenden Masernschutz befasst sich die AfD-Fraktion in einer Kleinen Anfrage.
-
-https://www.bundestag.de/presse/hib/kurzmeldungen-1239166
-
-
-## Arbeit und Unternehmen
-
-### Arbeitsrecht und Mitbestimmung: Betriebsräte können auch spät Rechte haben - FAZ
-*GN Steuer und Arbeit - 28.11. 11:30*
-
-Arbeitsrecht und Mitbestimmung: Betriebsräte können auch spät Rechte haben FAZ
-
-https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRHRocFNvekMtYWJXT3VvbGlSOFpkdENEbW02Si1JcTFlaEZyaHJLbzNSLXA4bEZxNHlqYVNFaC1lVEktUUVmUTk0dl9BZ0N4ZnY3MG9GNWppQnVZbFFxVTRLX0laN2tMRi1sZF96cUR4VWdrMVZrUkJ4QWVmZWpHbnVQRUtMZHc2UG5tWkRrbkF3S1FXYXdaOU51dF9faXlkbjA3VFplYTczTEpYeVFhbmM1blBsZ0VlWldVbGNiaEw3bUFUWVlNYUtaMWY2TTZ6Q3g4RjRleEVnS3RabWZkNUJJVTlyZGY3VjdIcQ?oc=5
-
-
----
-
-## Quellen ohne Antwort
-
-- BGBl Teil I und II: URLError
