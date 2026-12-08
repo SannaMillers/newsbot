@@ -1,10 +1,80 @@
-# Rechtslage 07.12.2026 16:59
+# Rechtslage 08.12.2026 16:42
 
-110 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
+115 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
 
 ---
 
 ## Gesetzgebung Bund
+
+### SPD-Fraktionschef Miersch bestätigt: Rentenreform wird verschoben und kommt erst nächstes Jahr ins Kabinett - Deutschlandfunk
+*GN Novelle Reform - 08.12. 15:33*
+
+SPD-Fraktionschef Miersch bestätigt: Rentenreform wird verschoben und kommt erst nächstes Jahr ins Kabinett Deutschlandfunk
+
+https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOHBGV1lrdDBjcElYMFRCZ3Frd1M0M01DYU5wMGlqNFZsQnhLWnptT2lvaXRQS2dOdnhrN0JhQnkxdzVVSWM4WnVQUkpGak53TTNkWlRSN2UyaGtJbmhYNnpnNEUycW5BdkRtY0VUNzBJN3E3UWhRQWdLeHQxdC1QbzE3RHpPSFVpM05MNXhFSkxmTHlaY1FvMkl0U1FrelNRaXRVQ3dTdWh2UGxYeW91eFEzUDZTUUpLam94cHg4V3RXMHkxUUpPczF3ZlNIUW1iaUNLeVpxNA?oc=5
+
+### Schwarz-rote Reformpläne: Koalition kippt Merz-Zeitplan zur Rente - Reform erst 2027 - DIE ZEIT
+*GN Novelle Reform - 08.12. 14:14*
+
+Schwarz-rote Reformpläne: Koalition kippt Merz-Zeitplan zur Rente - Reform erst 2027 DIE ZEIT
+
+https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1BVWlVyU3IyQUtzbGNGTzNhN1Uwd0Fvb3pYcnpwUnIyUG9WcEJvMGtrSTRxMUhnN3FrcEdPZ2oyOEg1aExwa1F0djlBT29zOEJ5RGFsd0VUVFlGdzdaZ0FHNW5QTFRvc25TWXRwOWdRNGZYclNUbFFTYl9ONmFhTjFTNHlES2NEOU9qMmo1SE05R3JPY3p5TWljbw?oc=5
+
+### Reform verschoben: Koalition hält trotz Verschiebung an Rentenreform fest - WirtschaftsWoche
+*GN Novelle Reform - 08.12. 12:13*
+
+Reform verschoben: Koalition hält trotz Verschiebung an Rentenreform fest WirtschaftsWoche
+
+https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFFNdVFzaTBYVDJFVEY2X1lEODl4aG5vM0h4Zm1qNi1LMThVNnJrdWRkYk1OcjVEdGI0MDRyNllXX2xIWG5ySGcxbG1iUUlVOXZGNEpVSVVSVERPdGJVT0MxN21kZHlYbVgwTnQ5SlBMdkhERzh1anFoMXVLcEVLY0pMOEszcmVmTGFRUXdxRzhGUGhBLWY5STBxQjFhakhGTnpnYXF1Q3h5Vk5rbEFlcEpCVVI0NEN6TjJ5dndESGVxd19m?oc=5
+
+### EEG-Novelle und Netzpaket: Bundestag stimmt Freitag ab - Cleanthinking.de
+*GN Novelle Reform - 08.12. 10:11*
+
+EEG-Novelle und Netzpaket: Bundestag stimmt Freitag ab Cleanthinking.de
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTFBIRHk1SFRqVXJDY09sc3ZPSnJWd2M2MHlhcUMxVFc5TnVWY1IxYUpBSlhocHBEZ3RqZjZLdm9Ja1lKY001UHR0LTJvcGpiWFkxSUpSeC1hWUNBVld2NGprZjZZMlBHWXVlUVlJ?oc=5
+
+### Rente mit 63: Reform kommt erst 2027 – Beschluss verschoben - Hamburger Abendblatt
+*GN Novelle Reform - 08.12. 06:58*
+
+Rente mit 63: Reform kommt erst 2027 – Beschluss verschoben Hamburger Abendblatt
+
+https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjBGUExHUVpfczFTSG11Nm9wRVJYUHdYOHEwdEVQVTZMeTNuclNsWUhMRXhuU2dOeWdaUUVGM1dPWnAzb2ZOMEJVd1lsOHMwakdHU09SZHRyNVNCV042RDFENHozVjJhT2w0U1NoUEhBVlBJMXdEQkxUQVQ4ODlWNjJhcGRJQ2JWTUwxaDhQaU1FbHdH?oc=5
+
+### Rente: Entscheidung über Rentenpaket im Kabinett vertagt - Manager Magazin
+*GN Novelle Reform - 08.12. 06:34*
+
+Rente: Entscheidung über Rentenpaket im Kabinett vertagt Manager Magazin
+
+https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOGVKdG9JR1I2TTNKVFQ4ajdsRGR0TG05NWM2UHRvQWR5VDY1b3QzOEVKY2RQSl9lbExBWVBiZ2NJTGhvMHotbTJyOTdpcm1hZTdfX3liNFJqSlVZa3hwYWtzalNaZkp2NE5JQnZtVFlFR2F2V2UzNmlVOXYxcFZxdTVJcnBTdWxocW1aRDFjUW1uQzFFR0lHU0VQajFoV3BhTkoyc0RTYUQ0SmtKS1FYWE5FQ09iaDVxR05aS0QwMnhLRzc5MGlmM2FydnpCSklRSDJSaFNwdEd5WjZXWG1B?oc=5
+
+### Rentenplan von Merz geplatzt: Reform kommt erst 2027 ins Kabinett - GMX
+*GN Novelle Reform - 08.12. 04:34*
+
+Rentenplan von Merz geplatzt: Reform kommt erst 2027 ins Kabinett GMX
+
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUkVNTlN5NHVucVRuNmI3azJmU2E3b0dwcFpVeTQ5MGxxeG1NQmoxc2dhR3JjaUZObWEyQVMxcUFiQmJmZ084LThvNGMzMlRwaTBaaHNKLVgxWlVYNDh0MTZlZDFod1hfakx3M1BDTUhPT0VFczlpaDdKMm1LY3RZVzVXbkZ2SlRncS0zMUpwd3gzVEVMSkJYSGhSQXdCeTk5WnB2TVVQa2s?oc=5
+
+### Regierung verschiebt Rentenreform – erst nächstes Jahr im Kabinett - RND.de
+*GN Novelle Reform - 08.12. 03:10*
+
+Regierung verschiebt Rentenreform – erst nächstes Jahr im Kabinett RND.de
+
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamozQktLZ1E5dnFSV0pEUzB6OGxXWDBjRk5JcktlTTNWT182UkU0cGpnSW1FMUVjbl9KUmkyd0wycWxqemltYVdMd1VETVBTQXBWOWloUVRPaGpPVS14cWlxTTFaTVZMMmliak9lTXVGbmtYT3I0S1BmNkczeTgzTVJVVTloajVpR0dfbHlaeTdKWl9vb3UtaUEzMWhSMFNtUHZCYXpJbU5NYTNqeDBDU3daN2l5LWQxT3o1UndtOWZMdw?oc=5
+
+### Bis zu welchem Einkommen zahlt man 2027 keine Steuern? Geplant sind 12.564 Euro, beschlossen ist es noch nicht - Nacionale
+*GN Bundestag Gesetz - 08.12. 01:49*
+
+Bis zu welchem Einkommen zahlt man 2027 keine Steuern? Geplant sind 12.564 Euro, beschlossen ist es noch nicht Nacionale
+
+https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDhlcVhubGpJckZlSnFCaWFKMmg5NjJWUTRBZk9JZ3EtU0Vmc3pVS0VjYjdwTVl6WkNKa0xWV2JFTjViMXJhQlp3d05fbTU2ODlpYmFMenVNTHpiWjdwUGZKQldUWGhpUDNaRy1sZE53TjQyQ1hqaFA4azg5djh3XzI2TGJ6WEcwRVdkbk5NOTJ5NkZWaXNQZ3hoTFN4MU16QU9pYTJzMWVoQXNy?oc=5
+
+### Reform der Rente verschoben: Zwei Streitpunkte lassen Zeitplan kippen - T-Online
+*GN Novelle Reform - 08.12. 00:14*
+
+Reform der Rente verschoben: Zwei Streitpunkte lassen Zeitplan kippen T-Online
+
+https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ0xEUWN4a2NDTTBxYnpUcEplY01Vd1J6U3Fadnh4ZWtNeDNIYnpnRFNMeXFTenBOUmVFeVMwWXNTeEdFVXMtRlBmTmVabGZLd1VCMTlVZURiOEZBSWx6NU1yNGtBY25xb1RURUxQZU5BSDFKaTZrSFJyV2NqUWZOcHRlUVBuU3JwYk9zRVZZVG9saW52RC03S2R0dkpMYVJuckRwenRNalhrZ0l4aFNLQ09iUUMtZy14V1oxN2s0a0RzTE1zcHRPYlpiRWhpTlBNNGQ0NC1vdU81SUhISURDUTN3?oc=5
 
 ### Haushalt beschlossen: In Schöffengrund bleiben die Steuern stabil - Mittelhessen
 *GN Steuer und Arbeit - 07.12. 16:30*
@@ -12,20 +82,6 @@
 Haushalt beschlossen: In Schöffengrund bleiben die Steuern stabil Mittelhessen
 
 https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUJsa2FhN0JkOUVtTGd5MzlvVFh4WGNlTXRNLUdrUzVwTjI0N2RJbkQ4dUtoUGoxdlBYRi1LYXZsZGlyMTVmOGtzNkpJS3N6SmotVkNUZXl5WDdNUFFJWnRxWlBZSU11VnlJMEJoc2swY2VvbnpRaHZNRGx6T1dnWE43cUFjeHhVaUdzdGo1TGctOTRNUVQycDA1bkR2dk03by0xTlU1X0IwNWQ2SmdVVWlHY2NkN0hYVVBRcw?oc=5
-
-### Rentenreform: Rente mit 63 bleibt, Kabinett soll am 16. Dezember beschließen – was heißt der Koalitionskompromiss für die Allianz Aktie und den DAX? Wer zahlt am Ende? - AktienCheck.de
-*GN Novelle Reform - 07.12. 16:09*
-
-Rentenreform: Rente mit 63 bleibt, Kabinett soll am 16. Dezember beschließen – was heißt der Koalitionskompromiss für die Allianz Aktie und den DAX? Wer zahlt am Ende? AktienCheck.de
-
-https://news.google.com/rss/articles/CBMirgFBVV95cUxNMEtLY3VfaENkaHJRN2REMFZPcVBGSklGQVFieTBFdDRzbzNpeFRRY01mb1UxYTZCMUtYc2xQSFFYMjBJaTU4SVFIdFNpeldHLWJYdndiYUVUeTNybUF0eDBmRHRoMjJrUlV4WjBUWUQ0XzZGWDRIQ0FDU2gybVFIN0lZUVpoc0NWVEg5UFZYY1FMTzdUWDdvTUthVk5oU2thbC1JZkJfbDVoZ2VaZlE?oc=5
-
-### Verhandlungen: Reiche: Bei EEG-Reform "kostengünstigere" Lösungen finden - News.de
-*GN Novelle Reform - 07.12. 15:01*
-
-Verhandlungen: Reiche: Bei EEG-Reform "kostengünstigere" Lösungen finden News.de
-
-https://news.google.com/rss/articles/CBMigwJBVV95cUxPNU0xOE1iQzljbXpqRnY0ZEhjR1NES1FieW9Yb2hDUmRsbDFaamtXTkp5TVV2RmM0R2hrNExpTGRMdUk2anc2Z2JpaVFvc2VQZ3lDYmJYaVozMVhWN0QxcG82eTdCYjZBSHBxQnJ1SGhreVV2b3NCNXNyRHNWY1o3aEdOMFZ3SDFMLUZPWWlpVXFnMWwwNGxBNFNOdzZKX3ZwN09TQ3FxaTAwSWo0dHUtblpvek9wY2N1NkFtUXR6dGRNNGw1dmxGTy05TU9HZHlJSXJpell0SFNNb3VWdEVwN3lOSTl2Y2pkdktNYmJCazg2Z29TNlV2ODlQMVVYeDlFV2tn?oc=5
 
 ### Steuerreform 2027: Union will das Gesetz teilen, SPD fordert das ganze Paket – wer gewinnt den Streit vor der Winterpause? - AktienCheck.de
 *GN Bundestag Gesetz - 07.12. 13:17*
@@ -55,61 +111,124 @@ Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vors
 
 https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSVkyeUF1c294V1duaUtlN3dnaDMtdGIxMVRmcFJ3cDI3NlZILUZSajhicG43Z0hwdmZZWm5EX2VGT0tmaENDd3ZaNldlVW1Gb2VWYWNrcVV5OFk0?oc=5
 
-### Steuererhöhungen für 2027 in Spenge sind beschlossene Sache - Neue Westfälische
-*GN Steuer und Arbeit - 06.12. 04:00*
+### Ausblick auf die Plenarsitzung am 18. Dezember 2026 - Bundesrat
+*GN Bundesrat - 08.12. 14:43*
 
-Steuererhöhungen für 2027 in Spenge sind beschlossene Sache Neue Westfälische
+Ausblick auf die Plenarsitzung am 18. Dezember 2026 Bundesrat
 
-https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlNlaWhwUXhDYTNweHQtSWhlZnpDVUJPUV9xa3dMandKWDhWdmJNTE9ob3htRzRZQnU4M1NxTEtybTBMTU9TUy1FVk5tTmRwbjg0dVNKRTZ3SUVhTUdqRnNGcG9OMDk4MUU5SDNHVUw0VFVEV1VpaERIb2ZLaHpsc0Q3WXpLNkl2TEpUSkh4MTJKaWt5RFg4bUFFS3JFTW5UZUFjXzhLUTBnZVlEZ2RqaVFwYUdSVmlTLURNdA?oc=5
+https://news.google.com/rss/articles/CBMigAFBVV95cUxNTi1TRTYxTlkwZHd6cExkbUF2OTg0bE5Fak9iQkl1NldtdkhHTnV5ZmVOZy1nc3llQ3k3Q1BmZm45TDFNQzdxUFpWM3FraDFuSFZ5NWpJSEFTYXZ5ZEFOQmQzdlVyYUpTZWphc3VmT3pra0NvVThEMjlBdk5vR1E2Vg?oc=5
 
-### Bundestag beschließt KI-Gesetz: Bundesnetzagentur wird zentrale Aufsicht - heise online
-*GN Bundestag Gesetz - 05.12. 15:20*
+### Tagesordnungen & Termine - Bundesrat
+*GN Bundesrat - 08.12. 14:07*
 
-Bundestag beschließt KI-Gesetz: Bundesnetzagentur wird zentrale Aufsicht heise online
+Tagesordnungen & Termine Bundesrat
 
-https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUVsbzBHdldGMDRfMUVQUVZjY1FwNVZDbU9LOHd5ZDd2WUpRSEROb295aWhsYzFPSlR5VE9McmJRV2VHS0xmcS1POExGNjF2RGkwYkl4OHhWTjJGMFJ0ckZ6UUhPY256RDl1cExFeWNZaGZtLTFoQTNGSHctRnQwMGk5S29fUldzNk40Snpja2s0TXM0R1BDckJTTk5ZMGYxelJOclc1SmcyMTB4SFBWbVRB?oc=5
+https://news.google.com/rss/articles/CBMidEFVX3lxTE5XYWxUUVpUQmwwRk1DYlJYWGM4Q0FtZDZxTGoybnBQaHE0REw2aW5Ja2djTHlERXJQaS1WQ1BBN2pvblJLSk9wbHFybXAtSkhyVkUtM0QtUW9LdXc1OUhvb0JvMzFZd2dhbDFTWkNSNHhjcFlY?oc=5
 
-### Steuerreform 2027: Klingbeil warnt Union vor Reform-Aus – Diese Entlastungen drohen zu platzen - Frankfurter Rundschau
-*GN Novelle Reform - 05.12. 07:32*
+### Haushaltsbegleitgesetz - Bundesrat
+*GN Bundestag Gesetz - 08.12. 14:03*
 
-Steuerreform 2027: Klingbeil warnt Union vor Reform-Aus – Diese Entlastungen drohen zu platzen Frankfurter Rundschau
+Haushaltsbegleitgesetz Bundesrat
 
-https://news.google.com/rss/articles/CBMiogFBVV95cUxOdVdPVVN1UUREZGJqejQ1QXdPUzJVSjJBYXo4S0JNaC11YUctajY3eDVHQ3E4WXdhVWdtYWs4amFQbkpwR3lpbUxPazNDSk41MEU3c04ycEtQVlNiWkRjNU1CV09PZy1sVUFqWjlGZ2NMbm9rMHBGWEZ5a09sWlVlNUtObWZyN1JaU2d3MGVTTEU1TDBZWU5ES0hoblF4UjkwWEE?oc=5
+https://news.google.com/rss/articles/CBMiigFBVV95cUxPN25DWGdOX3UxMWpaN0FxaU1vN0MtUXRLVWhxdlhuTXpoQ0RkdXk2RDJ1cXFrZC02NGZxQlBIMHZadTFsY0pwWVlXWmZKME40UEdzR0NIWGdCRUR1bmo2WVhraU1pZG84NnljeEY0VzVxWmljVWd3WEMzWVZsVjhPc0hMTTVCM2d2OUE?oc=5
 
-### EEG-Reform: SPD greift Reiche wegen Verzögerung an - AD HOC NEWS
-*GN Novelle Reform - 05.12. 03:30*
+### Insider: Koalition einigt sich bei Ökostrom-Reform - Bundestag noch in dieser Woche - MarketScreener Schweiz
+*GN Novelle Reform - 08.12. 09:08*
 
-EEG-Reform: SPD greift Reiche wegen Verzögerung an AD HOC NEWS
+Insider: Koalition einigt sich bei Ökostrom-Reform - Bundestag noch in dieser Woche MarketScreener Schweiz
 
-https://news.google.com/rss/articles/CBMingFBVV95cUxOeGtGcnhucmhGNVd6YzdlT0xfZHNka0dXV1NWY25ZUmVyTW1lamYxMlBOcGg0bXJ5YUpqZmZOR2dDcjZXUUFDZEVsNEM0M2E3bnkzbFo4RGpHWUQ5bWhWTGN4U3FTdFg3UTdqMzNkRzExSVYwUGdZWGVEZ0ZoR3dnaHBOQUxYZEdsMWMtS3lSSUdpMXZpUlY3Q1RDeHVxUQ?oc=5
+https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU05mOFFhUkM3MDlVSHF2aFo4QWVTVDdPZmxaNmpfVlAxbWh0d1hyVkM0ZUpjbUljNGVoVjlGQ0RQeG1QbjhWV1VBYU1hdkFJX1VJaGQ1ZG5sbUFXY2tURmNwTFZNOE5rY2M1cExKYWRSazZMLXYtb0JycGp2dGd0Y25qek5wQll5X1luaUNRRjJkRzQ3MzgxQXpmMVpnVk1lbDhlUFdEWG9OREFDZVluZHN3YUZSYWVraEtySEZYZkNjRmVwNkxLUDNuUER5MDNSdFd5VVA3bTF2TUwybkFoSg?oc=5
 
-### Krankentransport-Richtlinie: Ausnahme konkretisiert - Aerzteblatt.de
-*GN Steuer und Arbeit - 04.12. 21:37*
+### Stromsteuer 2027: Ausschüsse empfehlen dem Bundesrat, das Gesetz passieren zu lassen - Verbandsbüro
+*GN Bundestag Gesetz - 08.12. 05:37*
 
-Krankentransport-Richtlinie: Ausnahme konkretisiert Aerzteblatt.de
+Stromsteuer 2027: Ausschüsse empfehlen dem Bundesrat, das Gesetz passieren zu lassen Verbandsbüro
 
-https://news.google.com/rss/articles/CBMivgFBVV95cUxQeWJUMk40a1NyTjZVRUNSbUJnSHFQa0F1TzByU3BIazJQR3BqVzRDWGx2dHdRWV9aZmo1QkRHa2thUm5icGtYdEo4YU5SOWNtbTQxMG9JUDMtVF8zVGdJQnJtMXNQeVU0NGhlcU8yd0JLNTg4QnpLU1JwOFIyVzJMXzFHVTNWVHZkeFBIYUhMckRMNmlaV1BDZnlCb2pMM3hXNDFrV1lnVmZRTHJ3eDltbENQRFhvSkVfOUxIQlZR?oc=5
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XQ3BVRDRUMl9KdWFqc3c1Zm5SQzVfc294dzBzLUhSdkl5NXNDNzJSckZOOHRXQjEySkRxODQxVzdHMTFCXzVJaGVZMUpPVVRhVGxXRFYyYk5CdEEwVTl1b1Y5LXJ5TjA?oc=5
 
-### Bundesrat nimmt Stellung zur Finanzierung der Autobahn GmbH
-*BT heute im bundestag - 07.12. 09:56*
+### Das Fahrzeuggesetz tritt in Kraft, Serben reisen ohne „Probleme“ nach Jarinje ein - Bota Sot
+*GN tritt in Kraft - 08.12. 05:20*
 
-Verkehr/Unterrichtung Die Regierung lehnt die vom Bundesrat geforderte vollständige Kompensation der sich aus der Neuregelung zur Autobahn GmbH ergebenden Steuermindereinnahmen der Länder und Kommunen ab.
+Das Fahrzeuggesetz tritt in Kraft, Serben reisen ohne „Probleme“ nach Jarinje ein Bota Sot
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1243394
+https://news.google.com/rss/articles/CBMiugFBVV95cUxQamRRRmdUWkN6SmNxcV93UmtXdG1hMXlPOERLTUlwMkpobUhleVJ6SWFkaUZ0Zk9ZalQ4TE8yRVRBVVFtYUpnYkRsT2sxbWxLdm1NZUNOVWE1dkcyUDBxbkFzTkwwM2RJVERNaVN4cmJtREFPS2RSRFBBMDRQOUpyQUNsZnN3WHRvazZPQ0NwWDJXRUxWdTN6VndKd2gwQXBtbF9KLV9BOE9SMzNRMWViaXUyblI4RDhjS3c?oc=5
 
-### DFB-Vize schlägt Alarm: Scheitern der Regionalliga-Reform wäre "Katastrophe" - n-tv.de
-*GN Novelle Reform - 07.12. 15:45*
+### Bleibt die Expo ein Wunschtraum? Gesetz spaltet die politische Schweiz - NZZ
+*GN Bundestag Gesetz - 08.12. 04:25*
 
-DFB-Vize schlägt Alarm: Scheitern der Regionalliga-Reform wäre "Katastrophe" n-tv.de
+Bleibt die Expo ein Wunschtraum? Gesetz spaltet die politische Schweiz NZZ
 
-https://news.google.com/rss/articles/CBMipAFBVV95cUxPa2ViRDYtT05HU0Zqdk9fdmR0a1NQVk9KMWpvb0ctNThUaVBSdjl2YVcyVG03YjFYbFJvaEJIYzNzYW9VMVBDSVEwZzJtemF5LV9fMGtUNTA3c04yVEU5QzVidTlFUWZiUTVFbUFPVkhWOVFmSzFobGFHWm9nN0hUZzV1dEVuOFlQdS1hZnZOdG9QWkI1U0F1dmVBbmdKQ19HQlJpNg?oc=5
+https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlgzdU56NUVWNndQQlNDc0RzaFpUcm05Z2lUZFZ3SUV4TXpES2tnWDdJaU1weFROS3VXTGtsd3ZLX2xsVlFvY0V6TllMNHV5TTJoUEg5WkpRbWVJbElENjR3cDBkWU5NdGJTcl9rV2Rwc1BsaFo3dndBLTk2Zk5JcmdORTZLUldYQ1FiT2V3TzdfY3R3OVJDQk9tS3lJR3pEMDY0MQ?oc=5
 
-### Bundestag-Woche: Wohngeldreform spart 1,2 Milliarden, Reservistengesetz steht zur Abstimmung – was heißt das für die Vonovia Aktie, Rüstungsaktien und den DAX? - AktienCheck.de
-*GN Novelle Reform - 07.12. 14:14*
+### Gesetz zu dem Vertrag vom 12. März 2025 zwischen der Bundesrepublik Deutschland und der Tschechischen Republik über die gemeinsame Staatsgrenze
+*BGBl Teil I und II - 08.12. 00:00*
 
-Bundestag-Woche: Wohngeldreform spart 1,2 Milliarden, Reservistengesetz steht zur Abstimmung – was heißt das für die Vonovia Aktie, Rüstungsaktien und den DAX? AktienCheck.de
+Typ: Gesetz | Initiant: Bundesministerium des Innern | Fundstelle: BGBl. 2026 II Nr. 293 vom 08.12.2026
 
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFlxMjc1N3JnOE5Cd3Z4cDUwLWhPMkdHV1lwc1hsS3RubTRiWmdGNDF5ZE1MYW1aOUs1TW5BeWpiRmxIYjlCTkd6NVVTcW9qQzNlMGx6clpDRUJOVkVoZWhqRGZXZENGekVUd3A3ZVAycW5BWjA5cVhqc0NYZUxONEFmNDZsbExVV0dNLXNWTFBwa2lUb3hSVkZ3WDUzMGFFRERqWEZhMVhOUUdxY3c?oc=5
+https://www.recht.bund.de/eli/bund/bgbl-2/2026/293
+
+### Gesetz zu der Zusatzvereinbarung vom 8. Juni 2023 zur Mehrseitigen Vereinbarung vom 29. Oktober 2014 zwischen den zuständigen Behörden über den automatischen Austausch von Informationen über Finanzkonten
+*BGBl Teil I und II - 08.12. 00:00*
+
+Typ: Gesetz | Initiant: Bundesministerium der Finanzen | Fundstelle: BGBl. 2026 II Nr. 292 vom 08.12.2026
+
+https://www.recht.bund.de/eli/bund/bgbl-2/2026/292
+
+### Gesetz zu der Mehrseitigen Vereinbarung vom 8. Juni 2023 zwischen den zuständigen Behörden über den automatischen Austausch von Informationen nach dem Melderahmen für Kryptowerte
+*BGBl Teil I und II - 08.12. 00:00*
+
+Typ: Gesetz | Initiant: Bundesministerium der Finanzen | Fundstelle: BGBl. 2026 II Nr. 291 vom 08.12.2026
+
+https://www.recht.bund.de/eli/bund/bgbl-2/2026/291
+
+### Gesetz zu der Mehrseitigen Vereinbarung vom 22. Juni 2021 zwischen den zuständigen Behörden über den automatischen Austausch von Informationen über Einkünfte, die mittels digitaler Plattformen erzielt wurden
+*BGBl Teil I und II - 08.12. 00:00*
+
+Typ: Gesetz | Initiant: Bundesministerium der Finanzen | Fundstelle: BGBl. 2026 II Nr. 290 vom 08.12.2026
+
+https://www.recht.bund.de/eli/bund/bgbl-2/2026/290
+
+### Gesetz zur Anpassung des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes und des GAP-Konditionalitäten-Gesetzes an die Vorgaben der Verordnung (EU) 2025/2649 sowie zur Verbesserung des behördlichen Informationsaustauschs
+*BGBl Teil I und II - 08.12. 00:00*
+
+Typ: Gesetz | Initiant: Bundesministerium für Landwirtschaft, Ernährung und Heimat | Fundstelle: BGBl. 2026 I Nr. 369 vom 08.12.2026 | Sachgebiet: Sonstige Marktordnungsvorschriften, EWG-Durchführungsbestimmungen
+
+https://www.recht.bund.de/eli/bund/bgbl-1/2026/369
+
+### Gesetz zum Markthochlauf nachhaltiger Flugkraftstoffe
+*BGBl Teil I und II - 08.12. 00:00*
+
+Typ: Gesetz | Initiant: Bundesministerium für Verkehr | Fundstelle: BGBl. 2026 I Nr. 368 vom 08.12.2026 | Sachgebiet: Luftverkehr
+
+https://www.recht.bund.de/eli/bund/bgbl-1/2026/368
+
+### Bundesregierung beschließt Geheimdienst-Reform – Kubicki sieht „historischen Tabubruch“ - WELT
+*GN Novelle Reform - 07.12. 20:38*
+
+Bundesregierung beschließt Geheimdienst-Reform – Kubicki sieht „historischen Tabubruch“ WELT
+
+https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYVpsV3dKM21KV19vTkV2cU5IY1RhVDFtNDdNbTJ5YkF3UFZzTGFhbDgxT1ZfSDdsQWRWYlNjeWxGUmltM09namtpYzFmbHRsT0NVbHh5Ny1mdl9mV3pSZzdXVzVXYjBtUW8tR0RMdDJZNGFHLThNSEx0Y3Y0Q3NHNWNvQi1DMWlGLUNTNjVoVGo5MWJ0UzgzUUpxcVdTaXFxbGVrXzVmMWg4a190Q1ZITnlyOU10RGZFckpQM0VoNkdTanpJcWxSYTNMN1d5enpnbHBNUkpjUnhHdUxEdHBsU3JCVlR0RWQtTF9Dc1JIVG5yZlE?oc=5
+
+### Streaming - Seite 1359 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
+*GN Recht Fachpresse - 07.12. 20:16*
+
+Streaming - Seite 1359 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTFB1S2R6N0tLZ2dHbWJlc0Y0dVVkWVRQMmJUanFZZ0tDUEphZ1RLbE55UlZFdEhVNG9jbDJQQ2J5Z25GZ25yMnFFZ0JBV0NFdElPRGJ5NXJNS0dQTHJPcmZSTVRPNG9WVHZEYmNxblR3?oc=5
+
+### Polizei - Seite 1382 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
+*GN Recht Fachpresse - 07.12. 20:15*
+
+Polizei - Seite 1382 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMia0FVX3lxTE5qbzNUdUx6XzItYjFYT3k3R2Jpc0VPZFJEa2ROT2tYVEd3SjZGaVBvQTRDUXdjVHFPUXE1MlRDN3lPR3ltV1FwdjZabzdhaWtaN2xxbTdSRF9NZUNvVXVhZlUzR3lwTXgzRmRN?oc=5
+
+### Bundesrat will UNO-Konvention gegen Cyberkriminalität unterzeichnen - Computerworld.ch
+*GN Bundestag Gesetz - 07.12. 18:00*
+
+Bundesrat will UNO-Konvention gegen Cyberkriminalität unterzeichnen Computerworld.ch
+
+https://news.google.com/rss/articles/CBMixwFBVV95cUxQa0dCVHRfYk41ZlUzMXBrcmNJNmxNVEQ2ZDFoQUYwREtvZ3kxdGFSUlEzVWNUZGhsMHVYMG9scHRKeWRXdU4tRU1kMHJDdnZieVA5bEVJdUc1TENfWnA4bFVLWGQwSEh6SVJUVUxvWUM1X21NWEMwNmJKaXZMX2pSZzFPeWZvY2VMOGdpcGxWV1RMY0ttR3BrTzFDX3hXeWxZREJJUVVQLTdiM3lpY1ZBYV9sWUltdUN2UEMzeTFOVnlNdmZwS1JJ?oc=5
 
 ### Göttlich: "Scheitern der Regionalliga-Reform wäre Katastrophe" - sportschau.de
 *GN Novelle Reform - 07.12. 13:50*
@@ -139,19 +258,19 @@ Wenn das Wirtschaftsministerium den Bundestag ausbremst klimareporter°
 
 https://news.google.com/rss/articles/CBMijwFBVV95cUxOdl9JLUlRUHp4ZzlsMGE1b3E1RHY4RGZPdlNwX1AzV1ZwcVc5cEt5SGx4b2h2S0Iwc3UzUV8xX1ZCczZDQjlyR1RjZWFiRV9vQ0g3Rm5rd0dYSlhzeDVFX0dxM2dMTVlvU2hUbzZ6NzN0d2lSMzNKRHh0THVRbUxERTE0eHkydmYydVJFS1NaMA?oc=5
 
-### SPD-Fraktionsvize Vogt: Fracking-Gesetzentwurf jetzt rasch verabschieden - AktienCheck.de
-*GN Bundestag Gesetz - 07.12. 03:47*
-
-SPD-Fraktionsvize Vogt: Fracking-Gesetzentwurf jetzt rasch verabschieden AktienCheck.de
-
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWGducVNMdUlaMTZLZEkwaEVMWmQtSktuY0Flb2NBLVp5OUh4NWVidV93WTk4RkREZTRaM0tfTDJkTWc4N2dOcktjQ2tPR3E3ODREY3dERVlzeU9YRkJmZjlqakRqd1lQTmJsUlRCNHVxLW93UXlyamktZ0hQY19hOERsSUpFNnNMYy12c0x0ckpVa2t0b19icTBhSERsLV90MlNUbVU5bnBhZ2MyZGZMTTQwX2FlVTExTUJn?oc=5
-
 ### Deutscher Bundestag beschließt Energiewende - AktienCheck.de
 *GN Bundestag Gesetz - 07.12. 02:21*
 
 Deutscher Bundestag beschließt Energiewende AktienCheck.de
 
 https://news.google.com/rss/articles/CBMilwFBVV95cUxQUi1PemVBVzhtZjIyM2d3MFpJd0QxcFdra3p6ODV6amxEdkZuWnBuSExZLW9mNDlrVFJOa3BuNF9yRWkxMVpmZEN2Z1duaVZ1Zl9fd3p5RllxNm8zbDg0TzZ6bUF2cXJDRjVfODQ0cjF6Q1NhMXRIaVV5VzRvLUtmV3VQUEZic25hbTZDdlRRZ08ya2FheEx3?oc=5
+
+### Plattformregulierung - Seite 4104 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
+*GN Recht Fachpresse - 07.12. 02:21*
+
+Plattformregulierung - Seite 4104 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTNnb1N2MmFmcUR2N1dvU0pjMnJBZWNIRXl1QVNKQTR5WHprdnBFVjNsSGxsck9yMnlETkNpdlNSbFA4R3oyVlVMMkc0MjNlWVNXZHVud0JJOU5oQVRxOEx6dzRyU0pFNmwyenc2UGJ5Zk43cnF1R2l2dTRobHlsLXQ5Yw?oc=5
 
 ### Elfte Verordnung zur Änderung der Elektro- und Elektronikgerätegesetz-Batterierecht-Durchführungsgesetz-Gebührenverordnung
 *BGBl Teil I und II - 07.12. 00:00*
@@ -167,13 +286,6 @@ Bundesregierung: Bundestag verabschiedet Gesetzreform - Mehr Sicherheit im Luftv
 
 https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDhCWktkOVc0cW16VGZjSFlYYzI1ekJpZ3BKcXR1dmdhXzJSY016Y3M0ZGRXc1FvY2praFVPVjNfWWhzaTE2WlhkOXhlNjlKdW5zczdQZ2xpLWtfSWZvTG02aDlIR3V5alNYR0VLMWwxN0FsY3EwTmtrMzlVVDEzSm1OeElteFNlYm45aWxjUm9Ld3N6QmV2Mjc3a3Ffb2hsSnR5bWZ6UXJmWk4xWGU0eXlBT29acktaQmNkNGE4cWJYNlZrNGdr?oc=5
 
-### Kommission nimmt neue EU-Fusionskontrollleitlinien an
-*EU-Kommission - 06.12. 23:00*
-
-European Commission Pressemitteilung Brussels, 07 Dec 2026 Die Europäische Kommission hat heute nach einer ambitionierten Überarbeitung und einer historischen Reform in der EU-Fusionskontrolle die neuen EU-Fusionskontrollleitlinien angenommen.
-
-https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2673
-
 ### Die Bundesregierung: Bundestag beschließt Endlagergesetz - AktienCheck.de
 *GN Bundestag Gesetz - 06.12. 15:58*
 
@@ -188,12 +300,12 @@ Bundesregierung: Gesetz tritt in Kraft - Klare Regeln für Auslandsaufklärung A
 
 https://news.google.com/rss/articles/CBMivAFBVV95cUxNN1R0bG5kN0RwWnRmZEVtS2pOdkppMTZycURqS2NWTDM2eUJUR0ZNSFFrZ2xSbnBDVUdnRDhISkRfOWREaVpFNnA5d0tUajEwemJYUjdPTU5KbmJ4ZnRCaldxOEpwMUFzR3NuZllRZXNETUZPTUQ3aEZNWmtsa1BSQ0dkazVwVWgyTS0tQzZEaEg4dTZ5Q0t4NFF1TkVXeUwwbk54UVdwTGlBV0dXVTVDX0dIbl9vM3dEbVJZaQ?oc=5
 
-### Bundesrat berät über Gebäudemodernisierungsgesetz: Wie Hamburg dazu steht - NDR.de
-*GN Bundestag Gesetz - 06.12. 11:16*
+### Fixum: Verordnung ist final - apotheke adhoc
+*GN Bundesgesetzblatt - 06.12. 14:20*
 
-Bundesrat berät über Gebäudemodernisierungsgesetz: Wie Hamburg dazu steht NDR.de
+Fixum: Verordnung ist final apotheke adhoc
 
-https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzZnWXR6LVREQk1ZRm9WR3VheGVlUDBOQkhiWmdNUExoMWg5d3FYcldLQmlwck9jY01tQTRPT3cwNU9sUlk0UmY3Vm5LclRSMlltTkpGU29RbUZTOEdsUVBGUGUtaTBJcm1pV2MxRDhXOXA0ZThwS2R6LW81ZVB4ZW95SGtiaUpfZGNZdWxoY1ZieEI5Z180NWZCWnBDRVBjRzVKMm01VWg2X2xXN1kycC03VGZ3ZGc?oc=5
+https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFFRUGJmdzN0Qnd5dHp0UDIwRkM4QVpqOV9WcDFwQTM4WmVPQnRxNnROYjBBYTE3Q3Z6ZUpzVmR2cDBqRlBWRW0xbzkxa0M3dGRrWGRaTy1sM2hlaE1nN2NrVzFfdlhCOWNreTJpVm5SNGM5TkVEU1d2UHJwU3A2dk95MHZKWTFZVkRpWDlCTWNaa3VEQjQ4?oc=5
 
 ### Bald gar kein Termin mehr? Ärztin bangt vor Warkens GKV-Reform: „Patient wird das schmerzlich spüren“ - Frankfurter Rundschau
 *GN Bundestag Gesetz - 06.12. 10:28*
@@ -209,19 +321,19 @@ Kein Einlass: EU-Asylsystem Geas tritt in Kraft Frankfurter Rundschau
 
 https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0FKWUZMR1RRcHlDc2lIWjJycjlRbUlaVVppR085bDdHaTRLWjQ1OXRMV0xuY3BDM1g5RE9wNFdGUE10Vl95VmVhT0lUTXJYSEhxX1ZNWWQ5Z0txRDAydVZYWk5UMWxYRFNKM0lOcE03cXE0dExieGRFUExtS05Tc0d0eF9HWF9USWhUWG9CbW8xWVZVNnlxMGRSZVBBSnozS280MkJR?oc=5
 
-### Führerschein-Reform: Wieso Fahrstunden mit den Eltern umstritten sind - ka-news
-*GN Novelle Reform - 06.12. 04:46*
+### Bundesrat berät über Gebäudemodernisierungsgesetz: Wie Hamburg dazu steht - NDR.de
+*GN Bundestag Gesetz - 06.12. 08:00*
 
-Führerschein-Reform: Wieso Fahrstunden mit den Eltern umstritten sind ka-news
+Bundesrat berät über Gebäudemodernisierungsgesetz: Wie Hamburg dazu steht NDR.de
 
-https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXY3ZXZGQUNRb2Y3NTRNZi1ETm9YbE1fdTR0MUVPQ3k3QktyYXZhWWJyMVdpV1NoeGpwN2o5SWZXSG9NZkFYblA3QU5aY25FTEdpUUFNS0xmeHBSWUVGMmxQZDEtS0QxUEE3R252VVlMU1pycXctb05PVkpNTnVDV1E3eUhnRm0tekwxazBHamMwd1lEbGVaLWZjQU41QTBYTDFpcXNSeVQwbWRGS0ow?oc=5
+https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzZnWXR6LVREQk1ZRm9WR3VheGVlUDBOQkhiWmdNUExoMWg5d3FYcldLQmlwck9jY01tQTRPT3cwNU9sUlk0UmY3Vm5LclRSMlltTkpGU29RbUZTOEdsUVBGUGUtaTBJcm1pV2MxRDhXOXA0ZThwS2R6LW81ZVB4ZW95SGtiaUpfZGNZdWxoY1ZieEI5Z180NWZCWnBDRVBjRzVKMm01VWg2X2xXN1kycC03VGZ3ZGc?oc=5
 
-### Führerschein-Reform: Was sich bald bei Prüfungen und Fahrstunden ändern soll - ka-news
-*GN Novelle Reform - 06.12. 04:22*
+### Der Deutsche Bundestag: Zusammensetzung und Aufgaben - bundestagswahl-2029.com
+*GN Bundestag Gesetz - 06.12. 08:00*
 
-Führerschein-Reform: Was sich bald bei Prüfungen und Fahrstunden ändern soll ka-news
+Der Deutsche Bundestag: Zusammensetzung und Aufgaben bundestagswahl-2029.com
 
-https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWGp4dENtaGQ1YTJyamZockNZQmNrUk5zMU9RYVZxQkJLVnhCRHhSTGNMY3hKdTZnWDJVTjhpc00taHZZdWN1OElrTC1uQ2tGWUJQdHgxMzRFaW5zWXBHRUxlcHdDSjZwMW1oN0JHenNTQzlnU25RNm1DcmZoVmxMSzVraXI3amZXMjctalpUOXpDVWNOcURxcHpPNHZBcV9XSG1nakxUVXhsZThwMVlhNTEyaFQwTXpfN3U0WGhGcEx1cFA2bTVFUmN2c3BYTDZVb21F?oc=5
+https://news.google.com/rss/articles/CBMiVEFVX3lxTE94bVZQSnhMdmxKTnlsd3JRZU5LemtTWjdUamJObmNoVkE1VXJJdDMxODVTdzFWUnUzamJBQVBocmkzNnd0UERPLUZ0X1pUQXFrZzVsTA?oc=5
 
 ### Reform - Was künftig in der Pflege gelten soll - Deutschlandfunk
 *GN Bundestag Gesetz - 06.12. 02:19*
@@ -230,95 +342,6 @@ Reform - Was künftig in der Pflege gelten soll Deutschlandfunk
 
 https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3dxQ29xalJYODZWSVZsZ0F4aVR0YjFHaUdYaVRyOHppVjVYb0tCUmRlSUxjMGRiS3pvZmpCTVRNMHQ4NzBtekh3TFZBWVZJb2gxMS1kckZjcjU3Ul9XT2Y2SDJtcVFqQVdYdWNnRXIyM0hvVWVYRUo2Skc0UEQ4amZscjM?oc=5
 
-### Pflegereform: Warum der Bundesrat Handschuhe und Desinfektionsmittel weiter gesondert finanzieren will - DerWesten
-*GN Bundestag Gesetz - 06.12. 00:59*
-
-Pflegereform: Warum der Bundesrat Handschuhe und Desinfektionsmittel weiter gesondert finanzieren will DerWesten
-
-https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ3hTWnYyY2VTcVRLbGFkSTRCTGxPWksyMXJ2ODBRTUpCV1p3VzZLd1M0NkgzTUd4bE1GTERXV2ZtZkRmOTYzNDg3UFpWWHYwdnBmTndKSXoxYXRFQm1fOUk3Q25xb214WkdEVHo0ekFTQkdQSUdmUTVIY2hBbUppOEN4T1Jham04dlg3OUl6a29qZ0E?oc=5
-
-### Düngegesetz: Bundesrat fordert Verordnung zu roten Gebieten - ZFK – Zeitung für kommunale Wirtschaft
-*GN Bundestag Gesetz - 05.12. 18:43*
-
-Düngegesetz: Bundesrat fordert Verordnung zu roten Gebieten ZFK – Zeitung für kommunale Wirtschaft
-
-https://news.google.com/rss/articles/CBMikAFBVV95cUxPN0xZZFNsNVF5ZXJ4QkRpY2xrVTN3Y3gzTDNYRi12c2VOUm1IX183V2FZU25fNDlkTTNNN0hISnZZVjhTTnIwNlVsZ29tdGlZbFdaXzlUNUVmNmdBVnlqT3JmeGxPdzFUekhtWTBLUzVQNkRSeXZLM0NCWGNJbjNmWnRwQ2RnazZwdW9CMDU1OHc?oc=5
-
-### DFB berät über Reform des Aufstiegs in die 3. Liga - Wochenblatt Reporter
-*GN Novelle Reform - 05.12. 15:48*
-
-DFB berät über Reform des Aufstiegs in die 3. Liga Wochenblatt Reporter
-
-https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEF1S2k2bVhsMDRtQmdabUFEUG9yXzFXOUNQTFh0Mkd1RktwbG5vMjFid0IyZ1JjbGY4ckttV01ONWVKSWE0anF1d1VpM2lJQXp1b01CcFVSUEVsRExnN0hEbDczLXRtNGlLd1k2T0hGZ241LUQzbjhfRVVhOEtYRmk0eFI1LXBXZWExREJtZ2lMNkZTblRQS29yeGtZZ2NvaDB3SUpR?oc=5
-
-### Migrationspolitik der EU - Neue Asylregeln treten in Kraft - NDR.de
-*GN tritt in Kraft - 05.12. 15:35*
-
-Migrationspolitik der EU - Neue Asylregeln treten in Kraft NDR.de
-
-https://news.google.com/rss/articles/CBMivAFBVV95cUxPMkhUOGs5b2pkNk9OQWVlUVgyN3BuN0JEVlZpSmk2TUZkSUowS1RoMFdiUmZ6ZDItN0J0Q1dhc096dU90UzVPOTZsLU9RVjRvM0J2dG1wYjJ0NWVmNkRScTBpUzVYQUo2bGdSTjB6UFdYRDF2dnFNZDlRRFoxbUVTMGFMZW9QMEp3eUpwdnhDSkRZVDhnNExfYXcxYXdJVDJ0cFRWYXhIalVsRmFxdW1jUTdnV05xeHI2bzQ1dg?oc=5
-
-### CDU/CSU: Gesetzentwurf verringert Abhängigkeit von Ratings - AktienCheck.de
-*GN Bundestag Gesetz - 05.12. 14:42*
-
-CDU/CSU: Gesetzentwurf verringert Abhängigkeit von Ratings AktienCheck.de
-
-https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVM5N2QzX0VzN1lILUFpcWlLRXRIc0ZXR2xsakpEQklmMGZsSldXSnd6cUJuLUdzM0d3SHNNUTlEVU1pODJVcG9PV1RNOU5FVWhqRFhrVDhnZ2hTZUFxN3drY2FlZkY5Q2VhQVZncFh5ZXRxZ0ZuSTNjZm05czdxa3k3YjdoeEQwdzBrVW5LZm5pbmdJSTVjVUdVRlFDV0tLUmNIbUs1RUFMdw?oc=5
-
-### FDP: Bundesrat stiehlt sich beim Netzwerkdurchsetzungsgesetz aus der Verantwortung - AktienCheck.de
-*GN Bundestag Gesetz - 05.12. 13:35*
-
-FDP: Bundesrat stiehlt sich beim Netzwerkdurchsetzungsgesetz aus der Verantwortung AktienCheck.de
-
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQzlQWm9nR1JxazA0d1pSZG9tc0hhVWdvcE5FSmtfaHZnYmtrYllpeEEtSmptZVZvbTdTMmtsSnNUalNSM19iRXAyV19PQ3VkMjFxWU5KOU5WNV9zSVZBellLcS0zQ3JVbTVxdXV0Y1AzeWh2ZElmU1VJMkRwWGp5S1pDR00xMjAxS3ZMY2dQQnh0QU1VREl1c09ZcjdHR0xWUElTUVhzd2gtbk1pa1hVSG9SU1FlWC1xdFFidmoxQXNrcFk?oc=5
-
-### BdSt begrüßt Reform-Aufruf des Alterspräsidenten - Wahlrechtsreform anpacken! - AktienCheck.de
-*GN Novelle Reform - 05.12. 11:49*
-
-BdSt begrüßt Reform-Aufruf des Alterspräsidenten - Wahlrechtsreform anpacken! AktienCheck.de
-
-https://news.google.com/rss/articles/CBMivgFBVV95cUxNcmV4QUFSQnhQR3h6Q2MydlZHbHRHNWdYTzlVZTM0bjQ4ZHJvMDJPZ21yRFV5UFVQNVE4UHY2LW1Rd21YWUI2c3JGd1pXMm5SSmZKazVQM1lWN05waHgzU0lnRWlFOHZFRWp3aU12cGdmZkRXVEtRMUdjb1h6dXBZZlA2c0NHNTQwRlZMelFKcmtzSXRvRzdsTmwxZnpsajNhT1hZd1JfTlgzRnc2TS1qemRnQXFqY0NsREdGOGxB?oc=5
-
-### Regionalliga-Reform: DFB bestätigt Abstimmung über drei Modelle - Kicker
-*GN Novelle Reform - 05.12. 11:37*
-
-Regionalliga-Reform: DFB bestätigt Abstimmung über drei Modelle Kicker
-
-https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVJnNGVZLVVpaHRheEJ3aUp1ZWJuZF9MRzhCUFlzaGExNC0zdU4tanpBNkFBcGE5bmhJdEkwZ2NtSzBCRjc2RTFxQjQzZ1A4eERUQTk5SDdRQm8zWVBVTTVLNzE5dVdiMk9NeGVJeDdteU93SFRzZTR3ZEpZallGVklTSEc0SUVVNDRFY0JkM2l0N0hqMzFHVUw4cTBDYnloSUFWSw?oc=5
-
-### DFB ringt um Regionalliga-Reform vor Bundestag - SuaraGarut.ID
-*GN Novelle Reform - 05.12. 07:42*
-
-DFB ringt um Regionalliga-Reform vor Bundestag SuaraGarut.ID
-
-https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMllQOFZpYzcwQWpQNFNyNWl0c2l2UjNyWll2Y01OVkZYTEU1N0RwNW80MXNsUUVHbnBIcGRfMmdVSHFlU0hrMm1SYjFpMkJLUHdmZTVJLTlqVVZ6VjlJNnAxQUVudm9fZV9xdFZKVQ?oc=5
-
-### Jahressteuergesetz 2026: Bundesrat entscheidet am 18. Dezember – was ändert sich für Mittelstand und Unternehmenskäufe? - AktienCheck.de
-*GN Bundestag Gesetz - 04.12. 19:14*
-
-Jahressteuergesetz 2026: Bundesrat entscheidet am 18. Dezember – was ändert sich für Mittelstand und Unternehmenskäufe? AktienCheck.de
-
-https://news.google.com/rss/articles/CBMirAFBVV95cUxQZS1KVi1UNTFadzJaOUx3V01BeURYVjdjSDhUWU01a2k1TXh2MGFNdWlKMW5ncFhrbmZZTFdmeUtSRVVJOW9ycko3ZmQ2UXVGNy1xbm5QMjdOY2R3bWhRNGJtOEltcktPd3lJWFhJcVB6NFRVaEstbTdYcThWVEUwdTh6Z2x5Q0k0TVpMWUV2eHFEem1ob0h1c09GTVBpZGlCd1RWdGpIWFM4c3hD?oc=5
-
-### Bundesrat passt Urheberrechtsgesetz bei Konzerten an - Klein Report
-*GN Bundestag Gesetz - 04.12. 19:13*
-
-Bundesrat passt Urheberrechtsgesetz bei Konzerten an Klein Report
-
-https://news.google.com/rss/articles/CBMijgFBVV95cUxNNUJUbWhQTmNLZHVXSUlGN0NVc2xlVFQ0OEFrOGxHWXJlU2JOU09zYlcyS0tWeGVfVTlMVFlVYVRyZ2x1MXlCTDNIRlJiTnBJWlU3a2xRV21TSW1CUXRrRmdlNWNNTkNWQTJ6QmdfT0VRY2JUNVZMVG5BeEN0clJCLTRDNzZWWkNXS0ZZZXdB?oc=5
-
-### 21/9575: Gesetzentwurf Entwurf eines Gesetzes zur Einführung einer Gasreserve zur Krisenvorsorge (PDF)
-*BT Drucksachen - 04.12. 11:00*
-
-https://dserver.bundestag.de/btd/21/095/2109575.pdf
-
-### Anhörung zur Fortentwicklung von Kassenaufzeichnungen
-*BT Aktuelle Themen - 07.12. 13:00*
-
-Der Finanzausschuss hat sich am Montag, 7. Dezember 2026, in einer eineinhalbstündigen öffentlichen Anhörung mit dem Gesetzentwurf der Bundesregierung zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen (21/8867(Dokument, öffnet ein neues Fenster), 21/9551(Dokument, öffnet ein neues Fenster)) befasst. Aufgabe des 42 Mitglieder zählenden Finanzausschusses ist es, die ihm vom Plenum des Deutschen Bundestages überwiesenen Vorlagen zu beraten: vor allem Gesetzentwürfe der Bundesregi
-
-https://www.bundestag.de/dokumente/textarchiv/2026/kw50-pa-finanzen-1233828
-
 ### Bundeszuschuss entlastet bei Stromkosten
 *BReg Artikel - 07.12. 09:30*
 
@@ -326,15 +349,273 @@ Die Bundesregierung führt den Bundeszuschuss zu den Netzentgelten ab 2027 fort.
 
 https://www.bundesregierung.de/breg-de/aktuelles/niedrigere-netzentgelte-2382396
 
-### Linke fordern Gewinndeckel für Mineralölwirtschaft
-*BT heute im bundestag - 07.12. 09:56*
+### Nachholbedarf bei der Bekämpfung von Gewalt gegen Frauen
+*BT Aktuelle Themen - 07.12. 13:00*
 
-Wirtschaft und Energie/Antrag Bundesregierung wird von Fraktion Die Linke aufgefordert, Gesetzentwürfe für einen Gewinndeckel vorzulegen, um sogenannte Übergewinne der Mineralölwirtschaft abzuschöpfen.
+Bei der Bekämpfung von Gewalt gegen Frauen gibt es gesetzlichen Nachholbedarf. Das wurde bei einer öffentlichen Anhörung des Ausschusses für Bildung, Familie, Senioren, Frauen und Jugend am Montag, 7. Dezember 2026, zu einem Antrag der Fraktion Bündnis 90/Die Grünen mit dem Titel „Gewaltschutz ganzheitlich denken - Istanbul-Konvention vollständig umsetzen“ (21/2803(Dokument, öffnet ein neues Fenster)) deutlich. Die Forderung der Grünen nach einer konsequenten Umsetzung der Istanbul-Konvention zum Schutz von Frauen vor Gewalt durch eine ganzheitlich ausgerichtete Gewaltschutzstrategie traf bei 
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1243390
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-pa-bildung-1225684
+
+
+## Steuern und Abgaben
+
+### Oensingen: Bevölkerung schwächt Steuererhöhung ab – und nimmt dafür Firmen in die Pflicht - Solothurner Zeitung
+*GN Steuer und Arbeit - 08.12. 15:25*
+
+Oensingen: Bevölkerung schwächt Steuererhöhung ab – und nimmt dafür Firmen in die Pflicht Solothurner Zeitung
+
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbnFXenBEZDRKcHE2eTk5YTRfdzhHZXBhQjc1RVdHYWdqLUZvYnZoM2Y2eVJQUDFMV0M1eGt0V2t1VWhmUGV1d29PSzlXSzBIdkhCY1JNQWNFWVNVV2QtZ2N2b3BlY2duV2ZxMU55eFdXVkxCOUxWeG9yYVp0cHpTSlpHMnU3cURMNUVLNTQzdTlUdERFc01UWHJzUUgwX3dLckZZa09mQThzX1VHcENmeWRZeHIyOWlFX2dvZGdUQXVjVGJIcHdsaHdITF9lbGVa?oc=5
+
+### Rentenreform verschiebt sich auf 2027: CDU und SPD streiten um Rente mit 63 und Kapitalrente - FAZ
+*GN Novelle Reform - 08.12. 15:18*
+
+Rentenreform verschiebt sich auf 2027: CDU und SPD streiten um Rente mit 63 und Kapitalrente FAZ
+
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTEhUZzBJa3NfcFVZendDTzNySGVUUzhuZ21iVlpOMzlyd2NfM3AxdFlXaF8teUVnTHJPTHF4UFZvcThIWkYzTDR3Rm51UU5jWE9BV2FCSTJ5dlJaSEpxMzZKenFEWFY1aHMtTnd2Z3BWcV9idTRCQ2ZSWS1oZzhqVDg2dEJPdGJZU1lVcU5FVWdKM3N6dXpEc1drRUVzenhfTEwyVWQxNnZVN3l4Y2JYRUotV1VxYXRWOFd4X09uVUt2Y1dQNEE4QnNhcGlEcVJfSEFvekxIV2dZS3lHUVE?oc=5
+
+### Beseitigung von Hindernissen bei der Umstellung der Steuerberechnungsmethode von Unternehmen im Jahr 2027. - Vietnam.vn
+*GN Steuer und Arbeit - 08.12. 14:40*
+
+Beseitigung von Hindernissen bei der Umstellung der Steuerberechnungsmethode von Unternehmen im Jahr 2027. Vietnam.vn
+
+https://news.google.com/rss/articles/CBMihwFBVV95cUxPOU1YRHNjUHlrMGFqV2tfSEt3RV9yZml3NXlndTRKeW9weE1iU0lqOUloSVk2VDliQWhaU0hwMzRPNEduVUxqcG13SWw2Nl9qUzFLVktjeTVZS002d3JTWVZWWnF3OTlhdC1GYmxlb3BLLVc5RHpNbklhUWtUWWxCZHNIdXM4QlU?oc=5
+
+### Rentenreform: Koalition verschiebt Kabinettsbeschluss auf 2027 - ad-hoc-news.de
+*GN Novelle Reform - 08.12. 14:14*
+
+Rentenreform: Koalition verschiebt Kabinettsbeschluss auf 2027 ad-hoc-news.de
+
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWdUc0c3Nm1lQ1o4c24tc3JZeWxjdFM2SFJRNENXdkxXUThsUFFMSi0ycW9aSFM1Qldqa0pzdnVaU21MazRPUS1lZWNZY1ZkQzhMejM4bXNHSUsycG1Teno5SHNZMHY5UFVsQ0oyVWtEczFEM1FFWmxYSU5iX0Fma3g4azhJNjY3VVlUS0t6SnFEWTdqcElqd0hoOUJ3eW05U2hxY2UydnA?oc=5
+
+### Digitaler Steuerbescheid ab 2027: Das gilt für die Fristen - Deutsches Handwerksblatt
+*GN Steuer und Arbeit - 08.12. 14:09*
+
+Digitaler Steuerbescheid ab 2027: Das gilt für die Fristen Deutsches Handwerksblatt
+
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHdBSzc1bmtjSk9SbkpsOTlUd1V1RF9PWVJ2amxyVVlqazZEVk5WdU9MWXF1WjlWQ3pTYl91Zk5LWkZLN0dCbHNxcEpObHdZbzlVdjVpdDdVd0xWYkpPMDlzS1pyWW9VemNrWlRzSER3NmJNa0s2V0Y3S1E4MjBXZGxWbnhrYVhZOUl5SXZUVFlLVF92Um4tdTFmNktXQ0lzU1ZpWmlpWUI?oc=5
+
+### Altersvorsorge: Koalition verschiebt den Beschluss zur Rentenreform - Politik - SZ.de - SZ.de
+*GN Novelle Reform - 08.12. 12:52*
+
+Altersvorsorge: Koalition verschiebt den Beschluss zur Rentenreform - Politik - SZ.de SZ.de
+
+https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXpCVHZDaVZwUGpxZ3NUXzc1SHZMSjVfaG5UVENWZHU4bnRxdzcwbkJlTzlTbzU3dDdkZUloclhTLVYwbXJFNjN6S1JvTXEzMkdObTkxTDJjM2ZCYXdKdHdSd0YyR0NFZWhLamlmUW5aYmE4NHlueUdSbTJ3VjV4cl9OTHpzWFZaTEdVbDE1MUtrSHdGdDhhUUdVWV92Qnc?oc=5
+
+### Rentenreform auf Eis – Millionen Beschäftigten droht ab 2028 eine saftige Mehrbelastung - Frankfurter Rundschau
+*GN Novelle Reform - 08.12. 12:27*
+
+Rentenreform auf Eis – Millionen Beschäftigten droht ab 2028 eine saftige Mehrbelastung Frankfurter Rundschau
+
+https://news.google.com/rss/articles/CBMiugFBVV95cUxPWm9KTzdsQllRVTQ5TlpMQ25SU055RzR4RFl4MWJoa3lVOEkzTllpXzBVTDZxX1ZldUJEUDExVTg0OWhqYkwyWDF4SnYydHVDUmdzdWg4SVJoVXdmU2laTEd1TWk1R20xNTFqRGJ1WGFHcXlGNHlMRTlHR3Y5cFdKVElNb3g2MWxEMEdzX2kxX0g3eFVxYjY1V2tQQnUtSUk4TTJYNFdVWXhwYlhyYTM5cU9TQkgxV2NiZmc?oc=5
+
+### BVerfG: Steuerregelung zu Aktienverlusten verfassungswidrig - Legal Tribune Online
+*GN Steuer und Arbeit - 08.12. 11:28*
+
+BVerfG: Steuerregelung zu Aktienverlusten verfassungswidrig Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMiowFBVV95cUxNdndVc1hsVjdFNmlzbWNfT0k3cUVoYnFxRUlPMFdRaFF4eTdjbWFKTFloMklkdC1MblQ2YTVFSmJhQW1WeklCcTlzZ2ZGRDZtZ20talFqWUUzM1o2UVdZalVtYmVtaHRMVjhzXzFLaF9OZGJwMFdfUWxYRHBIZS1Wa2lqeFVFUmRkeXp0MlVYelhCdVEzWXFLbzFMQW4xRVJLR2tn?oc=5
+
+### Widerstand der Rentenrebellen: Koalition verschiebt Kabinettsbeschluss zur Rentenreform auf 2027 - RP Online
+*GN Novelle Reform - 08.12. 10:58*
+
+Widerstand der Rentenrebellen: Koalition verschiebt Kabinettsbeschluss zur Rentenreform auf 2027 RP Online
+
+https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ2VybHZEU3QycFJEeDhiRWdwNGxQREpKVWJ2T2xmLTdnNlZ6aVRMOUFUb01jcEJZSl92WEVjcjAwTXJkR01NQlJUVDdCV21vQXhlMDZHLURxVzdaQ0RUazJTb1hSOHNoclhnUzVGTDRrVVdDcGNPRFB6dHFOY09IUnl6b1VtZHFzQjBYUGZDS053NE5QWHo4OHRTTzNvcTkzOFdjNjliVG5yUzVrMUttM1NOb2pWa3pSZHpLWA?oc=5
+
+### Bundesregierung: Bei der Rentenreform ist die ganze Koalition blamiert - Lausitzer Rundschau
+*GN Novelle Reform - 08.12. 10:27*
+
+Bundesregierung: Bei der Rentenreform ist die ganze Koalition blamiert Lausitzer Rundschau
+
+https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlZWU0p1azR1anVWbWduLUhCTzJ0SzVuR213LV95NGdtcXNkSGNGNlFzQjNfY3phTVZiX2pRcUF6S0RIcEtUQi1hMW9HYWJDVHZGVzhreHlWZHJNTnRVTmdKZjFKcjU0MG0xckpJZ01xWmxzODByZ1BOMEVvaG8wQlhZNS14eWRvTVpRZXNFdThyV3EzNW96TVpOd2xwbWltelVPcVRJRERFdXRfa1h2SjhHUC04YmZCZnM5c3VldDRBcXc4alZB?oc=5
+
+### Rentenreform: Bundesregierung kippt den Zeitplan - Institutional Money
+*GN Novelle Reform - 08.12. 09:59*
+
+Rentenreform: Bundesregierung kippt den Zeitplan Institutional Money
+
+https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDFMRnlyYTAzWlU0WC10bjlzN2tkR1pfYmRSeGxhMXRfbmpuVlhfQTV4MnhqVHMyeXlTeklZZDZPbGlNRWQ1ZXZXV29aaTdhd0dSUXJtQmpCSnJmbGVoVjFyLV9RQTdRc2VCLVVsZkZEQmQzeC0wbWJFRi1CeU9Ia0RQZWoxN3NIZy0zcGtB?oc=5
+
+### Merz' Rentenfahrplan ist geplatzt – jetzt kommt Kritik aus der eigenen Partei - T-Online
+*GN Novelle Reform - 08.12. 09:50*
+
+Merz' Rentenfahrplan ist geplatzt – jetzt kommt Kritik aus der eigenen Partei T-Online
+
+https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS3pDOEY4eG5aVk1rVWVQckNYMFduQlkzV0puNFVFMlhQZmFubnpDckVTcmxDaHlxZkNIalpsOVhkekNOenZsdXhTWkE3MVpIc091aGp0VVVRcG9fejBaRkp1Z1BQSGVxelhVbml3anAwZ2dsQUNGOTlPSGVvcE84R2ZQeXJnM3Rna1ctUGhaNmE2Uk41UWlhVEVkNzc5YkVtQ2NMQml3VFUyeTlIRldmVDJPLW5CVXVHQ2lBbm5oRGwtb2wzTS1JT3VUUVM2WE9IQU5mbWl0MXUwTUtK?oc=5
+
+### Hilfmittelerlass Steuerberaterprüfung 2027 sorgt für Frust | Steuern - Haufe. Intelligenz, die bewegt.
+*GN Steuer und Arbeit - 08.12. 09:49*
+
+Hilfmittelerlass Steuerberaterprüfung 2027 sorgt für Frust | Steuern Haufe. Intelligenz, die bewegt.
+
+https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWxtRlFfZFVEY3A5Q1pIOEhnZE0xOXdVUjBMUW1OUzdabW5GZXVmZE80eG9QWGFaMjVhTlpuLW1HbHM3Rm5WdG13NlM5OGcxNnNzOEN6alFCR3ZkUUdnSGhVQ0hxdFJYOWFzOHJYenpUR1JnbE04cXp4SFExNmhYSlpfNEZUa0tWU3YwakduNjY2aTRCUlBDWjNudDJCdnJZRzAwcUlPcy1FVHNLT1JhbjhnWElYZEVXWnc?oc=5
+
+### Rentenreform: Kabinettsbeschluss kommt erst 2027 - ad-hoc-news.de
+*GN Novelle Reform - 08.12. 08:49*
+
+Rentenreform: Kabinettsbeschluss kommt erst 2027 ad-hoc-news.de
+
+https://news.google.com/rss/articles/CBMilgFBVV95cUxObUJnNE9IWnBnTndLZ09XcG9LeXhYaWdMcWVFdk1HdFFTbTEyd0JNc19zMXVxN1pmSGdtdkZ4d1QwR1ljMkpxUVJfT3lmdWNGaGNiWE9uOFVNZzRIYnZJMzZIQ3k0TXVrMFBlTkNiVDdZcHp4VmNhcGJueWhzQm5yOGlGZzZzdVZVbFQzVXBLa1g4UTdxQ1E?oc=5
+
+### Grundfreibetrag: Ab diesem Einkommen muss man 2027 Steuern zahlen - inFranken.de
+*GN Steuer und Arbeit - 08.12. 07:39*
+
+Grundfreibetrag: Ab diesem Einkommen muss man 2027 Steuern zahlen inFranken.de
+
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdEZpRjB3YThMdkZKNnBUMjN6MDN1ODVPZnRudVlzMV9kZmI3ai03elA1OV83VG1vaVBMSmx1c1JJTWlzcFY1T0pSZGlITzJWZk9qNTVLZXZQN0UzUEtuekhYWGhLTTVBQ1dGaGk0Ty1MQkdzSnc1RU41OVhsSU9lNnJLSTBjNUNnYTd3WUxxX0JSQzF2ZGlfVFN2dU1hS3UzMWk5VmdnS1RZd3l3dDhtMXlQQlBld2JGaWdLUDNYZllHMTFfaE5KbGJSNHFUY1Ru?oc=5
+
+### Bundesregierung verschiebt Kabinettsbeschluss zur Rentenreform auf 2027 : Unternehmen/Industrie : JKN - 재경일보
+*GN Novelle Reform - 08.12. 07:32*
+
+Bundesregierung verschiebt Kabinettsbeschluss zur Rentenreform auf 2027 : Unternehmen/Industrie : JKN 재경일보
+
+https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKZ3dzU1UxY0lQVVNjdXJIOXdQc182TTZLeHZIOFdrTmVlbGhackcwMkxYaGYxYkJzd2ZtSkxFQVRUcDg2UVBOdGF4Tk5aLWNBakxVOHpzOHBQcEpTbWtKYQ?oc=5
+
+### Warum wird das Rentenpaket verschoben? Kabinettsbeschluss erst 2027, Kapitalrente soll trotzdem 2028 starten - Nacionale
+*GN Novelle Reform - 08.12. 06:51*
+
+Warum wird das Rentenpaket verschoben? Kabinettsbeschluss erst 2027, Kapitalrente soll trotzdem 2028 starten Nacionale
+
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT1pTTXB6bTZ0aUdRTGJlbGotWmhtUlFsbWlyVlNZLW5CQ200LWFXVDhqNUZ2UWxZSDRrZkhMQmpMMkVzUnAzUVNrSnRyWTJBUG9VU3N2UzhaRFk5c0pyblQ4WGlfd2JsalByY2lGcnRUQkN1MHNvVGhORGxBME9JOE1LYkZTcXo5TzZ3SGFUMEJYUzNGMlIzTFRYSEhiS3pGbGNtZ1ZKZVI4dnhQZmxILXUwZUt0ZDZ5LXhBamlCcFl6dw?oc=5
+
+### Steuerrechtliche Jahresnachlese für Notare – Updates samt Wiederholung der Grundlagen - Legal Tribune Online
+*GN Recht Fachpresse - 08.12. 06:11*
+
+Steuerrechtliche Jahresnachlese für Notare – Updates samt Wiederholung der Grundlagen Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYnBxWVgyRk5leF9qaFBYbDlsZHlqb20yckRCbXlYUTBnczJtSk1tLWo4MktEZkp0M3BtSHJtb3dJaVEyNEhBMi1Xblo2aWk0ZW5fM3dCNm9tWWJjNm90RVNtMkk5SlAzX1cteUszR0JZc2pERXJrd0EyN0twWm5jSVFBNWZ2S0ROSjVKNnZMZVRDa0xfMWRiM3RBYWYzOVEwVGo2OGVNNUxZVmNZZzdKV3BHRWJGcmVOanYxREJPc3l4YnhzLU1CVFQ2YnpxVHd4?oc=5
+
+### Rentenreform: Bundesregierung verschiebt Kabinettsbeschluss auf 2027 - ad-hoc-news.de
+*GN Novelle Reform - 08.12. 06:08*
+
+Rentenreform: Bundesregierung verschiebt Kabinettsbeschluss auf 2027 ad-hoc-news.de
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxNd25MVUhEbzlRMTdNZ0ZGeUhrc0Nka0hkQTh0Z3RDM1luSkxGZjZ3NmNmUUJURVF2a1lneHRsdENiTFJmTHE3RVFGV2M1bUtEZVZfRmQxcG13TUVRc2RSYXNhUElxWWpBd2xkenNENHBURl9UUndOR1VicXdxWXhKV1lQWnhRZ1ZXa2xsVGZlTkRFYWNkcUVMZmh6bTFEdC1JdC1DTFlKaUdlZy14MlBpRg?oc=5
+
+### Leere Stadtkassen: Neu-Ulms OB Albsteiger spricht offen über höhere Gebühren und mögliche Steuererhöhungen - donau 3 fm
+*GN Steuer und Arbeit - 08.12. 05:54*
+
+Leere Stadtkassen: Neu-Ulms OB Albsteiger spricht offen über höhere Gebühren und mögliche Steuererhöhungen donau 3 fm
+
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeXBxUkVmNWhObmxIR1Y5SktSMFlNeC1pU25FODVLaG1RU1BMSGpGWE9HSFh2aTFFWVJJZjBQRlJWdEJ5STU3WTZsc2NfVzZyTkJkSXhnS1F6R0xFdGdKVC1iSjUtMFBPNUVMblhtalN6dXRkbVFCVFVsMWRncWFYOGFWdUpvUHI2VC03aHcxN0RhODVDeXI2R09QalpDanhfWVR5R0V5SW1PaE84LVRiQW9kSDZ4RVI4ZXZsa3Rtb2pPakpnclR4QQ?oc=5
+
+### Steuergesetze aktiv aktualisieren und richtig verstehen. - Vietnam.vn
+*GN Steuer und Arbeit - 08.12. 04:35*
+
+Steuergesetze aktiv aktualisieren und richtig verstehen. Vietnam.vn
+
+https://news.google.com/rss/articles/CBMie0FVX3lxTE5BU2I3VWlWaVJEcmE0SGd1eC1EaUh2YW5zOThMWXRhdWl4c0dnRkFBaFd0UktnbnpfZWEtVzkwZkg0OGRUM01xQlktN0kzc3NfS0JDUHhhWlJtZS1aY3VFUXdUMHdsSU9xYV9adjh6aWY3b1dKWGFKdmZMNA?oc=5
+
+### Rentenpaket: Koalition verschiebt Kabinettsbeschluss auf 2027 - ad-hoc-news.de
+*GN Novelle Reform - 07.12. 23:51*
+
+Rentenpaket: Koalition verschiebt Kabinettsbeschluss auf 2027 ad-hoc-news.de
+
+https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFFhVGpDRktja0U5aENUOFNCQ2lFVFNUdVVvRENJdENaWnJneE5ENzFWendlVWxkTkJJY3cydWduUnd0dzNyak44SjFGOXNDRDVBNTg1aWtXMGpZY256ekNZZGJ5QTNJUXJOMkY2dVhvMFU2RVo3emJEM0RpNUI2Wmc3Q1ZLSkt4Vmg1dno1TDVkX3BfU0VITGg1LUxyQkQ5V3NodE5ocw?oc=5
+
+### Grüne fordern 100-Millionen-Steuer - Steady
+*GN Steuer und Arbeit - 07.12. 15:26*
+
+Grüne fordern 100-Millionen-Steuer Steady
+
+https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEFDRk5ITXdYR0xBR2NDZDd6VVh0UmxQWEQzOW1GNjF4aExZaXZjcWxOYXkzQ19XZzE5TXduRDRyc09VdVhMTndLODhYWC1ET0V6RmNvUDZ4akVja0FGWC1hMjdxaFNHTEY2cy1rdEw3aXJ2WlFOMzI1ZnZnQzRaU0ZWYXROeDRvZ3c?oc=5
+
+### Winkel und Hoppermann sehen „kein Fundament“ für Rentenreform - FAZ
+*GN Bundestag Gesetz - 07.12. 14:07*
+
+Winkel und Hoppermann sehen „kein Fundament“ für Rentenreform FAZ
+
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOblhBZU5hQ3M3U09DdUhLRmh2VWxfZFVxQmcyaTRZY0pGWWxOaDBlSzBFb08tQnJScktvMUpyNXdTSmNXeGhmZ280d0FJQ0VfYXNlM3NlTE5xVjZhWVEyOVBWaWM4eFVRTHQ0ZERHRHZON1NiOTdEMmJCVFdFUG5fdFJ0YnhaalZMSjQ0bVNrZzBZMXRWamN0MU82WnhEa056RmpLZzg1TnNaTExJWkJjaDcza18?oc=5
+
+### Rechtsanwalt (m/w/d) Wirtschafts- und Steuerstrafrecht - Legal Tribune Online
+*GN Recht Fachpresse - 07.12. 12:36*
+
+Rechtsanwalt (m/w/d) Wirtschafts- und Steuerstrafrecht Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMixAFBVV95cUxQZjFVVEZxcG1sSF9QRkJfQl9JSF9pRTNFRERPOFJSV3cySGVPdEl4d1VxUkVfVU5ZRUFnYk53YzZPWmR0U2dEQk5FSzRFcHFxU2lNMWJYN0RfR0lGbzk0SERobmlEMVFFQmFaTjRYei1ZS0RNdndkMVdWVHEwdjZuX2Z6RHZ1aS1IV1A0OTE1NkJRcTYxU0QteHRfeHJTaGlGd3Vfb3pYVHlvclQxVHhkV2RZNFVnY3JXSnNZVHBkTVowaC1z?oc=5
+
+### 21/9550: Unterrichtung Bericht über die Wirkung der kalten Progression im Verlauf des Einkommensteuertarifs für die Jahre 2026 und 2027 (Siebter Steuerprogressionsbericht) (PDF)
+*BT Drucksachen - 07.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/095/2109550.pdf
+
+### 21/9545: Unterrichtung Bericht über die Höhe des steuerfrei zu stellenden Existenzminimums von Erwachsenen und Kindern für das Jahr 2028 (16. Existenzminimumbericht) (PDF)
+*BT Drucksachen - 07.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/095/2109545.pdf
+
+### Steuerstreit entscheidet über Entlastungen zum Jahreswechsel - Ihre Vorsorge
+*GN Steuer und Arbeit - 07.12. 10:11*
+
+Steuerstreit entscheidet über Entlastungen zum Jahreswechsel Ihre Vorsorge
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjZSMU5MaXFTUVNtblRYeWlueUd3UE9XNjVNc0dZQ2pmVU1Vai1ZeTBMVTQ2MGdCNTdYT2EyVUw4YmxkU3MzRUJsR0RiM2g4Sk5uYUF2bVBETEUxR29BSjBTcUZpZ3pQbE1QUzV5NHBfWGtlZTVaazZGb3hlSFJneGcya1BvTV9CckFEMTRqQVlYUmduRmpEa0hucHhiQTRoSTNZTVZHTWZtZHVpelV4eg?oc=5
+
+### Bürgergeld: So viel Grundsicherung gibt es 2027 - Lausitzer Rundschau
+*GN Bundestag Gesetz - 07.12. 05:49*
+
+Bürgergeld: So viel Grundsicherung gibt es 2027 Lausitzer Rundschau
+
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEFkdzYySkU3cjh1NENWOTVsLWQwdE9UYlBwalduVlpjUklvcnkwemlCVkI3dUpjWGtLTE1QX1JWdFU4dFZmcmJEc1RmZ2F1RGYtdGNpdThuT2gzaFYteU9xaUZzcHFxeE5KMk10aFBLZEgyLUpDUTlEZ0Z1YkwyY3pQdk43RjBjVDdpX3FZOUdZUmxUOC0xTUg5UFBsZDBWOFVYWXJyVVktVUNKUzhpQTdGQ2FkLWJu?oc=5
+
+### Bundesregierung: So verschleppt Arbeitsminister Schweitzer den wahren Kern der Rentenreform - WELT
+*GN Novelle Reform - 06.12. 18:25*
+
+Bundesregierung: So verschleppt Arbeitsminister Schweitzer den wahren Kern der Rentenreform WELT
+
+https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUUdiM21ESVU2WWN0ZnZ1eXNXRU1QbUFpX002TUM3Nnpvc0J1NTdEQ2l2OXluQ2kwdWg3cy1jbXl4eXJYSVR6MlFzbm55d2h6eUktS09rUWlsdHl1UDJuMWloQzF6WDdxLXRrbFlKYmwzTWJLcWs5a0dMeHBncHZyMFJKZ0d0M29kdXdKbTBERW52QzR2UVRlNXZxV1hCQ3NPNzNxUjdUZ1pUQll5b05ZRGx4T0NibHRqcVdNVUlBWDYwa3dVQm5pSzlIeXkyRUpoMy1LUVp6aFZqU19hUlRmaUxiY0xTbXY3X2Fv?oc=5
+
+### Koalition streitet weiter über geplante Rentenreform - fnp.de
+*GN Bundestag Gesetz - 06.12. 12:21*
+
+Koalition streitet weiter über geplante Rentenreform fnp.de
+
+https://news.google.com/rss/articles/CBMingFBVV95cUxORldSN2xrZW9HWFRaYmpFRlctRkhNc0pqM3ZNbkJrd0FRVUhoWVVrZTZYR0RtcVZRLU5IZTk1VHR3ZF9CS2JUdUpodkNvS1BNTnFnQ0U5VHVlNVlVVUc5MVZMUFJtT0VFY2h4SHVpckpsbHBFd1d0VGFiVnBDeWVKamk2LVN3ZXIxVVhtREdqcWdCQVRHTXBvWFh4cVFtdw?oc=5
 
 
 ## EU-Recht
+
+### CELEX:32026L2671: Commission Implementing Directive (EU) 2026/2671 of 7 December 2026 amending Directives 2003/90/EC and 2003/91/EC as regards the protocols for the examination of varieties of hemp, soya bean, sunflower, bent grass, festulolium, cauliflower, broccoli, Brussels sprouts, kohlrabi, cabbage, chili and pepper, lettuce and tomato
+*EUR-Lex Amtsblatt L - 07.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2671
+
+### CELEX:32026R2668: Regulation (EU) 2026/2668 of the European Parliament and of the Council of 25 November 2026 amending Regulations (EU) No 1173/2011 and (EU) No 473/2013 as regards their alignment with the economic governance framework of the Union and the further simplification of that framework
+*EUR-Lex Amtsblatt L - 07.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2668
+
+### CELEX:32026R2669: Regulation (EU) 2026/2669 of the European Parliament and of the Council of 25 November 2026 amending Regulation (EU) No 472/2013 on the strengthening of economic and budgetary surveillance of Member States in the euro area experiencing or threatened with serious difficulties with respect to their financial stability
+*EUR-Lex Amtsblatt L - 07.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2669
+
+### CELEX:32026R2694: Commission Regulation (EU) 2026/2694 of 7 December 2026 amending Regulation (EU) 2023/1803 as regards International Financial Reporting Standard 19
+*EUR-Lex Amtsblatt L - 07.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2694
+
+### CELEX:32026D2688: Commission Implementing Decision (EU) 2026/2688 of 9 July 2026 laying down rules for the application of Regulation (EU) 2017/852 of the European Parliament and of the Council as regards the establishment of questionnaires and the format and frequency of reports
+*EUR-Lex Amtsblatt L - 07.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2688
+
+### CELEX:32026R2707: Council Regulation (EU) 2026/2707 of 30 November 2026 fixing the fishing opportunities for certain fish stocks and groups of fish stocks applicable in the Baltic Sea for 2027 and amending Regulation (EU) 2026/249 as regards certain fishing opportunities in other waters
+*EUR-Lex Amtsblatt L - 07.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2707
+
+### CELEX:32026D2701: Commission Implementing Decision (EU) 2026/2701 of 7 December 2026 setting the date from which the Member States and Europol are to start using the European Police Record Index System pursuant to Regulation (EU) 2024/982 of the European Parliament and of the Council
+*EUR-Lex Amtsblatt L - 07.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2701
+
+### CELEX:32026R1979R(01)
+*EUR-Lex Amtsblatt L - 07.12. 23:00*
+
+The corrigendum does not concern the English version.
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R1979R(01)
 
 ### EU Council Adopts Single Regulation on Plant Reproductive Material - Wisevoter
 *GN EU law English - 07.12. 09:39*
@@ -367,15 +648,15 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2575R(01)
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2068
 
-### CELEX:52026BP2676: Resolution (EU) 2026/2676 of the European Parliament of 21 October 2026 with observations forming an integral part of the decision on discharge in respect of the implementation of the general budget of the European Union for the financial year 2024, Section II – European Council and Council
-*EUR-Lex Amtsblatt L - 06.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026BP2676
-
 ### CELEX:32026B2675: Decision (EU) 2026/2675 of the European Parliament of 21 October 2026 on discharge in respect of the implementation of the general budget of the European Union for the financial year 2024, Section II – European Council and Council
 *EUR-Lex Amtsblatt L - 06.12. 23:00*
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026B2675
+
+### CELEX:52026BP2676: Resolution (EU) 2026/2676 of the European Parliament of 21 October 2026 with observations forming an integral part of the decision on discharge in respect of the implementation of the general budget of the European Union for the financial year 2024, Section II – European Council and Council
+*EUR-Lex Amtsblatt L - 06.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026BP2676
 
 ### CELEX:32026R2574R(01): Corrigendum to Council Implementing Regulation (EU) 2026/2574 of 16 November 2026 implementing Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine (OJ L, 2026/2574, 16.11.2026)
 *EUR-Lex Amtsblatt L - 06.12. 23:00*
@@ -397,333 +678,95 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2154
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2654
 
-### CELEX:32025R2653R(01)
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+### Commissioner Roswall's speech at the event, 'Water for Prosperity'
+*EU-Kommission - 08.12. 14:40*
 
-The corrigendum does not concern the English version.
+European Commission Speech Abu Dhabi, 08 Dec 2026 Excellencies, distinguished guests, The European Union welcomes this Interactive Dialogue on “Water for Prosperity” and the strong vision set out in the concept...
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32025R2653R(01)
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748
 
-### CELEX:32026D2681: Council Decision (EU) 2026/2681 of 30 November 2026 appointing a member and an alternate member, proposed by the Italian Republic, of the Committee of the Regions
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+### Commissioner Roswall's speech at the high-level event, ‘Accelerating Progress Towards SDG6: The Approach of the EU Water Resilience Strategy'
+*EU-Kommission - 08.12. 14:32*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2681
+European Commission Speech Abu Dhabi, 08 Dec 2026 Excellencies, distinguished delegates, panellists, experts. A warm welcome to you all. I am delighted to see such experience and expertise here today. It makes ...
 
-### CELEX:32026R2650: Commission Implementing Regulation (EU) 2026/2650 of 3 December 2026 imposing a definitive countervailing duty on imports of new pneumatic tyres, of rubber, of a kind used on motor cars, buses or lorries with a load index not exceeding 121 (tyres) originating in the People’s Republic of China and amending Implementing Regulation (EU) 2026/1540 imposing a definitive anti-dumping duty on imports of new pneumatic tyres, of rubber, of a kind used on motor cars, buses or lorries with a load index not exceeding 121 (tyres) originating in the People’s Republic of China
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2747
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2650
+### Opening address by Commissioner Dombrovskis at the first meeting of the Simplification Panel
+*EU-Kommission - 08.12. 13:49*
 
-### CELEX:32026D2687: Council Decision (CFSP) 2026/2687 of 3 December 2026 amending Decision (CFSP) 2024/3116 on the European Security and Defence College
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+European Commission Statement Brussels, 08 Dec 2026 In today's challenging and unpredictable world, Europe needs to sharpen its competitive edge. That is the only way to build our resilience and secure our prospe...
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2687
+https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745
 
-### CELEX:32026D2705: Commission Implementing Decision (EU) 2026/2705 of 3 December 2026 approving derogations from Regulation (EU) 2026/467 of the European Parliament and of the Council, as regards the eligibility conditions of certain defence products for financial assistance to Ukraine
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+### Erklärung von Exekutiv-Vizepräsidentin Virkkunen und Kommissionsmitglied McGrath vor dem Internationalen Tag der Korruptionsbekämpfung
+*EU-Kommission - 08.12. 12:39*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2705
+European Commission Erklärung Brussels, 08 Dec 2026 Am Internationalen Tag der Korruptionsbekämpfung bekräftigen wir unser Engagement für die Verhütung und Bekämpfung von Korruption in all ihren Formen und für die Stärkung einer Kultur der Integrität, Transparenz und Rechenschaftspflicht.
 
-### CELEX:32026D2693: Commission Implementing Decision (EU) 2026/2693 of 3 December 2026 amending Implementing Decision (EU) 2026/1108 concerning certain emergency measures relating to sheep pox and goat pox in Romania (notified under document C(2026) 8929)
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2742
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2693
+### Commissioner Roswall's Statement at the First Plenary of the UN Water Conference 2026
+*EU-Kommission - 08.12. 11:34*
 
-### CELEX:32026R2656: Commission Implementing Regulation (EU) 2026/2656 of 3 December 2026 imposing a definitive countervailing duty and definitively collecting the provisional duty imposed on imports of certain lightweight thermal paper originating in the People’s Republic of China
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+European Commission Speech Abu Dhabi, 08 Dec 2026 Mr President, Mr Secretary General, Distinguished Heads of State and Government, On behalf of the European Union, let me thank the United Arab Emirates and Sene...
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2656
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2741
 
-### CELEX:32026D2690: Council Decision (EU) 2026/2690 of 30 November 2026 on the position to be taken on behalf of the European Union within the Council of Members of the International Olive Council, as regards the trade standard applying to olive oils and olive pomace oils and two methods of analysis
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+### EIB und Kommission geben EU-Finanzhilfen in Höhe von 25 Mio. EUR für den Bau von Unterkünften und den Schutz der Zivilbevölkerung in der Ukraine bekannt
+*EU-Kommission - 08.12. 11:09*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2690
+European Commission Gemeinsame Pressemitteilung Brussels, 08 Dec 2026 Die Europäische Investitionsbank (EIB) hat eine Verpflichtung in Höhe von 25 Mio. EUR angekündigt, um den Bau von Katastrophenschutzunterkünften in der Ukraine mithilfe von Finanzhilfen zu unterstützen, die von der Europäischen Kommission im Rahmen des EU-Investitionsrahmens für die Ukraine bereitgestellt werden.
 
-### CELEX:32026D2691: Commission Implementing Decision (EU) 2026/2691 of 3 December 2026 amending Implementing Decision (EU) 2025/638 concerning certain emergency measures relating to infection with peste des petits ruminants virus in Romania and repealing Implementing Decision (EU) 2025/525 (notified under document C(2026) 8932)
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+https://ec.europa.eu/commission/presscorner/detail/de/jp_26_2734
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2691
+### Executive Vice-President Teresa Ribera speech at the Charles River Associates Conference
+*EU-Kommission - 08.12. 11:08*
 
-### CELEX:32018R0858R(10): Corrigendum to Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC (OJ L 151, 14.6.2018)
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+European Commission Speech Brussels, 08 Dec 2026 Good morning, It has become something of a tradition to celebrate the anniversary of my appointment in this room. We get older, and we get used to a turbulent w...
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32018R0858R(10)
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2737
 
-### CELEX:32026R2657: Commission Implementing Regulation (EU) 2026/2657 of 3 December 2026 operating deductions from fishing quotas available for certain stocks in 2026 on account of overfishing in the previous years
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+### Daily News 08 / 12 / 2026
+*EU-Kommission - 08.12. 10:26*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2657
+European Commission Daily news Brussels, 08 Dec 2026 EU releases an additional €37 million in grants and humanitarian aid to protect Ukrainians The European Union has allocated an additional €12 million in humanit...
 
-### CELEX:32026D2674: Council Decision (EU) 2026/2674 of 30 November 2026 on the signing of the Cooperation Agreement between the European Union and the International Criminal Police Organization – INTERPOL with regard to law enforcement and judicial cooperation in criminal matters
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2727
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2674
+### Video message by President von der Leyen at the 2026 Agri-Food Days
+*EU-Kommission - 08.12. 09:07*
 
-### CELEX:32026D2003R(01): Corrigendum to Commission Implementing Decision (EU) 2026/2003 of 4 September 2026 amending Implementing Decision (EU) 2022/2191 as regards harmonised standards for radiodetermination equipment for location tracking applications, cellular communication base station, ultra-wide band devices, material sensing devices, fixed radio systems, tank level probing radar equipment, amplifiers, active antennas, air traffic control sensors, and other radio equipment, and correcting Implementing Decision (EU) 2025/2499 (OJ L, 2026/2003, 7.9.2026)
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
+European Commission Statement Brussels, 08 Dec 2026 Commissioners, Ladies and Gentlemen, With ‘Resilience and preparedness' you have chosen an appropriate theme for this year's Agri-Food Days. Because the challen...
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2003R(01)
-
-### CELEX:32026D2700: Council Decision (CFSP) 2026/2700 of 3 December 2026 amending Decision 2010/452/CFSP on the European Union Monitoring Mission in Georgia, EUMM Georgia
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2700
-
-### CELEX:32026D2689: Political and Security Committee Decision (CFSP) 2026/2689 of 3 December 2026 on the appointment of the EU Operation Commander for the European Union military operation to contribute to maritime security in the West Indian Ocean and in the Red Sea (EUNAVFOR ATALANTA) and repealing Decision (CFSP) 2023/2610 (EUNAVFOR ATALANTA/4/2026)
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2689
-
-### CELEX:32026D2679: Council Decision (EU) 2026/2679 of 30 November 2026 appointing three members and three alternate members, proposed by the Kingdom of the Netherlands, of the Committee of the Regions
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2679
-
-### CELEX:32025R1914R(01)
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
-
-The corrigendum does not concern the English version.
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32025R1914R(01)
-
-### CELEX:32026D2673: Council Decision (EU) 2026/2673 of 30 November 2026 on the signing of the Cooperation Agreement between the European Union and the International Criminal Police Organization – INTERPOL with regard to border security, as part of border management
-*EUR-Lex Amtsblatt L - 03.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2673
-
-### Statement by Commissioner Lahbib on behalf of the EU and EU Member States at the Humanity in War Conference
-*EU-Kommission - 07.12. 15:58*
-
-European Commission Speech Brussels, 07 Dec 2026 I have the honour to speak on behalf of the European Union and its Member States. Let me start by thanking the International Committee of the Red Cross and the ...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717
-
-### Tägliche Nachrichten 07 / 12 / 2026
-*EU-Kommission - 07.12. 10:31*
-
-European Commission Nachrichten des Tages Brussels, 07 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU 504 Mio. EUR an Lettland ausDie Europäische Kommission hat heute 504 Mio. EUR im Rahmen der Aufbau- und Resilie...
-
-https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2711
-
-### Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines
-*EU-Kommission - 07.12. 10:25*
-
-European Commission Speech Brussels, 07 Dec 2026 Today, we come up with something that is important, that has been part of our daily work for almost one year and a half, which are the merger guidelines. The cu...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710
-
-### Eiropas komisāra Valda Dombrovska runa Latvijas Atveseļošanas fonda pēdējā maksājuma saņemšanas pasākumā
-*EU-Kommission - 06.12. 23:00*
-
-European Commission Runa Riga, 07 Dec 2026 Augsti godātais finanšu ministra kungs, Augsti godātais Bērnu slimnīcas priekšsēdētāja kungs, godātie klātesošie! Man ir prieks šodien atgriezties Bērnu slimn...
-
-https://ec.europa.eu/commission/presscorner/detail/lv/speech_26_2709
-
-### EU erzielt Fortschritte bei der Verwirklichung der Null-Schadstoff-Ziele für 2030, einschließlich eines anhaltenden Rückgangs der Luftverschmutzung
-*EU-Kommission - 06.12. 23:00*
-
-European Commission Pressemitteilung Brussels, 07 Dec 2026 Die Europäische Kommission und die Europäische Umweltagentur (EUA) haben heute den dritten Null-Schadstoff-Überwachungs- und Prospektivbericht veröffentlicht, der einen Überblick über die Arbeit der EU zur Erreichung der Null-Schadstoff-Ziele für 2030 gibt.
-
-https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2688
-
-### Kommission genehmigt staatliche Beihilfe Griechenlands für Universalpostdienstverpflichtung der griechischen Post in Höhe von 490 Mio. EUR
-*EU-Kommission - 06.12. 23:00*
-
-European Commission Pressemitteilung Brussels, 07 Dec 2026 Die Europäische Kommission hat die Pläne Griechenlands zur Kompensation der griechischen Post („ELTA“) für die Erbringung von Universalpostdiensten in ganz Griechenland zwischen 2021 und 2028 nach den EU-Beihilfevorschriften genehmigt.
-
-https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2646
-
-### Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)
-*EU-Kommission - 04.12. 20:00*
-
-European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan, Dear members of the press, Ladies and Gentlemen, We had a very productive Competitiveness Council. I thank the Irish Presiden...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708
-
-### Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation
-*EU-Kommission - 04.12. 19:50*
-
-European Commission Statement Brussels, 04 Dec 2026 Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. Senior representatives of the European Union, National Security Adviso...
-
-https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707
-
-### Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”
-*EU-Kommission - 04.12. 17:16*
-
-European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan, Ministers, Excellencies, Ladies and Gentlemen, This debate comes at the right moment. Our space sector is being reshaped. Fast. Space d...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706
-
-
-## Steuern und Abgaben
-
-### Grüne fordern 100-Millionen-Steuer - Steady
-*GN Steuer und Arbeit - 07.12. 15:26*
-
-Grüne fordern 100-Millionen-Steuer Steady
-
-https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEFDRk5ITXdYR0xBR2NDZDd6VVh0UmxQWEQzOW1GNjF4aExZaXZjcWxOYXkzQ19XZzE5TXduRDRyc09VdVhMTndLODhYWC1ET0V6RmNvUDZ4akVja0FGWC1hMjdxaFNHTEY2cy1rdEw3aXJ2WlFOMzI1ZnZnQzRaU0ZWYXROeDRvZ3c?oc=5
-
-### Winkel und Hoppermann sehen „kein Fundament“ für Rentenreform - FAZ
-*GN Novelle Reform - 07.12. 14:07*
-
-Winkel und Hoppermann sehen „kein Fundament“ für Rentenreform FAZ
-
-https://news.google.com/rss/articles/CBMitAFBVV95cUxOblhBZU5hQ3M3U09DdUhLRmh2VWxfZFVxQmcyaTRZY0pGWWxOaDBlSzBFb08tQnJScktvMUpyNXdTSmNXeGhmZ280d0FJQ0VfYXNlM3NlTE5xVjZhWVEyOVBWaWM4eFVRTHQ0ZERHRHZON1NiOTdEMmJCVFdFUG5fdFJ0YnhaalZMSjQ0bVNrZzBZMXRWamN0MU82WnhEa056RmpLZzg1TnNaTExJWkJjaDcza18?oc=5
-
-### Steuerstreit entscheidet über Entlastungen zum Jahreswechsel - Ihre Vorsorge
-*GN Steuer und Arbeit - 07.12. 10:11*
-
-Steuerstreit entscheidet über Entlastungen zum Jahreswechsel Ihre Vorsorge
-
-https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjZSMU5MaXFTUVNtblRYeWlueUd3UE9XNjVNc0dZQ2pmVU1Vai1ZeTBMVTQ2MGdCNTdYT2EyVUw4YmxkU3MzRUJsR0RiM2g4Sk5uYUF2bVBETEUxR29BSjBTcUZpZ3pQbE1QUzV5NHBfWGtlZTVaazZGb3hlSFJneGcya1BvTV9CckFEMTRqQVlYUmduRmpEa0hucHhiQTRoSTNZTVZHTWZtZHVpelV4eg?oc=5
-
-### Versicherungsteuer bei verbundenen Versicherungen | Steuern - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 07.12. 09:23*
-
-Versicherungsteuer bei verbundenen Versicherungen | Steuern Haufe. Intelligenz, die bewegt.
-
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQYVVuR3prRWJwZGRudmFpVnVaa3ItR1YtX1FtQkUxS3hpLUJOVjB1NGRYMlBIRzdKZFdEZm5PUWpQUVZ6TVZTRk5maDh4S0xKNG5fYTdKdFRQdzIwRFdzU1prVTZoNWlwR1RKczA0Vlh1blM2Y05SbDJneGpheEJBUDJ2YzZxaDM5TFBWNV9SV216R2FNdzVobXo3ZFEyTE1hY25tSW04UDNBZndWVWc?oc=5
-
-### Bürgergeld: So viel Grundsicherung gibt es 2027 - Lausitzer Rundschau
-*GN Bundestag Gesetz - 07.12. 05:49*
-
-Bürgergeld: So viel Grundsicherung gibt es 2027 Lausitzer Rundschau
-
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEFkdzYySkU3cjh1NENWOTVsLWQwdE9UYlBwalduVlpjUklvcnkwemlCVkI3dUpjWGtLTE1QX1JWdFU4dFZmcmJEc1RmZ2F1RGYtdGNpdThuT2gzaFYteU9xaUZzcHFxeE5KMk10aFBLZEgyLUpDUTlEZ0Z1YkwyY3pQdk43RjBjVDdpX3FZOUdZUmxUOC0xTUg5UFBsZDBWOFVYWXJyVVktVUNKUzhpQTdGQ2FkLWJu?oc=5
-
-### Witwenrente vor Änderungen: Statt Abschaffung – was die Rentenkommission jetzt will - Gegen-Hartz
-*GN Bundestag Gesetz - 06.12. 22:34*
-
-Witwenrente vor Änderungen: Statt Abschaffung – was die Rentenkommission jetzt will Gegen-Hartz
-
-https://news.google.com/rss/articles/CBMiswFBVV95cUxPNVdZWUFNc0dHU1hTR2RTbDcxNHNRVTg4RXZrM3BFSEJBWDJqOWpBVGsxSW1vVWIxWm85NU5Ca2Y1bHVDUUF4djJhZndOcnlKZl9saGZFR1gwNGFtdmRKNHVUSDhWN2VjUEIwbDZSUWc2eFFrNVQyUVJCNWtFcW9rTUoyZTZIdnY3czN3Um5rV3hWMUhHbWNQX3huX19EcWp1VUVaVHQ0cEFvTEQzNXM3Y2FVdw?oc=5
-
-### Bundesregierung: So verschleppt Arbeitsminister Schweitzer den wahren Kern der Rentenreform - WELT
-*GN Novelle Reform - 06.12. 18:25*
-
-Bundesregierung: So verschleppt Arbeitsminister Schweitzer den wahren Kern der Rentenreform WELT
-
-https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUUdiM21ESVU2WWN0ZnZ1eXNXRU1QbUFpX002TUM3Nnpvc0J1NTdEQ2l2OXluQ2kwdWg3cy1jbXl4eXJYSVR6MlFzbm55d2h6eUktS09rUWlsdHl1UDJuMWloQzF6WDdxLXRrbFlKYmwzTWJLcWs5a0dMeHBncHZyMFJKZ0d0M29kdXdKbTBERW52QzR2UVRlNXZxV1hCQ3NPNzNxUjdUZ1pUQll5b05ZRGx4T0NibHRqcVdNVUlBWDYwa3dVQm5pSzlIeXkyRUpoMy1LUVp6aFZqU19hUlRmaUxiY0xTbXY3X2Fv?oc=5
-
-### Koalition streitet weiter über geplante Rentenreform - fnp.de
-*GN Bundestag Gesetz - 06.12. 12:21*
-
-Koalition streitet weiter über geplante Rentenreform fnp.de
-
-https://news.google.com/rss/articles/CBMingFBVV95cUxORldSN2xrZW9HWFRaYmpFRlctRkhNc0pqM3ZNbkJrd0FRVUhoWVVrZTZYR0RtcVZRLU5IZTk1VHR3ZF9CS2JUdUpodkNvS1BNTnFnQ0U5VHVlNVlVVUc5MVZMUFJtT0VFY2h4SHVpckpsbHBFd1d0VGFiVnBDeWVKamk2LVN3ZXIxVVhtREdqcWdCQVRHTXBvWFh4cVFtdw?oc=5
-
-### Grüne wollen Rentenalter vorerst nicht anheben - AD HOC NEWS
-*GN Steuer und Arbeit - 05.12. 17:21*
-
-Grüne wollen Rentenalter vorerst nicht anheben AD HOC NEWS
-
-https://news.google.com/rss/articles/CBMilgFBVV95cUxOVEFpSThITVgtanFNcnlDM0h2TlAxbXNzMUZGMEZlSUUtSzlwUkxOWEs4cUdfS3pEdF9td2ZrUkhybzh3amJFSXR5dXRUSmcycE5Bel95MkxRa0hlTXJpSHZZQUNPM3UtT1RFMEUzRXE2b2ZyOGMxdlhTRlhnc1FoOHE4cEp2dVZFRFFpR3RNcDVhMUhVZHc?oc=5
-
-### Neue Steuer auf Online-Glücksspiele könnte Anbieter hart treffen - AktienCheck.de
-*GN Steuer und Arbeit - 05.12. 14:57*
-
-Neue Steuer auf Online-Glücksspiele könnte Anbieter hart treffen AktienCheck.de
-
-https://news.google.com/rss/articles/CBMitgFBVV95cUxNOG1IOUtkOTlVeVZFNzFmeTZBOUlWT0U5NDVXSlVLZ2hfODBoeXRlbnRYU2hDNVhzR0JiZ2ZqTkFUcEpjOFVzem5MSVA2Y3pCWHZvZlZWeTZNWTVXNDdBZG1sZzdmYUc1em5GaFduYTJLRzd3MU1RcVU0bXZxcmw0SkU5cHhNa05VV25VQlBELXBUWEVTWFFqNl9oYjgyTXlyejFRakpwcF81b3JVYUtTMmppODlzUQ?oc=5
-
-### Steuerbescheid bestandskräftig – gibt es trotzdem noch eine Möglichkeit, ihn zu ändern? - Anwalt.de
-*GN Steuer und Arbeit - 05.12. 08:51*
-
-Steuerbescheid bestandskräftig – gibt es trotzdem noch eine Möglichkeit, ihn zu ändern? Anwalt.de
-
-https://news.google.com/rss/articles/CBMizAFBVV95cUxNUXUxRXNiUjIwMWVhYkZ6TUdrclVwVHBKbVFxUnhoMUVjNGhiT1V3V0Y1N3pMeU9DVm9rcERudTR0MW9QLVVfR0d0OF9ySDZZQ0dadU11bWxLM3kwdUJCV2F0cExvN0RXOERybjFHZ09yYWJDbllSX3Izb2w5TTFVWVN0TE1fZTRXRmRxaUc3dXlTcEhRUjR4dUtlMEUxTGR4dXhxRVdNZThTemJkcDNYNVl0MEhjTzRNRzYxZFNNaXB4Tnp3RHU1VGdEckg?oc=5
-
-### Streit über Steuerreform 2027: Klingbeil warnt Union vor Blockade – Reichensteuer als Zankapfel - Frankfurter Rundschau
-*GN Novelle Reform - 05.12. 07:39*
-
-Streit über Steuerreform 2027: Klingbeil warnt Union vor Blockade – Reichensteuer als Zankapfel Frankfurter Rundschau
-
-https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0EwRHh6YXBKckw5NlhGaDdCV3VCRFBDdXJqcG1uYmF0U0NGQXcyb004Ukt0OExwV29aQ3FOZHRZWEhwR0ctUDNKdERFQ3U3N2luTmo2ZXZSSE5TQzZnT1V5a1dHYUdPMmRmY1lGSWhhS3YyeVI0aXpUbTM3R0gzSjN0TktpZW9CdUtNUzJEUFkxZ2FmLThV?oc=5
-
-### Klingbeil drängt Union zum Beschluss der Steuerreform - SuaraGarut.ID
-*GN Steuer und Arbeit - 05.12. 05:41*
-
-Klingbeil drängt Union zum Beschluss der Steuerreform SuaraGarut.ID
-
-https://news.google.com/rss/articles/CBMicEFVX3lxTE1mNzVYcFpJVk1PTFkyZk5MdkwzVEVQU083NHBKZVJFZlRzcFM2bkdKTFpRSjZURUJDbXNtUG5sSUE1bTdIaXJWeHZFRHF6X01HVy1zUWhVM2pXMUFTbEZvMVZtWElnTHRObXk0Y0dnemQ?oc=5
-
-### Immobilien in Hohen Neuendorf: Ab 2027 gibt es eine neue Steuer für Wohnen in der Stadt - MOZ.de
-*GN Steuer und Arbeit - 05.12. 03:00*
-
-Immobilien in Hohen Neuendorf: Ab 2027 gibt es eine neue Steuer für Wohnen in der Stadt MOZ.de
-
-https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeXlMVVRVTXNYMXZaV1U5WDVDRXZldzZOcVdrdGl0VUJob0N5NVZpbjRmZDg1UUdnX2tuLUdFNUg4d2VLdzM5dGRLaEk4MW1vSlpVZmYzN3JzMDE1d0xtRUVfbnNBYkZUamdvYVF3STBybEhIalU5c2ZiUUZxRWw3bGhaWkd4cGlmU1JXUWU1ZFByVzlLR2JxdDNSMWJSYXlsaEYxYnBpZlBJVjE2LUdUbXFLSFF2MjNWVTU4Z2N1YlowWjVmQVhJcVdEVDItbGphLWlfeWg4Yw?oc=5
-
-### Kfz-Steuer: Drohen E-Autos künftig deutlich höhere Kosten? - Teltarif
-*GN Steuer und Arbeit - 04.12. 22:40*
-
-Kfz-Steuer: Drohen E-Autos künftig deutlich höhere Kosten? Teltarif
-
-https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzNiT0tJSmltUHROSjZ0X29zQXN1TTBIMlJJLWFNMkFqRmJETzNPZHc1dWlyWTQyTGtJdV9lWGs5X2c1Tk1SeTEwVm55TXNmaW9SNHNGX3BOeTZLTFBaUk5ldDE2Vks3MXVrWW9oLVdnN3pJOGZnREZlX3VQeGt1T094NDBrcUlFcEpzMDE4Yw?oc=5
-
-### Ohne E-Autos wird es nicht gehen: Die Kfz-Steuer braucht eine echte Neujustierung - FAZ
-*GN Steuer und Arbeit - 04.12. 21:08*
-
-Ohne E-Autos wird es nicht gehen: Die Kfz-Steuer braucht eine echte Neujustierung FAZ
-
-https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ0xuU3psVWFfREF5SmdEeHk5VXZHdnVMZms5OUVjZnFEbWFiVVdmb0ZEVERtTVN6dHVwUjk3RGRUQWhvcnFNVERNQVUtVkdPMDdDODFZcEsxSE05WEVqVlJCNTM0Wmh0TGZQN1NzQmh5UWtleG80VUlQLUhZTEtKdGxvLUJlNF9jYkZFTFdHOG1qWFdabnhIUmN2bk9lamFacDFmRk9JbS0yV082RERRODlwcS1tWVVQVW0zRlUyUVItX3l2Z3FSLTRLbFczZTQ3SXQ3NVJWUUVsVTFwdHVkNFh6SUw?oc=5
-
-### Kfz-Steuer: Wie Klingbeil versucht, einen BILD-Bericht zu dementieren - BILD
-*GN Steuer und Arbeit - 04.12. 17:45*
-
-Kfz-Steuer: Wie Klingbeil versucht, einen BILD-Bericht zu dementieren BILD
-
-https://news.google.com/rss/articles/CBMixgFBVV95cUxOUWFXZW8wM1MwNVYtU2N6RkN0WEtFd2dSSWRQVkxfd0ZwakZsR3BRamlWdGUzQ01VN1RHVU8xd2JnWDItR0M2QXZBOGpkVHhxcU8xdFNsdlRLeGk2Vkg5XzZyVEJOd3FNZmQ1aTdCVlhBU1ZyYl9fQWREelljS25SbjgwMHVmUFp2Y0hTRVZ3MElHV0Y0UUszd3V0ajVJWXhBVUIyMGtEWnVhbjlETnBDWEo5MVUxcXJFUWdVVWJlRUtJZ0luVVE?oc=5
+https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2723
 
 
 ## Foerderung
 
-### Förderungen im Rahmen von "Demokratie leben!"
-*BT heute im bundestag - 07.12. 14:40*
+### AfD fragt nach Bilanz des Förderprogramms "Lkw-Stellplätze"
+*BT heute im bundestag - 08.12. 12:22*
 
-Bildung, Familie, Senioren, Frauen und Jugend/Antwort Die Bundesregierung äußert sich in mehreren Antworten zur Förderung von Projekten im Rahmen von "Demokratie leben!" in Berliner Bezirken.
+Verkehr/KleineAnfrage Den Mangel an Lkw-Stellplätzen entlang der Bundesautobahnen thematisiert die AfD-Fraktion in einer Kleinen Anfrage.
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1243570
+https://www.bundestag.de/presse/hib/kurzmeldungen-1243766
 
-### Reiche blockiert EEG-Kompromiss vor Bundestagsentscheidung - SuaraGarut.ID
-*GN Novelle Reform - 05.12. 04:18*
+### Reiche verliert EEG-Machtkampf: Diese Änderungen gelten für Solarbesitzer ab 2027 - T-Online
+*GN Bundestag Gesetz - 08.12. 08:51*
 
-Reiche blockiert EEG-Kompromiss vor Bundestagsentscheidung SuaraGarut.ID
+Reiche verliert EEG-Machtkampf: Diese Änderungen gelten für Solarbesitzer ab 2027 T-Online
 
-https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBNGlXOVpnSDItTVFTYkJjZEM3aUFYcFg0NXVSdkxjOGpEc3NRNzJZMTY0a1JORlRDSDhnRVoxV04yNVQ4UldSMEY0MHI2VEFEb0dBN1NNVWVPRmY3R2dBcURJNE0wN1k?oc=5
-
-### 21/9568: Kleine Anfrage Förderentscheidungen, Mittelkürzungen und Strukturverluste im Bundesprogramm "Demokratie leben!" ab 2027 (PDF)
-*BT Drucksachen - 04.12. 11:00*
-
-https://dserver.bundestag.de/btd/21/095/2109568.pdf
-
-
-## Pflichten und Fristen
-
-### MEXC-Sperre verschoben: FinCEN setzt den Stichtag auf den 9. Januar 2027 - CryptoTicker.io
-*GN tritt in Kraft - 05.12. 15:17*
-
-MEXC-Sperre verschoben: FinCEN setzt den Stichtag auf den 9. Januar 2027 CryptoTicker.io
-
-https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WTDNVck1TbXFXREw5TV9iVElWU1YycjItOGZOekZCUE9xank4TUhiVEd3bVJPdXQtLWljZGJsZXhDRll1ME9pVktxUENHb1RPS2Fza0hvVlM4RW9aYWdB?oc=5
-
-### Wann ist ein Tod ungeklärt? Land will Meldepflicht ändern - noz.de
-*GN Steuer und Arbeit - 05.12. 05:53*
-
-Wann ist ein Tod ungeklärt? Land will Meldepflicht ändern noz.de
-
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMEJXZGs5TmJXUklIMnZRaVVBTE5uTkxyQkV1aklrMVJkbFhoLVdwZkF2WnRYYm1BZ1JfY012YnNYLUwxazFwSWR1MVVBU2pXeVZsa3htOEd0Q2Y4NEZLT0h1c2FEYjlUNGtoVXJiUjhvUTd2X2VpbkYwVGxnVlBHWVhZekt2eEVXcnVGMURFQkxIS3NTYkl4VERoMlVnMkowTHBtSEZ5Z2VxOV9OZ1dtYTBQUG15SEtpcnRfUlhYVS0xZnM?oc=5
-
-### Mehr Arbeitslose und in der Folge mehr Zwang und Bürokratie für Firmen: Stellenmeldepflicht - Walliser Zeitung
-*GN Steuer und Arbeit - 05.12. 00:03*
-
-Mehr Arbeitslose und in der Folge mehr Zwang und Bürokratie für Firmen: Stellenmeldepflicht Walliser Zeitung
-
-https://news.google.com/rss/articles/CBMihwFBVV95cUxOdjFDZFNUUDFLZWtUX3BqSDlXSC1rNS1aQjFnRGdSaXI0SVZjX0hxQ2pUWS02MzZBWDg2Y0ozMlU4TlJ3UHJRbm9oeks0VWY0Ry1UeGM2ekpRckx6QUZIQk1vRlJMQXY1TUhxMDhHcjFoTVEyd3JKUzRJRXJFYzF5RGMxb0RrTzg?oc=5
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUWxVSzFUaDdDR3lPcjdJV201ZjBkRU83MDBHc0pBbWZRc0JTVUhIUmNoNzRIZmNSakJ4emlDeHpCQlVCRmtIVUJrYmUzeW9tUzlDS29SM3NmNXhPal80d3E0cElvR052ZFNGVXQybFNBeEh6eGIzYVZKU0pqeHBmbzBwNFItWE53V0dwSmNpbWJJdUhQeXhmMTRFZ0ZtcnBReHhmSHppZ2hDSnpZSnVCTmlYMHplNE5XY0ZBMTVadWY5UkxyQ050NVRzWHh6NzJs?oc=5
 
 
 ## Arbeit und Unternehmen
+
+### Jahreswechsel 2026/2027: Arbeitsrechtliche Änderungen / 2.2 Entscheidungen zum ... - Haufe. Intelligenz, die bewegt.
+*GN Recht Fachpresse - 08.12. 07:10*
+
+Jahreswechsel 2026/2027: Arbeitsrechtliche Änderungen / 2.2 Entscheidungen zum ... Haufe. Intelligenz, die bewegt.
+
+https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM3NPYmdkSGFDWnV6UUgxRGhnZV9hVUZkYVJianYxd3VTNVc5bEZiQUZta3pCeFBXS0kzd0ptYnhqa0FlSGJYNXdCVmlkSUtjNHhxYV8ySXB4dDBCTXNzbDhzTnJzTVNFT3FDaGZSQkhvSUF6ekQ1X2hrSWd5UldXbUJXSGVoSWg0VGdyN3FlSmFhb0NJdGZUZlJ0LVpqTV9paVJxcVJ0SDQzWWt1NkR2bC1XNi1ERnZiXzhNSTZLdV9OQjgyZXRiSDE0MEpNS2Y0V0Z5UldVWWc3WENNVzNIUGdJOHktRUdURGg1M0dGQVVSTVNLRWpZWWJPRnk?oc=5
 
 ### Geplante Arbeitsrechtsreform: Vier Jahre befristet statt zwei - VDI nachrichten
 *GN Steuer und Arbeit - 07.12. 09:00*
@@ -732,10 +775,20 @@ Geplante Arbeitsrechtsreform: Vier Jahre befristet statt zwei VDI nachrichten
 
 https://news.google.com/rss/articles/CBMirwFBVV95cUxNa21LVFR0LUgwWjlWZ2VvSGNwWHZhNG85OGxabHE0enVXU18yZG85M19FZWVMemNUX1NORU8taXJfdUh4cHhzVHFTQk5zbWhxVE5HZGNVRXROVGdtYld0NUlleHdocXRsS3ZqZXNzTDNBblRHcTZ2dkVSN09YU2JPQjF6a1hacmJUemgxT0t6Y0Q0UEI2Z0NaTHh6NjFrSEFmMi1vcTgzN3JKeTl1cXB3?oc=5
 
-### Arbeitsrecht: Privatsphäre geht auch im Krankheitsfall vor - Aerzteblatt.de
-*GN Steuer und Arbeit - 04.12. 22:05*
 
-Arbeitsrecht: Privatsphäre geht auch im Krankheitsfall vor Aerzteblatt.de
+## Pflichten und Fristen
 
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxORTZhUFJpdXE1Wm1QU3JpWVY3aWRyZFdQZHJiWUFHV0lXNlg5SkRneVlWdkFRTGJkYk85UFI4cUZXdmlnSGF1V09GQWJiZWs4OGt6S2cyaXJxNjhpUHJRbFNIaGRlQTJnaFFoSVVzRzA4dmJoYnlYbnFTa29xaDVQSUJtWENMNWdzSmtPQnI0RGVPVWtmSDNOZHF6RXVubzd1MmlwNFd0YnhzNFpLMHltMTJHZzNNSHNGYURxODBwb2ZhUG54RWh2ag?oc=5
+### Pflegereform: Kassen melden vor dem Stichtag deutlich mehr Anträge auf einen Pflegegrad - www.haeusliche-pflege.net
+*GN Steuer und Arbeit - 07.12. 13:23*
+
+Pflegereform: Kassen melden vor dem Stichtag deutlich mehr Anträge auf einen Pflegegrad www.haeusliche-pflege.net
+
+https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1FxWjNHU2tvZU8wMU13X2xiZGFrcjA4eno0UjQxVlZYNm9SMFdxOWFjc0U4cTJwcWEtRmVETWpFVno1VHFYQVNhU3BSS3B0ZE1aaU9PcW42U0RlRUJLQlJZZzgyR0F6UUtpd2R2N1RQTXlsQWtiandSLXVQQ2xsU3BXVVFxTTE4cngxQlZCdmxlZ1Y0Q29CNld6ZkhMclpoZFJud1NmTHdQMWhfaGpLbzhZTW9XTlVTY1BzX21fTQ?oc=5
+
+### Wann ist ein Tod ungeklärt? Neue Meldepflicht geplant - Tageblatt
+*GN Steuer und Arbeit - 05.12. 19:00*
+
+Wann ist ein Tod ungeklärt? Neue Meldepflicht geplant Tageblatt
+
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY01mMllhRnF4U0V0MDNGLXJlbUFISjBkaWxpRjhDejBMNnlZYWkxUFRfWE0tbHVzYnI2WDlUQl9pbzQzNmkyTWdQSjM1bS1pR0dXWUk5MXlzdHI2bzV6ZWpmb0UxYlhfTGNuc1BYVm1DLXpSekdnOG9XS0FvR2p1c0pDc2tQaEdhSElMZFR3S1E2UUxicFVhdm5ZWnR4b1NnQzg0X1ZDZHo1S1E?oc=5
 
