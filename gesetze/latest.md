@@ -1,6 +1,6 @@
-# Rechtslage 09.12.2026 18:57
+# Rechtslage 10.12.2026 20:53
 
-152 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
+160 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
 
 ---
 
@@ -13,47 +13,89 @@ The corrigendum does not concern the English version.
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R1563R(03)
 
+### Novelle ​des EEG: Bundestag beschließt Reform der Ökostromförderung und Netzpaket - WELT
+*GN Novelle Reform - 10.12. 14:55*
+
+Novelle ​des EEG: Bundestag beschließt Reform der Ökostromförderung und Netzpaket WELT
+
+https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWxEVWZfUWtPLXMzVjgwb2tpbHRiYnZvZjZ2UFliQU1Jc285ZVhJOGNDWXNLdnFEOThqaFJ4QkxSNm15aU1STXJ0azVDWXoza0VDV0s4cHZjRnBMb0xMOFo4QkhNYnRlN0RPSzl3bU9YbEd5eU9CTGd5bWdhbDI3ek5ORjl1UzNSTDk3RHZQeEoxMGdmM0FRbjM3bDBPUXB2NVI0Y2ZxV2k2OHZmd2d0X1k3S3ZiUVFfTU9QOHhYQnVhYkYtZjNEZEJhYjFlbXpZd3h1RjZhOXVrWnlleWJodE44Q18?oc=5
+
+### EEG-Reform: Bundestag beschließt neue Regeln für Wind- und Solarstrom - WirtschaftsWoche
+*GN Novelle Reform - 10.12. 14:20*
+
+EEG-Reform: Bundestag beschließt neue Regeln für Wind- und Solarstrom WirtschaftsWoche
+
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUGdicEdFVlI0NFFwRjFocGhvR3dMUndNd19DTmxQUzJuRFFVWXlPS3BBdE0tMENBeDZZRFI1OU0wMkdOOFZZOVY3V1k4RWlOUHVxSnJLaHFFeUxqcEM4QTQ3S085UHNFbTFhSXlDSmpZS3g2WHhzWlBqVndWUVhVaDRObU53b3VLbU9iWTFwRDJmV29fVGNicWRTdzlBcHRmYS11dGRXQk1kNnI0TnBIeU9IWV94eVVmNUZLU09vTzBTUQ?oc=5
+
+### Bundestag beschließt EEG-Novelle und Netzpaket - https://www.photon.info/
+*GN Bundestag Gesetz - 10.12. 14:08*
+
+Bundestag beschließt EEG-Novelle und Netzpaket https://www.photon.info/
+
+https://news.google.com/rss/articles/CBMigwFBVV95cUxOeThiV3VsRGw5S3RQY1JxTjJnWWlGYVp0b05ZdmVoNUVLZktsQTItajZicTlpbnU0eXpXTlFNb3hLaDdpSWdYU1JmVTdVWFdTMnk3MU5ZcmxCVjdudTVNX2c4dm8zT3liZWJ6LWNYYjZ1d0F3U2dXSTVWRXMzWDRuaUV6MA?oc=5
+
+### Bundestag beschließt EEG-Reform - tagesschau.de
+*GN Novelle Reform - 10.12. 13:50*
+
+Bundestag beschließt EEG-Reform tagesschau.de
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTE5CR244MGxhSHYycHNPQnc2NExoaHY1VlNub3RhWUwyQkhjTWFVZXNLM2FESGd3OFJiYk1YZlZIV21mTWloNHB1eFpHcjFqMHpCaTdDVl9OMDNnR0F4b283eFp4UldZSlBPVjk2WVN3?oc=5
+
+### Bundestag stimmt EEG-Novelle und Netzanschlusspaket zu - pv magazine Deutschland
+*GN Novelle Reform - 10.12. 13:48*
+
+Bundestag stimmt EEG-Novelle und Netzanschlusspaket zu pv magazine Deutschland
+
+https://news.google.com/rss/articles/CBMimAFBVV95cUxPOWZ0cFV0X3VQZFJiV0x2aUVlOVNKbldwbURTZ0pkQW5PaFFzNV8xM0hkWUxzMnBEWkpKclY2TGthRENUZDhUc0FVc0VKUXljUFdaODJURWgzaTczVGZ5QnNtenhCYlJuMGxMTHVWNE9pMjgxcHpPMDVNVWRXTXltWFpReFoyV3pMM2RreTE4UHJLeF9GcDg1UA?oc=5
+
+### Jetzt also doch: Bundestag stimmt für neues EEG ab 2027 - top agrar
+*GN Novelle Reform - 10.12. 13:34*
+
+Jetzt also doch: Bundestag stimmt für neues EEG ab 2027 top agrar
+
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnJYOFJsdXBLTFdQS1VsdWxxMXpsYlJubTJQOFlWbEc0dzVnUnZ4UEpKaGJXODkwd1JfdUxhSWlETkNsNHhiSFl3c0w1d1RNRWtTRWVTSnNURU15SFhucVp1X3dqY3ZEZjhQdzYyY2JwQk42Q2lvWjJFb3dNSnhSMHFBU0dydlY5X2N5MEIyWU9kSDNnc3pNZmJiTzZHQUdwMEFuWHJiWHhtY2M?oc=5
+
+### Energiepolitik: Bundestag beschließt EEG 2027 und Netzpaket - energiezukunft
+*GN Bundestag Gesetz - 10.12. 12:13*
+
+Energiepolitik: Bundestag beschließt EEG 2027 und Netzpaket energiezukunft
+
+https://news.google.com/rss/articles/CBMiigFBVV95cUxNTkFjRWFIdGVwNy1kb2NBNXJDeG9PdVpTcnByQ09IUERSbUFFNmZwbmp3VkZOVGZYejZGY19JdGljZjRndmZhekhTODI2MmROcFFaM0FCcUV5eHhHMlp4OWlsZjQxRlpVUzFmampDOVhxbTJqTm1ad2JQT2lVTWdfYk0xdndtOTdFVHc?oc=5
+
+### Reform des Erneuerbare-Energien-Gesetzes (EEG) - Abgeordnetenwatch
+*GN Novelle Reform - 10.12. 12:00*
+
+Reform des Erneuerbare-Energien-Gesetzes (EEG) Abgeordnetenwatch
+
+https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVlEZnVnRFBlNk9QOXhaMy1uX2lJbF9rd1lHZDIzaW1zVnBjcW5HOW9mU0tDMmd1ZUYzMDk0MXd1RW1YT2tJUEFWOEd4NEdmMzBDdXJVaEJwT0xEQ2xLZXlXYW1XRTVaX24zbHYycDNWTVpHZUp4QmlNUkFIWGl6eXU4M2wzYWw0MUVOQlkwX2E3ZmhWVHMzRE1WbTcwUTVGMzgwWDN3?oc=5
+
+### BFH ordnet Steuerfolgen bei Sitzwechsel neu - openPR.de
+*GN Steuer und Arbeit - 10.12. 10:58*
+
+BFH ordnet Steuerfolgen bei Sitzwechsel neu openPR.de
+
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0VINlFQLUNtMHlRTXpFckE3NFRyUTJmbHhUWTRNVDJtRXRUSTMyV1RyUHRtWWtZS19pSy1YN3l0TGd1X1B1bUNuREY3Q2Nyenk0RWNiX3A4VUFBdjRvMG5vdFJ2X0M1eXR0UlRWMUVfTmc4UVNCaFlqcXVmM3FPWEtBU3NfNEk2c2JR?oc=5
+
+### EEG-Reform heute im Bundestag: Wer gewinnt - RWE Aktie, Nordex oder das Stromnetz? - AktienCheck.de
+*GN Novelle Reform - 10.12. 08:25*
+
+EEG-Reform heute im Bundestag: Wer gewinnt - RWE Aktie, Nordex oder das Stromnetz? AktienCheck.de
+
+https://news.google.com/rss/articles/CBMirAFBVV95cUxPbmE0YUVhclBNQUNucnFaQjRpOUVuVVRlbzhDVnBPQ2ZHQnh0T2J6Qks0Y2k3NkRWdzlIZENQdUhPN2tPZlRXN1h5Z1RMS1ZJeEs5dFpVNnJiWWVaNXdlaVdfb3VmYnN5XzFRN1FxY1k5MmZBdXJiWE1McFpoN0dkOXZYQXRhYW9oaW8tSUdubl9ONHpBRy1aYkxWU1N6SzdIVFRXMGR3RmlOM1Nx?oc=5
+
+### Verordnung zur Umsetzung der Richtlinie (EU) 2023/2413 im Bereich der nachhaltigen Herstellung von Biomasse zur Stromerzeugung und von Biokraftstoffen
+*BGBl Teil I und II - 10.12. 00:00*
+
+Typ: Verordnung | Initiant: Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit | Fundstelle: BGBl. 2026 I Nr. 370 vom 10.12.2026 | Sachgebiet: Energieversorgung
+
+https://www.recht.bund.de/eli/bund/bgbl-1/2026/370
+
 ### Steuer für Zweitwohnsitze in Neubukow beschlossen - NDR.de
 *GN Steuer und Arbeit - 09.12. 17:10*
 
 Steuer für Zweitwohnsitze in Neubukow beschlossen NDR.de
 
 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnliNGVqLTkzWDJmbU9aM3FOVnJVSEJwTjZuYm9BZ2VFczM2MlkyMWVrRzdpODE0aGVBU3Vxc2dmdEtUZDk4NUczWjd2bmFOYllIcy1QdVhZRW12Wk5icGFJbVRZRGFpeWhsSThBTDNYUUJubjBhTmhmZkxRd1hpTkFDNUVtTDRlVzJsZ0VDYTVucXVDeEVBcGJQclBGU0MzdE5RVmtYWVhvaXZ4NE5DdmV0aTVNTzZBeVFuN0paM2dCVTVvTlBXWFd1MjBlS0VBMW13?oc=5
-
-### Friedrich Merz: Merz verspricht Eile beim EEG-Gesetz - News.de
-*GN Bundestag Gesetz - 09.12. 14:43*
-
-Friedrich Merz: Merz verspricht Eile beim EEG-Gesetz News.de
-
-https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN2w5WWo3Mnp1eF92R1lPU2lzTWdITlQyRkFNdjJDZVNRN2Y2bG9wempsUGMtLVNZeDFRLUhVbzlKUE1yRnpITkhUTnhWUl9rSm9FNHBSdXVDZC1NeDdtck84V0dkX1lxREM4ak5zZ29OWFFLSldGbi1ZUWU4dFREWkh6bldKdTZqdVdXRmc2ckNWVFpBbzBBdTFDaU9JNXVUS0c2TklZSzBwRlY2NVJ5UGltUzA5aDQyN3JqZ1FFVzB2UExWVUFoSjZCZUszblVMWmRwYzJadTA0TVlmMEdIcnZacFEzRmpPbXhiajA3a3Z1UllyXzY0QjIxMHBfX29iOTg4d1FLYnY?oc=5
-
-### EEG-Reform und Netzpaket: Bundestag stimmt Verabschiedung des Energiegesetzes zu - n-tv.de
-*GN Novelle Reform - 09.12. 13:16*
-
-EEG-Reform und Netzpaket: Bundestag stimmt Verabschiedung des Energiegesetzes zu n-tv.de
-
-https://news.google.com/rss/articles/CBMingFBVV95cUxOcHVQb2ZoSnAyQmE5OFkwbXJIbkk3bEJHd3NocVZ5dTRDV0IyNG0yb0p3SVJWSlpSdFBLN3VtcHJNcEotMWVXbDZTajJuR0xRV2J4TERkSjhfeGZ4Xzc3eUs2T1dOWnRLYkFRTFJMWXJnUjhGVjJjeVdCMHFQN1NPd1hIQWFZaEVaa0NLTFBfaXl4YXh1RVptMU5JR0pjUQ?oc=5
-
-### EEG-Novelle: Koalition einigt sich auf Solarförderung, Bundestag stimmt am Donnerstag ab – was heißt das für SMA Solar Aktie und Windkraftwerte? - AktienCheck.de
-*GN Novelle Reform - 09.12. 12:10*
-
-EEG-Novelle: Koalition einigt sich auf Solarförderung, Bundestag stimmt am Donnerstag ab – was heißt das für SMA Solar Aktie und Windkraftwerte? AktienCheck.de
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxPOC1LSVJJVzk3SWhwV0JQb2lZUzRXWV9FOFYtZGhqVC1YY2xRMk5ZeGhpTGdqcHNkckswd1paSkozRUVRdXRxblE5Qmp5aXBfZzBIOEdEUVlDbTFMWHJZX3NEN2hjb003YUV5YnhNcmpFQlkwUXdjMG1OT3Q0ajdLNEJrOS1RemdGMXhkSXo2QXRINkQtaFI5S29rNHNsQ3BkNXg4eGtsRQ?oc=5
-
-### Erneuerbare Energien: Union scheut bei EEG-Reform den Bruch mit teuren Subventionen - WELT
-*GN Bundestag Gesetz - 09.12. 07:24*
-
-Erneuerbare Energien: Union scheut bei EEG-Reform den Bruch mit teuren Subventionen WELT
-
-https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX21vaTZIbDM0V0xuLUJyVWdpdkhyWjhyaGV6akhVSlVJSEpDcXVIbEs4TjJPc2psM1RsU1R2WC1hVENqMnVvcWw1ZG95WmVKTHAwNVZkYlkySWpvLUlxYlZzT1JPeloxQnBQLWNOdXRia1h2ZklxQWlaWWVRbEVHX0FRdVQ4UDhMeml3NFh1RzdSdDNMVl81VnMxZGNHLVJjVlFYS0RJU1h2TVltVnBOQ1ZiLXZXSTByU2RWbzZvbktOdUw5R0x3dWNzR2Ita3ZFeGtGUmMwaTFNcWh1cjlXQg?oc=5
-
-### Schwarz-rote Reformpläne: Koalition kippt Merz-Zeitplan zur Rente - Reform erst 2027 - DIE ZEIT
-*GN Novelle Reform - 08.12. 18:28*
-
-Schwarz-rote Reformpläne: Koalition kippt Merz-Zeitplan zur Rente - Reform erst 2027 DIE ZEIT
-
-https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1BVWlVyU3IyQUtzbGNGTzNhN1Uwd0Fvb3pYcnpwUnIyUG9WcEJvMGtrSTRxMUhnN3FrcEdPZ2oyOEg1aExwa1F0djlBT29zOEJ5RGFsd0VUVFlGdzdaZ0FHNW5QTFRvc25TWXRwOWdRNGZYclNUbFFTYl9ONmFhTjFTNHlES2NEOU9qMmo1SE05R3JPY3p5TWljbw?oc=5
 
 ### Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt - Ledger
 *GN Steuer und Arbeit - 08.12. 16:07*
@@ -62,13 +104,6 @@ Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vors
 
 https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSVkyeUF1c294V1duaUtlN3dnaDMtdGIxMVRmcFJ3cDI3NlZILUZSajhicG43Z0hwdmZZWm5EX2VGT0tmaENDd3ZaNldlVW1Gb2VWYWNrcVV5OFk0?oc=5
 
-### Rechtsextremisten in Siegmunds Kabinett + CDU und der Überläufer-Verdacht + Rente wieder verschoben - Table.Briefings
-*GN Novelle Reform - 08.12. 16:00*
-
-Rechtsextremisten in Siegmunds Kabinett + CDU und der Überläufer-Verdacht + Rente wieder verschoben Table.Briefings
-
-https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWW5MNU9xTTNZRlRKNXhobzQ2VjVPZURZQ2M4ejdPR0F0bjREQzRHT0dZUlhraVBuVkEtZ2hxekVtb0ZQSEs5RElKWi1oWEJvU1B5U05RSVpEQzZHSEJUekR4RmRNcFJ0OHZJdlhJekFJTlktVjA5a2pzOUs2UjlvdlplSno2RmlQcDJfUlV6a3dTcnlTWEhnV2NFenViLUZCdFVNWFlPelNqQWlHLWxmcUd3dTh3MUNwMjVLLU9SYm1XMmxVcXF6M2VXUXUweXdQU0I3ZHo0ZFhId2NoZ2NMSGRjdVY?oc=5
-
 ### SPD-Fraktionschef Miersch bestätigt: Rentenreform wird verschoben und kommt erst nächstes Jahr ins Kabinett - Deutschlandfunk
 *GN Novelle Reform - 08.12. 15:33*
 
@@ -76,131 +111,304 @@ SPD-Fraktionschef Miersch bestätigt: Rentenreform wird verschoben und kommt ers
 
 https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOHBGV1lrdDBjcElYMFRCZ3Frd1M0M01DYU5wMGlqNFZsQnhLWnptT2lvaXRQS2dOdnhrN0JhQnkxdzVVSWM4WnVQUkpGak53TTNkWlRSN2UyaGtJbmhYNnpnNEUycW5BdkRtY0VUNzBJN3E3UWhRQWdLeHQxdC1QbzE3RHpPSFVpM05MNXhFSkxmTHlaY1FvMkl0U1FrelNRaXRVQ3dTdWh2UGxYeW91eFEzUDZTUUpLam94cHg4V3RXMHkxUUpPczF3ZlNIUW1iaUNLeVpxNA?oc=5
 
-### EEG-Novelle und Netzpaket: Abstimmung am Donnerstag - Cleanthinking.de
-*GN Novelle Reform - 08.12. 10:11*
+### Reformen: Rente, Bafög, CO₂-Preis – das hat das Bundeskabinett heute beschlossen - WELT
+*GN Steuer und Arbeit - 08.12. 08:00*
 
-EEG-Novelle und Netzpaket: Abstimmung am Donnerstag Cleanthinking.de
+Reformen: Rente, Bafög, CO₂-Preis – das hat das Bundeskabinett heute beschlossen WELT
 
-https://news.google.com/rss/articles/CBMib0FVX3lxTE9IdmtoOU5POHF6YlIwZ3drTWRIOTdVdkNnOW5oSlVSTGhRTmhxVWVOTWF2VldENGkwRTlqNGplb3pOVEtycnIyd09Id2J4TGUzOXlmRnB5eDdqVDNqQUJxa2RpQzY4YWtySjM1bHJTUQ?oc=5
+https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTTFDakRDZENyMTh3MFY1bGQ1UnlBcEl3cXFEbGgyU0ZZSUZDRE53b2ROdGp0V0IyOW9OeUJ4UnEyNTdWa3ZtcW9sMjUtdUM2aHVkT3pfU1hMdlhUbnNGWjVFZUhSUDM5TzhzaWFpNm04M09KVktPNVVuWDNoR0JoanFtTC1ienBIanhqTllMX3JtY1FMeE9WUU1IZkNlbVVwcWdlc3FpaVhwMzlEbXk5WnYzc0JvcWxSUDRJeHBlRmpkUC03Q2pVNUd2ZFd5Q0VNR3ZkSWpkZUFIUl8xRWtDZEFXSkxPcW8?oc=5
 
-### Rente: Entscheidung über Rentenpaket im Kabinett vertagt - Manager Magazin
-*GN Novelle Reform - 08.12. 06:34*
+### Energiewende: Neue Regeln für Solaranlagen und Wind beschlossen - ZDFheute
+*GN Bundestag Gesetz - 10.12. 20:38*
 
-Rente: Entscheidung über Rentenpaket im Kabinett vertagt Manager Magazin
+Energiewende: Neue Regeln für Solaranlagen und Wind beschlossen ZDFheute
 
-https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOGVKdG9JR1I2TTNKVFQ4ajdsRGR0TG05NWM2UHRvQWR5VDY1b3QzOEVKY2RQSl9lbExBWVBiZ2NJTGhvMHotbTJyOTdpcm1hZTdfX3liNFJqSlVZa3hwYWtzalNaZkp2NE5JQnZtVFlFR2F2V2UzNmlVOXYxcFZxdTVJcnBTdWxocW1aRDFjUW1uQzFFR0lHU0VQajFoV3BhTkoyc0RTYUQ0SmtKS1FYWE5FQ09iaDVxR05aS0QwMnhLRzc5MGlmM2FydnpCSklRSDJSaFNwdEd5WjZXWG1B?oc=5
+https://news.google.com/rss/articles/CBMimwFBVV95cUxNNE1TYkFaMTJlZFBxLTV5V1Y4azRYX0JQdlR5a3JCY3RCTFVGbTFkSjVYLUQxM1lhMU02SFp0bmplQlluZUtqVTRuSnowNXBOZ0t2TkZhWkJTOUxtc3ExMnNNWDFRQkc4clAyVW9Td3N6eEQyTVlyQ2dlR0tFRm9sOWlwMUVuMEdoYUZNQV91MXBEUkZZOHpDSUhmQQ?oc=5
 
-### Rentenplan von Merz geplatzt: Reform kommt erst 2027 ins Kabinett - GMX
-*GN Novelle Reform - 08.12. 04:34*
+### Bundestag - Reform der Ökostromförderung und Netzpaket sowie neues Baurecht gebilligt - Deutschlandfunk
+*GN Bundestag Gesetz - 10.12. 19:58*
 
-Rentenplan von Merz geplatzt: Reform kommt erst 2027 ins Kabinett GMX
+Bundestag - Reform der Ökostromförderung und Netzpaket sowie neues Baurecht gebilligt Deutschlandfunk
 
-https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUkVNTlN5NHVucVRuNmI3azJmU2E3b0dwcFpVeTQ5MGxxeG1NQmoxc2dhR3JjaUZObWEyQVMxcUFiQmJmZ084LThvNGMzMlRwaTBaaHNKLVgxWlVYNDh0MTZlZDFod1hfakx3M1BDTUhPT0VFczlpaDdKMm1LY3RZVzVXbkZ2SlRncS0zMUpwd3gzVEVMSkJYSGhSQXdCeTk5WnB2TVVQa2s?oc=5
+https://news.google.com/rss/articles/CBMitgFBVV95cUxPS3UwYTZCQjdVWkpXTmNqOEJ5WXhTZHlpc1c1cDNkUFQ2Znh6MmJIdkZWYUp5TlNXMU9Ea1NtdVptS3FRX09mbHQ4aGlJSVR3c2Q2VGx6dVBkeG5XVTZ6aVNSMlNFZm41aHBqOXRuTmdxZnJQNUFXYzQtVjhZWnpyNlIyVHR0V0xBNkRZaDYwY3lsbkcxRGpQT0t0SUtuYU80OFRuUm83VlFaSnlUeW96OTRjeFl2Zw?oc=5
 
-### Regierung verschiebt Rentenreform – erst nächstes Jahr im Kabinett - RND.de
-*GN Novelle Reform - 08.12. 03:10*
+### Bundestag hebt Immunität von Steffen Janich auf
+*BT Aktuelle Themen - 10.12. 19:00*
 
-Regierung verschiebt Rentenreform – erst nächstes Jahr im Kabinett RND.de
+Ohne Aussprache hat der Bundestag am Donnerstag, 10. Dezember 2026, eine Beschlussempfehlung des Ausschusses für Wahlprüfung, Immunität und Geschäftsordnung (21/9712(Dokument, öffnet ein neues Fenster)) zu Immunitätsangelegenheiten angenommen. Damit genehmigte das Parlament einstimmig die Fortführung eines gerichtlichen Disziplinarverfahrens gegen den AfD-Bundestagsabgeordneten Steffen Janich gemäß eines Schreibens des Bundesministeriums der Justiz und für Verbraucherschutz vom 20. Oktober 2026. (vom/10.12.2026)
 
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamozQktLZ1E5dnFSV0pEUzB6OGxXWDBjRk5JcktlTTNWT182UkU0cGpnSW1FMUVjbl9KUmkyd0wycWxqemltYVdMd1VETVBTQXBWOWloUVRPaGpPVS14cWlxTTFaTVZMMmliak9lTXVGbmtYT3I0S1BmNkczeTgzTVJVVTloajVpR0dfbHlaeTdKWl9vb3UtaUEzMWhSMFNtUHZCYXpJbU5NYTNqeDBDU3daN2l5LWQxT3o1UndtOWZMdw?oc=5
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-immunitaet-1154868
 
-### Bis zu welchem Einkommen zahlt man 2027 keine Steuern? Geplant sind 12.564 Euro, beschlossen ist es noch nicht - Nacionale
-*GN Bundestag Gesetz - 08.12. 01:49*
+### Bundestag stimmt Novelle des Luftverkehrsgesetzes zu
+*BT Aktuelle Themen - 10.12. 18:50*
 
-Bis zu welchem Einkommen zahlt man 2027 keine Steuern? Geplant sind 12.564 Euro, beschlossen ist es noch nicht Nacionale
+Der Bundestag hat am Donnerstag, 10. Dezember 2026, nach 20-minütiger Aussprache den Entwurf der Bundesregierung für ein Siebzehntes Gesetz zur Änderung des Luftverkehrsgesetzes (21/7403(Dokument, öffnet ein neues Fenster)) in der vom Verkehrsausschuss geänderten Fassung (21/9686(Dokument, öffnet ein neues Fenster)) angenommen. Dafür stimmten CDU/CSU und SPD, dagegen Bündnis 90/Die Grünen und Die Linke. Die AfD-Fraktion enthielt sich. In zweiter Beratung wurde ein Änderungsantrag von Bündnis 90/Die Grünen (21/9688(Dokument, öffnet ein neues Fenster)) abgelehnt. Dafür stimmten die Grünen und di
 
-https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDhlcVhubGpJckZlSnFCaWFKMmg5NjJWUTRBZk9JZ3EtU0Vmc3pVS0VjYjdwTVl6WkNKa0xWV2JFTjViMXJhQlp3d05fbTU2ODlpYmFMenVNTHpiWjdwUGZKQldUWGhpUDNaRy1sZE53TjQyQ1hqaFA4azg5djh3XzI2TGJ6WEcwRVdkbk5NOTJ5NkZWaXNQZ3hoTFN4MU16QU9pYTJzMWVoQXNy?oc=5
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-luftverkehrsgesetz-1154870
 
-### Großreform: Rentenpaket wird verschoben - erst nächstes Jahr im Kabinett - STERN.de
-*GN Novelle Reform - 08.12. 00:12*
+### Bundestag beschließt Widerspruchslösun - rbb24.de
+*GN Bundestag Gesetz - 10.12. 18:30*
 
-Großreform: Rentenpaket wird verschoben - erst nächstes Jahr im Kabinett STERN.de
+Bundestag beschließt Widerspruchslösun rbb24.de
 
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZUNsSnhoWTdWNjhuUTNkb2ZJU2Jwbkhna09BZFlrZDVLY2V5VnM0RmxJMTlwNjllYnpDdnF1SW80V2t0amdBb19QMldSV19NaC02OEpjRDFQYXVVU28tNnpEaFhVQkgweUpQVGZ2UHpnUVlwNGJnSEZVZWhVUHVrbHhWRDNpenlVcjN0TXA0X1hPM0pyQjI3WHBqY25OM3FTMmRsMzNaMFZUV1kwMjl2MmpHcFByMVgwbEtvUWd4SXNIOUxxVUVCVw?oc=5
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalNKVW00U09CTkxZRG1ldDVXZFkzaV80cmNIc0w5M1oxc0dMOExIeFBvbE52ZDB0cmhOckljUXlUdFRTUl9uUlVJbWJZVE1mb2lyTTJCYWZ0QTVrSU9aa1F1bmVwMUltdTVSRHhZZVllSy1EaFk0Vk5RT1doakpETFUwYzJrRFRFdnhOU1lnZzZuOU9mV3FLLThLc3pIR3ZaYXZBbGJIUWNpdw?oc=5
 
-### Haushalt beschlossen: In Schöffengrund bleiben die Steuern stabil - Mittelhessen
-*GN Steuer und Arbeit - 07.12. 16:30*
+### Gesetzliche Pflegeversicherung: Bundestag entscheidet über Pflegereform - RP Online
+*GN Novelle Reform - 10.12. 17:39*
 
-Haushalt beschlossen: In Schöffengrund bleiben die Steuern stabil Mittelhessen
+Gesetzliche Pflegeversicherung: Bundestag entscheidet über Pflegereform RP Online
 
-https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUJsa2FhN0JkOUVtTGd5MzlvVFh4WGNlTXRNLUdrUzVwTjI0N2RJbkQ4dUtoUGoxdlBYRi1LYXZsZGlyMTVmOGtzNkpJS3N6SmotVkNUZXl5WDdNUFFJWnRxWlBZSU11VnlJMEJoc2swY2VvbnpRaHZNRGx6T1dnWE43cUFjeHhVaUdzdGo1TGctOTRNUVQycDA1bkR2dk03by0xTlU1X0IwNWQ2SmdVVWlHY2NkN0hYVVBRcw?oc=5
+https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1BPUlVzZDFiUnpyREt4OW1NMEJiUEh6QzE3WkQybFhkYjluLW12RU9iY0ppWmhFdmR0N21ydk9uZl9DTllwbTI0dGdKN25uTlUtOV9OcDBNWVlHenhKVXNxckt6Qmt5SF9uMllfdGRXaTVOZkRPM0dlMC1jYWpjQWhRdmR0b01zTktRX0V3R1NYQ0RSbWtYdmhXbw?oc=5
 
-### Steuerreform 2027: Union will das Gesetz teilen, SPD fordert das ganze Paket – wer gewinnt den Streit vor der Winterpause? - AktienCheck.de
-*GN Bundestag Gesetz - 07.12. 13:17*
+### Regionalliga-Reform: Kompassmodell soll laut DFB kommen - FAZ
+*GN Novelle Reform - 10.12. 17:02*
 
-Steuerreform 2027: Union will das Gesetz teilen, SPD fordert das ganze Paket – wer gewinnt den Streit vor der Winterpause? AktienCheck.de
+Regionalliga-Reform: Kompassmodell soll laut DFB kommen FAZ
 
-https://news.google.com/rss/articles/CBMirgFBVV95cUxOaU5wbDBWeUFUWmRCX3lCVFdoaFBzYWtXSUFmdXB3eTBURU50RzVXVlU3RENGaXNMenRleVg2MVJFbUZhOFdUOGFpeV84WFhRNWJhRXRxT2REZ1Y5YW9obGlZb01KNWF0TjBzSk9wSGdGa21NLUxDVGdHUzZudkM2eGQyZ1dKcEdORC1WaFJaWWV3bm1JNzF2dnlrYjBLMlJ4cGQwUWJTTl85S1Z4TXc?oc=5
+https://news.google.com/rss/articles/CBMisgFBVV95cUxOaWFDem1EMFYtNG4xd2c4M3B2Q1h1SkotNGVteVFQTldtX2JkcEhkOXoyUFpwZnFGQ3RBTWJrdTRsNElVd2JnVnpiTjQ2c3pDSEFNaXJidTgtTDE4LTVpeFBJQms2TndNVEltV18xRkRPcHZmYlhZN1dMZ09XYnFUTVRUa1JHVmUwM2Q1emMxZkk2T3ZGMnlKSDhBX2JHSnV4TGpNOG51NFpydFpPWU5udXR3?oc=5
 
-### Kfz-Steuer-Reform: BMF-Papier enthüllt Abgabe für schwere E-Autos und SUVs ab 2031 - Merkur
-*GN Steuer und Arbeit - 07.12. 11:17*
+### Erneuerbare Energien: Bundestag beschließt neue Regeln für Wind- und Sonnenstrom - Berliner Morgenpost
+*GN Bundestag Gesetz - 10.12. 15:26*
 
-Kfz-Steuer-Reform: BMF-Papier enthüllt Abgabe für schwere E-Autos und SUVs ab 2031 Merkur
+Erneuerbare Energien: Bundestag beschließt neue Regeln für Wind- und Sonnenstrom Berliner Morgenpost
 
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemFiYlMxVm1LTl9WUVdqcEt0dEFYWDhaN21pbV94NjhvOTZDNlJuQjB2emRBOFV0dGsta05LamYtYkY3alhBRHpQU2xjV0JWdzVramZQaUEwMEtIUm1BeDQxNGxKVTZHbmpTRzEwSVpURU1TcFhUZmdLelVJWXJ1ZjJlQ3owT3Rfc3hxQ2pXZHlLeVdXcUhqT3Rnd25nc3R2XzljQmhNNjlnd0U?oc=5
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaHJZMWd3TkF5Sk5EYXVSN1kzZk1YdnhrNkowVzRsZkpUYU5HYVRZVEJSSnhVem1PZk5kNUFkMXpsaTY1SVRvMFd5MUMwQlkwTkdnYWRFcTZVMUxWOHJwdnl4OTNpbXp3OU9DQkFjWWdaaE15bnJmeDBuMW55d3gzcmFJRDQ4NDJmaHhBcnVyeEpMNjZ4N1Y4MXpEcjFVa09wTTdYMTN4X3RsRFcta0NJaTA5MjVmQ3NRb2p4a2xYNGJXYk5WRzBSMkJXSjM1bHp0WWJURDh3?oc=5
 
-### Bundestag - Worum geht es bei der Organspende-Entscheidung? - Deutschlandfunk
-*GN Bundestag Gesetz - 09.12. 18:52*
+### Bürokratierückbau in der Landwirtschaft beschlossen
+*BT Aktuelle Themen - 10.12. 15:20*
 
-Bundestag - Worum geht es bei der Organspende-Entscheidung? Deutschlandfunk
+Der Bundestag hat am Donnerstag, 10. Dezember 2026, nach halbstündiger Aussprache über den Gesetzentwurf der Bundesregierung „für Bürokratierückbau im Bereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie in weiteren Bereichen“ (21/8408(Dokument, öffnet ein neues Fenster)) in der vom Ausschuss für Landwirtschaft, Ernährung und Heimat geänderten Fassung (21/9676(Dokument, öffnet ein neues Fenster)) beschlossen. Für den Gesetzentwurf stimmten CDU/CSU u nd SPD, dagegen votierten Bündnis 90/Die Grünen und Die Linke. Die AfD enthielt sich. Der Bundestag nahm darüber hinaus m
 
-https://news.google.com/rss/articles/CBMijwFBVV95cUxNNWVmNmxkMGl5dkpXbEhkUWx6TTdmSEg2cWR3RzNyLThaR3lkWUNxbE5VenpaRElNSzRJYU5oSzFFaWZvcmRBQjB6aWdnZXllcERtbmxCS19PTkcyUW5xczRXWldkS2xROFZXR2FWbXdmeG41VUpwbEh0MW1KZ2h4MUZpMktZR2RfU2NBQ3Y0Zw?oc=5
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-buerokratierueckbau-agrar-1238526
 
-### Bundestag stimmt für Widerspruchslösung bei der Organspende - EU-Schwerbehinderung
-*GN Bundestag Gesetz - 09.12. 18:36*
+### Widerspruchslösung beschlossen | Betroffene erzählt: Ohne Organspende wäre ich nicht mehr da - SWR
+*GN Bundestag Gesetz - 10.12. 14:55*
 
-Bundestag stimmt für Widerspruchslösung bei der Organspende EU-Schwerbehinderung
+Widerspruchslösung beschlossen | Betroffene erzählt: Ohne Organspende wäre ich nicht mehr da SWR
 
-https://news.google.com/rss/articles/CBMixAFBVV95cUxNemIwcW4xZHJDamFNRnBDOVM1d3loYjdWZFYxOHdhNFgxN2FuZlY4WEhGeUFkdFpWcnVIMExQREs0YTJmdkxjaWhDWmtNYzlKel95UUZiZU1reHFYWTlUTFpEZmFGbVA1MlpBM0xMSGhDS2VMMmJkcVVvVWc1Qlp5cDVhWjR6SVNCWXpubktnTzBZdUg5LTJnZ1hWT2R4UE5HcEpLT1BQd1hjS09TLXJSdElLRFhEUnEtUUhsQjUzZm1qRlFB?oc=5
+https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMXNaVGtsLVJsS0tQWTQ2SEZFN1Nadnk0VFBuQ08zbnpvdndPYUdubmJScTVIN0s4dGFhOWNyYW1McWF3TFM1Zng5RXI1MHNnZzdxcFFZdE9maFFXT3RGbTlYb25oQ2VFTUIxQlItZVUzYmRsWEJMd2YzT0sxdm9EUkZkVlZQVTFzQ0xEQ0hleVNRc0M1bjV1N2gzejNDTEx4TFFicEFReXRkVnVWYmdlMlNiRzJPTVhCU25sSDJXb2FlYnI3bkpMbC1IdklTbjFMN096RGM5aHFXMzVTQUY1RjctTWhidC1wNVZYZkVpd3I?oc=5
 
-### Vor der Verabschiedung im Bundestag: Die Kritik am Pflegegesetz bleibt - Ärzte Zeitung
-*GN Bundestag Gesetz - 09.12. 16:07*
+### Baugesetz 2026: Bundestag beschließt Reform – Wohnungsbau bekommt Vorrang - Wirtschaft - SZ.de - SZ.de
+*GN Bundestag Gesetz - 10.12. 14:50*
 
-Vor der Verabschiedung im Bundestag: Die Kritik am Pflegegesetz bleibt Ärzte Zeitung
+Baugesetz 2026: Bundestag beschließt Reform – Wohnungsbau bekommt Vorrang - Wirtschaft - SZ.de SZ.de
 
-https://news.google.com/rss/articles/CBMiugFBVV95cUxPV0NJZExPVnlFVmYteEVYNTBuWjZVMTc0Z1hHRTRmZkhiZjNfc1RoZ2RyZEJEUGw5X2thTFRvR1gzWS1mRXJHcS1CV1pvQTQwdTh6ZFZYZVViOXllaDJERDRzY0VQRTAzY051NVRIQjVvS0ExbFc3OHpPRUFnbkpCaGZ4TE5ySG1SRjJ3WldXb3ptcEt1OXRMdW9EdE9TN3U1NjFSbl9SRGswbjVvRkpnNTFGR1U1Q3VQeXc?oc=5
+https://news.google.com/rss/articles/CBMipwFBVV95cUxPN3dVcnVOSUdYbm5aUTlzcXhjM2s1UmYxV1RCY2Rkckc4SWFuWlhjbzBGNjZ3NHp5NnF4UC0wRldVQW1UN1NVdnhEU1F1UzZoV2hidTNueEowUmxaM0thbUxnOFVUNDVRc2loQ2g5dUk4aDlMSVZvSy0zTENpai1OVjVhN0VxajdNQ3ZjYTlLMVFlSVpXcWk5Q3hpaXYzU2d0RkNyX1NITQ?oc=5
 
-### Agrarausschuss stimmt für "Bürokratierückbau"-Gesetz
-*BT heute im bundestag - 09.12. 15:30*
+### Widerspruchslösung für Organspende: "Gesetzgeber ignoriert Patientenrechte" - MDR.de
+*GN Bundestag Gesetz - 10.12. 14:39*
 
-Landwirtschaft, Ernährung und Heimat/Ausschuss Der Ausschuss für Landwirtschaft, Ernährung und Heimat hat einem Gesetzentwurf der Bundesregierung für Bürokratierückbau im Bereich des Bundeslandwirtschaftsministeriums zugestimmt.
+Widerspruchslösung für Organspende: "Gesetzgeber ignoriert Patientenrechte" MDR.de
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1244326
+https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXBGVzFmem1saFB3WmxPVnJIV1FvSXhZVjREQ1NMck9aSUpucXpZdGVyeGpFbVNDSXVTYUVSbDlGT00xX1BlSWRzVGhSNlo5MkpOUmNwLXdrcWJFOEdHVFVpUlFOdXNFRHBSaEFRTE9HVkhab212WkRjUTdTcVZ6R04xTDQzLUxob0lRcnYyQnR2Nkg1UEhuVExqc0pkLV9oc2s1M2hxUGpuZHdRZ0xQVmQ4V2lqYzRSSU5saDRfWnJBUGxIdnc?oc=5
 
-### Digitalere Gesetzgebung - Verlag CH Beck GmbH & Co. KG
-*GN Recht Fachpresse - 09.12. 14:24*
+### Solaranlagen und Einspeisevergütung: Bundestag beschließt neue Regeln für Ökostrom - Berliner Zeitung
+*GN Novelle Reform - 10.12. 14:15*
 
-Digitalere Gesetzgebung Verlag CH Beck GmbH & Co. KG
+Solaranlagen und Einspeisevergütung: Bundestag beschließt neue Regeln für Ökostrom Berliner Zeitung
 
-https://news.google.com/rss/articles/CBMihgFBVV95cUxOMjVBd0lWQ2NIa2M3c1Y5RnV0dV8zdmNhYzZLdTUzQkN6RFR4LThRWEN5V2gwMEduYk0wcThvTXNUVjFOVnA1TUkxOWw4RFA4Zk90d3FzTTJrQ3dtSk1rRWl0UDNWTXpxMEJsdVBjM1kxeUxXZmhFVE5iU2dLS3ZMZjRFUFFBUQ?oc=5
+https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTc5VGx0eGhPQUZBYmdkbFpOZzJkRUs3Yk9wRUVuYVJpU3p1ZVlaRnBsTmF0ODA1c2poSjZaaENnS0N0ZF9RdFhYWjBsOE1fQWdzNURsSG52SmthSlZHRm5HVFlacnZVakxiNEdDZzdxQkplbVRUaGlVbGVGQjN1NkxGYjVtTi1GUklyZzQ0QW03RTBydTE5LVR1Slo4Q0l0T0FnQkR6eldMc1pLa0llYnF3?oc=5
 
-### Neues Gas-Gesetz im Bundestag: Verbraucher dürfen ab jetzt vom Gas getrennt werden - T-Online
-*GN Bundestag Gesetz - 09.12. 13:32*
+### Bundestag beschließt neues Baurecht: 'Vorfahrt für Wohnungsbau' - Legal Tribune Online
+*GN Novelle Reform - 10.12. 14:09*
 
-Neues Gas-Gesetz im Bundestag: Verbraucher dürfen ab jetzt vom Gas getrennt werden T-Online
+Bundestag beschließt neues Baurecht: 'Vorfahrt für Wohnungsbau' Legal Tribune Online
 
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRW5RSzhvSU1MSkEwUFhRaXdjVkJCN2dfaGNneUZtUWlLRFBCTERLVDBuVXd5T3o0cWNGWXZaRjZCdTczWWpmUGtodUdxWVNzdGdQQUdSV2NLd0YyQmJTX3FHLWl6Nk5nbVNtMl9PVENZbFhRWjVsd2lFc1pxZ29tdVFXSENnWWxCQm8xOGdkdHNQOXZjaW1RbDlsQkotWmtrdE9sVFBTdlhxMGJTTlBCV3pfMmlKREZwaHJTUTFNN2xOYXdyQ01TejFLTkRMRlVk?oc=5
+https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnRTV2J4T0w0eUd5VFVOaDA4MlhEMzQ1VEVTaVZsRldYSVlPVmpxbEtwbFhIY0dhVWx3YkZrQUp0UEtjM3JmTjFCUW5TSm5KUTZNYXpPakRsU0QxUUYwdTFDNWtXQ0M5R3QxejROTXFpUkJxbVhjSFRUSFVSdmpRUVhvTlhnREp0ZkI3SHdEdjNKX1JLUGVEU2cxVnlER05hNEEtZl9B?oc=5
 
-### Verwaltung: Kabinett beschließt Genehmigung nach drei Monaten - ad-hoc-news.de
-*GN Bundestag Gesetz - 09.12. 13:12*
+### BFH ordnet wirtschaftliche Vereinigungen neu ein - openPR.de
+*GN Steuer und Arbeit - 10.12. 13:52*
 
-Verwaltung: Kabinett beschließt Genehmigung nach drei Monaten ad-hoc-news.de
+BFH ordnet wirtschaftliche Vereinigungen neu ein openPR.de
 
-https://news.google.com/rss/articles/CBMirAFBVV95cUxPMmQyWVROWng1US1PMlhaUE9IUFo3NVpwNnA5cFU2eFd0SlBQTTBHTklWRk9hMkV6d2F2TzhwS0I5MEhST01mNzBCak5pRGw2OURsLWU5STZhQUdDRnE3ZU9lZWw3MnR3MzlKcmRvV0R1UE52WEhuOE1LS1cwV25UR3NwaEFtX1pJQXY1VjJqTHBVX2hZSFhOcXNvOWJKNnZzcjZBQVFTWXpiNklD?oc=5
+https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjBzTEZabWFkQlNfak9ONkJaUWJDZi1ZLW82Z0t2LURjYVZXckdZUV9qNFpwMlNwRi13QjU0X3dxWFZVMmtSemlqZUE5NXFnWU5OXzd0bWtHX2FHOFQ1Sjc5ZS1fRVoyYWRPUTJobExBcV9ybWJHLXJCMXlHbXdndnVQNzQ5Zld2R1hrb0RJTWVvUQ?oc=5
 
-### Schnellere Verwaltung: Kabinett beschließt Regel gegen bürokratische Langsamkeit - Augsburger Allgemeine
-*GN Novelle Reform - 09.12. 13:12*
+### Bundestag stimmt für neue Regel bei Organ-Spenden - Nachrichtenleicht
+*GN Bundestag Gesetz - 10.12. 13:45*
 
-Schnellere Verwaltung: Kabinett beschließt Regel gegen bürokratische Langsamkeit Augsburger Allgemeine
+Bundestag stimmt für neue Regel bei Organ-Spenden Nachrichtenleicht
 
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRzJSLU9BZTlJOWpTYy15VjNTMlg0dnZzY1RRTGQxcWR5eHdpQi0za0tmaHZTZU9MZHhYUm1xcFQ0bGNMWkF3ZFFPTmRubEFLT0Nxa2ZlUHZPRTQxdXI1MGVYdmpZNEg0LU1xQzlxQVZZUlhMaHYyRHR3ZVBrTTh5RUpJT2ZYTjBQaUdXVmpKcHNINWxMZEs3NzMxRlNNTDJOMldRcVJRNUliLXF5QWh0VWVsUU8yQUVDbXZIb3YwbHZKa0pEQVFPMF9paU05bTFaSzJwU1dn?oc=5
+https://news.google.com/rss/articles/CBMiekFVX3lxTE5fSmZaNHI2YXlfcmQ0N0xMbF9EVGRWV1dLaUFFSFlmZ3dhZDFPX1VfQVN6QUFkYWxQS3EtazZmNlBCNy0tclRJMzBYU0p0Uk5OSTYwWTZTUlFPanFIS3Vjc3l0dWZZWmo5LW8wM3g0OEE2bFYxTm50Z2p3?oc=5
+
+### Erneuerbare-Energien-Gesetz: Bundestag beschließt Reformen bei Energiegesetzen - DIE ZEIT
+*GN Bundestag Gesetz - 10.12. 13:42*
+
+Erneuerbare-Energien-Gesetz: Bundestag beschließt Reformen bei Energiegesetzen DIE ZEIT
+
+https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUpNWmxwNWtUVFV4VUNwcjMzb0s1NlA5X1ZINnJZR3c0OWZ4Ti1iOVNEeGVHdzk4ckdGSFhCWm5DNjdKMktSMkV5czNSTlRYU2lZdEdxNzhKUmhkTk81eUVrWWRnV2hYY3QyeDRfRmJSX1U3Y3hPUUtrWDhBd1Awc3gzekNMOGlVZy1PbzhZekRQUmFkcUlhM1V4WjNhZFFkOEYzMnF3a2VjNmV1UmJ6RWo5WWVzSmM?oc=5
+
+### Bundestag beschließt BauGB-Novelle: Große Hoffnungen und laute Warnungen - bau.bi
+*GN Novelle Reform - 10.12. 13:30*
+
+Bundestag beschließt BauGB-Novelle: Große Hoffnungen und laute Warnungen bau.bi
+
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYU5mT052M1hJZXowZElzV3NOS3E3RWVZc1h5R01zVXF0MFFrSGNRSlI5N2F6cTBvV2cyZEc5TVUyczlJZHhVZjRhVmFmOEpRTENUMVF0QkViSzMxUHVDRUJBNkttNEtiNkVmbV9Kc2FwQkNKakRybjhaOUxlRUt3bi1GODNEd0JXMTlHRnV0bDFUd3R0UVVmVUtqX3JRbUdpLWsyaGxqZHVkRVZKZl9Vdi1sT3NiSFYtejhBbFhRNjdyUzRhd2JGdWRaZW8xUHhuR043VXNn?oc=5
+
+### Bundestag beschließt Reform der Ökostromförderung - TradingView
+*GN Novelle Reform - 10.12. 13:27*
+
+Bundestag beschließt Reform der Ökostromförderung TradingView
+
+https://news.google.com/rss/articles/CBMid0FVX3lxTE9QcGtqMDZJLWdzQi1Lalg5RjNEYzZ5OG05dHJFOERtQ3JlWjJrMDdReDZqTW0wWUhMR0pnX3UzX3Z6TXhzYkFzc3k0RnhjYnpXb0lUYXJTbkJzUUJPQTlFT25RNXRaTkF0bG5YS2RhbW9LaFp6bHFr?oc=5
+
+### Pflegeneuordnungsgesetz: Ausschuss billigt Reform - BibliomedPflege
+*GN Novelle Reform - 10.12. 12:57*
+
+Pflegeneuordnungsgesetz: Ausschuss billigt Reform BibliomedPflege
+
+https://news.google.com/rss/articles/CBMijwFBVV95cUxOOE01YWRDWXdQZ3RfSWVsYl9NcTRCYlZqTWdYdnlYbTFzUm9aT0xOWW1sTDNiaDQ1YUNWM0dtTVBIWEVvRDRfS1pFWUp1WmNRNHNadEljUHFhOXNrOHNkczMzc09BQmk1TVZKMDMtVzNaT25SWjZfUjdxYTY1MmJxazlONEJlaGV3RlFEeG8zMA?oc=5
+
+### Organspende: Bundestag beschließt Widerspruchsregelung ab 2030 – Patientenschützer kritisieren Gesetz - SZ.de
+*GN Bundestag Gesetz - 10.12. 12:21*
+
+Organspende: Bundestag beschließt Widerspruchsregelung ab 2030 – Patientenschützer kritisieren Gesetz SZ.de
+
+https://news.google.com/rss/articles/CBMiswFBVV95cUxQTVB5bTVpbkNJNndBeEpvQnZuZTl1NnEyYS1ZOGU0MjJjOXRrLXZiQ1BibkFGZDdYVlJQNXl2VHRKUm5XeHRvWWFHMTlDcVZhTE1RNGowVW5uYlFLdF9UZEZRU1B3Tzl3U1hLdHBOdDZpWld4VlJ4RWtMUWZJU1NYZnRuRjZTempXSHJibmJDWjZkVEVEdFZpUjhrQUEtUlFQTzZ0QlJpYkhBTkxUZkVMaENEaw?oc=5
+
+### AfD fordert Aufhebung von EU-Wiederherstellungs­verordnung
+*BT heute im bundestag - 10.12. 12:10*
+
+Landwirtschaft, Ernährung und Heimat/Antrag Die AfD-Fraktion will die EU-Wiederherstellungsverordnung aufheben und damit unter anderem Landwirte entlasten. Ziel der Verordnung ist die Renaturierung von Ökosystemen zum Erhalt der Artenvielfalt.
+
+https://www.bundestag.de/presse/hib/kurzmeldungen-1244504
+
+### Bundestag - Neues Baurecht beschlossen - Deutschlandfunk
+*GN Bundestag Gesetz - 10.12. 12:00*
+
+Bundestag - Neues Baurecht beschlossen Deutschlandfunk
+
+https://news.google.com/rss/articles/CBMidEFVX3lxTE5oMkM1YTdudEVBM0Y0OXpyRXV4RDUtdDQ5S3JWeTdFdjItSEpOazBEd3BJRjFHY3VzOFJJdHY1dE5uY0FfSU9iTXNrc1JXeGlNdTlVeWRPWHJlZlRTQjNKakM3c0pleDExZUdmT2RLaHBCanBI?oc=5
+
+### Bundesbedarfsplangesetz 2027: Was beschlossen ist - Cleanthinking.de
+*GN Bundestag Gesetz - 10.12. 12:00*
+
+Bundesbedarfsplangesetz 2027: Was beschlossen ist Cleanthinking.de
+
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tcGFveG83MlYwQVJ5eGRPM1BhT3F3WHVhMlNmZV9ZUWRyd0x6VkdjV3A0ZlpYd016X0NQOWpkdV9YZjRGYUpIcFpPaEhUSW1EM25IZTYyd3l2Q0ZTZUgyWFB5cw?oc=5
+
+### Deutschland: Bundestag beschließt Organspende-Reform ab 2030 - Radio Herford
+*GN Novelle Reform - 10.12. 11:05*
+
+Deutschland: Bundestag beschließt Organspende-Reform ab 2030 Radio Herford
+
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbDBqbGk3REd5elJTNDd1RUY5ME1lTGN1VFRoYWlhdHZzd2Y1WFNqQmJNd2ZpcGw0WWxyWDJSZkxUN2piQUFFWDJMM3ZyZHMxZjlURWkwYXNTUVdvb0UxQXVpSjVqX1RxS19TdjJyS3ZCZVJQVU5EWDR0bFR6S0Y3Vm5OWHBqVzdZaTVCcm9KRXY1bEhTc0RVWDV2T1RqSmJSbWI2RnFicS1FVm43ZWNROWVWdmpJZFJNeEFv?oc=5
+
+### 21/9718: Bericht gemäß § 96 der Geschäftsordnung zu dem Gesetzentwurf der Bundesregierung - Drucksachen 21/8407, 21/9717 - Entwurf eines Gesetzes zur Stärkung der Reserve (Reservestärkungsgesetz - ResStG) (PDF)
+*BT Drucksachen - 10.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/097/2109718.pdf
+
+### Wohnungsbau: Bundestag beschließt neues Baurecht - WirtschaftsWoche
+*GN Novelle Reform - 10.12. 09:57*
+
+Wohnungsbau: Bundestag beschließt neues Baurecht WirtschaftsWoche
+
+https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGk2NHJMYTlWRk5DN3hNSTF6bi1UWWw0WWZncC1zYTRXN3ZJSUtMeW5tcl9INjdkQjBYVEQzM0FwTzVXdGJLRW9wOG9td0Y2aHcyUklfalgxRDhnbTBaUE55NndSSEZhcXd6NjJObmJVRFJhaEpXNWxKaHNla0p3ZDFfMVNSdXNSV1RIOW0zSHJfVXIxbjhoYXVnT2NkNWFtMWROVHh3?oc=5
+
+### Bundestag beschließt Baugesetz-Reform - Hasepost
+*GN Novelle Reform - 10.12. 09:52*
+
+Bundestag beschließt Baugesetz-Reform Hasepost
+
+https://news.google.com/rss/articles/CBMidEFVX3lxTFBnQVBvMXR1NHNZYXp2Qm9EZ0JuQ3kxU0Nlb2NORjJpNkJPdXBKQUdiT01PYjhIb1NoLUs3SWItazJuQ004ejNWT2lIR0dJazlEMlp5Rnc0eGpFcHdQc3ZWQjdDWjRkTkdlNG1hUVdtRDYtZURE?oc=5
+
+### Widerspruchslösung beschlossen: So nutzen Sie das Organspende-Register - aponet.de
+*GN Bundestag Gesetz - 10.12. 09:44*
+
+Widerspruchslösung beschlossen: So nutzen Sie das Organspende-Register aponet.de
+
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjJWakZWRWgzZmItZ3NyWkZjcEt3eE1CNnFwQjhNdmhFM1duYmNqT29fZ3hvVm1OZzU3ckExMU5tdXhHMm1BeWw0bG5kN2hFaGg0aEFSMHBOUHVGRVl3bzFOMmwtZXV1cmxTeXpIeHI0YlZaR0c1d1FTcDJocVpvZzdMcnNSVURibzN2U3E4eUxwMXVaMU9PWWd1OFBnZVNCcno3cmlDZEFKUQ?oc=5
+
+### Gesundheit: Was bedeutet die Organspende-Entscheidung im Bundestag? - Spektrum der Wissenschaft
+*GN Bundestag Gesetz - 10.12. 09:30*
+
+Gesundheit: Was bedeutet die Organspende-Entscheidung im Bundestag? Spektrum der Wissenschaft
+
+https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlQ0WGs1YXRodW1zVkM2TmhoUjJFYVAtRE5Fb0ltZ3dqckdJNUZORzhXZ3g0Q181RElZUjk3NGdrcmdwUHRlRVNILU9LRGhxYWs1amlLR2I2SnpzSEUwMWhWQ3dUS3NOOG1sY2ZUZHMwVVlNbUJVMDh4b1ljVjZ6ZWZaRlZJSHRZZ3c1RHpka3Z4UVlra3c?oc=5
+
+### Widerspruchslösung bei der Organspende beschlossen - Legal Tribune Online
+*GN Bundestag Gesetz - 10.12. 09:18*
+
+Widerspruchslösung bei der Organspende beschlossen Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjRLUlVlYV8xbFJhclpMZDBfOHBMZ29ZYjB3cjYweG5SRlp0QjltQ1RqVE9nOEttYWpYS3JjSHZ3VFY2Z3RQYzVpeGd2VGwweHd0WU5HUnpzUzlPbzJLNFcyUklFTzN6QmpJSV9paEdFM2hYTlVRMmZ1WElQU2FNZ0gxY3JqMTFSYkVfMWVwS0loSkdNT1YzNlRwTjdmNUFYb0E?oc=5
+
+### Ab 2030 – Bundestag beschließt Widerspruchsregelung bei Organspende - PRO | Das christliche Medienmagazin
+*GN Bundestag Gesetz - 10.12. 08:29*
+
+Ab 2030 – Bundestag beschließt Widerspruchsregelung bei Organspende PRO | Das christliche Medienmagazin
+
+https://news.google.com/rss/articles/CBMilwFBVV95cUxNTjcwRTE5ZDRzeDg3OGljQXhVdEM0SnZUbVNydDk2Tk15TDIxVWZHV1AxRFZINjkwUmI4UHVPazdxbWYtODZ0OE5fd3RUTC1SQWVuV3JJb0R4bkd3NmxITXRpcmZzcmNDalAtZ1RrX1VoRXJOZktDSVhzQnROM284MktpajUxdlZGT0ZvQkJPOVNWXzVNUVNj?oc=5
+
+### Der Bundestag hat die Einführung der Widerspruchslösung bei der Organspende beschlossen. Mit der Änderung wird künftig zum Organspender oder zur Organspenderin, wer zu Lebzeiten nicht ausdrücklich widerspricht. 🙋‍♀️ Bei der Abstimmung sprachen - Instagram
+*GN Bundestag Gesetz - 10.12. 06:04*
+
+Der Bundestag hat die Einführung der Widerspruchslösung bei der Organspende beschlossen. Mit der Änderung wird künftig zum Organspender oder zur Organspenderin, wer zu Lebzeiten nicht ausdrücklich widerspricht. 🙋‍♀️ Bei der Abstimmung sprachen Instagram
+
+https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YYXk1SDV3RFFzWDRqNTBoc0FyRjVMa0ZUbkU1bFY2MElBbTg1bURhTDJKdVRsZkhFVHZYX1loTW15S1VaM1lrTlFJRl91NXhTYnc?oc=5
+
+### LEG Immobilien Aktie: Naturschutzkritik begleitet Baugesetzbuch-Reform im Bundestag - Goldesel
+*GN Novelle Reform - 10.12. 05:06*
+
+LEG Immobilien Aktie: Naturschutzkritik begleitet Baugesetzbuch-Reform im Bundestag Goldesel
+
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnhqZDI3UWt3RmRLenFVSmhEU2tnTDRLTmhhWmRnYWM0ckpYNks1WldjRVhmQXRvT1RPOGdjeUtsd3JLbmhrZnZvVElfb0NtNFAwc2lnSmp4SlA2UUlyT0NtaVhFRERkOVZILTBQN0pGam5yNlgxN3E1T1dGV1pnU2tqcy0xTEdFWXAtWjJCUzNreXY4Q0tuS1RTUmpJTzlDSHA1NTBwcHowOHNEc0FEdGhENG8?oc=5
+
+### Reform der Regionalliga: Kompass, 22/5, neue 4. Liga - diese Vorschläge kursieren vor DFB-Bundestag - LVZ - Leipziger Volkszeitung
+*GN Novelle Reform - 10.12. 05:04*
+
+Reform der Regionalliga: Kompass, 22/5, neue 4. Liga - diese Vorschläge kursieren vor DFB-Bundestag LVZ - Leipziger Volkszeitung
+
+https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZEpvRExEdkF3NUdhckp6RHFlV2c4ZGdpUzkwZ2E0QkdldU5CTU13dEE5dlZnUmtWV21pUnVaUDZETTBFZXRhM21GNHNYNklTcW1STHBSbFdINjRkbjl1LTdzY3k1Q2o3ZEZsbnZWVXVCeFhjbS1zZ1VGQlBfQmNuV3RuS2ZWdUdxbFFWRTV2SURJeHc1RkhiUWF2Mld0UFVMajRJYnlPNldvMmpoX1FubHF3Nml4VG9nZjZCcmtuMjFOLUhPMVR6bnVYM3p6X1g4Ny02SmFzUEJNRFkyQjR5VmdBeUIydnhoOGtjT1g2RTIyZ9IBjgJBVV95cUxNQUtGMUVaVmNtOVZsWTN4TjB2bDZrZk9xa1ZwRU9oR3o0LUVtR3IySGprX1Z2d013dkh0RXBvWmYwMWVwdUtLd3JoRWpGMVdxN0JKaWo5TlpJSFl4UlM0XzFQWDBpeHd0SkpSYkxKdWlWTGRUb01Lb0JkNC1MYldkQzRZN0F4bVVNYkVjNzFUNnI1bEt5ZVhvWXJlUVZYZi1CVXEyeVRaejlGeVFqSHNDWWFWU0F4MUxjWnV6c2FZN180Ry1fNlhFa0QzYzR5SFRjR3RRcDBmVk1rWkFfQ2ExLV9IRE5XUG1pUXpuVk9HNjd0Y1RMTEVneTR2aGRoTjgzVmM5c0dUTlpjT0pndEE?oc=5
+
+### Alle Deutschen sind grundsätzlich Organspender: Bundestag beschließt Gesetzesänderung - CNA Deutsch
+*GN Novelle Reform - 10.12. 05:00*
+
+Alle Deutschen sind grundsätzlich Organspender: Bundestag beschließt Gesetzesänderung CNA Deutsch
+
+https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWo1anNWMXZtMnByNDZpMHJoUGZRSEdCNUJoMEkxX1RJcWhhM195b3k2VVdtdW4wbDFZQzIyTktwM3JxWEwtX1g1QkZ4SEZxUEJZSnZNMDlvOTE0UmtiR09iNkVEUmNxOFVSNi12VTZGYTVsa3J6OGRQUTlDTkJVZDU3a0VzbDZfM3FUUWxyS29DV0dCRXZZWTMwZFB6RjJncDhQZ0dXQXl1cWVXWkl2OW9FREVuRVNBMHR5UHh4NHRFT1F1c1RoaUVn0gHPAUFVX3lxTE5OWGFUUlB4MzVGbllGQVMyNkdrN3ByMDFDQldoeGdHaFloZ0NPOFA1Y2RrRjJ5cmt4UWw3VXJZRHdJclRZbWZfbERzTWlJVnpJdkNwbnBkcnMyaFlteWI0TDZ3Y3pMMFVtVUthWmN6UTZpYndPSl9RalVhdjhfZDV5WWozeG9VbmlYYUFUbzZ3SGtiMldaV3ZzcV9rc29xdzExS3lOZDRVSGlvMWRmY0hKaUQyc3FjaURMTjVPM3RZaXY0b20yb1gzRTVyNXVXbw?oc=5
+
+### Kommission begrüßt politische Einigung über die Schaffung der Grundlage für einen digitalen Euro bei gleichzeitiger Sicherung der Verwendung von Bargeld
+*EU-Kommission - 09.12. 23:00*
+
+European Commission Pressemitteilung Brussels, 10 Dec 2026 Die Europäische Kommission begrüßt die heute vom Europäischen Parlament und vom Rat erzielte politische Einigung über die Schaffung eines Rahmens für einen digitalen Euro und über das gesetzliche Zahlungsmittel Bargeld. Diese beiden Gesetzgebungsinitiativen werden den Euro, Europas einheitliche Währung, stärken.
+
+https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2481
+
+### Ein wegweisendes Abkommen über militärische Mobilität stärkt die Verteidigungsbereitschaft der EU *
+*EU-Kommission - 09.12. 23:00*
+
+European Commission Pressemitteilung Brussels, 10 Dec 2026 Europas Fähigkeit, Aggressionen abzuschrecken und auf Krisen zu reagieren, hängt von einer rechtzeitigen und glaubwürdigen Vorsorge ab. Die Kommission begrüßt die heutige politische Einigung des Europäischen Parlaments und des Rates über die Verordnung über die militärische Mobilität.
+
+https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2726
+
+### Kommission schlägt neues europäisches Produktgesetz vor, um die Produktsicherheit zu erhöhen, die Vorschriften zu vereinfachen und die Modernisierung zu unterstützen
+*EU-Kommission - 09.12. 23:00*
+
+European Commission Pressemitteilung Brussels, 10 Dec 2026 Die Europäische Kommission hat heute ihren Vorschlag für ein europäisches Produktgesetz angenommen. Das Gesetz wird die Durchsetzung stärken, um zu verhindern, dass unsichere und nicht konforme Produkte auf die EU-Märkte gelangen, einschließlich solcher, die online verkauft werden.
+
+https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2738
+
+### Änderungen 2027: Neue Gesetze und Pflichten im Überblick - Deutsche Handwerks Zeitung
+*GN Steuer und Arbeit - 09.12. 23:00*
+
+Änderungen 2027: Neue Gesetze und Pflichten im Überblick Deutsche Handwerks Zeitung
+
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxONHFzUmQzVnB2S0hHTjktdzZPTVBSWkNuaXA5Q255cGhjbXdjTmswMUxmVWcwempGWDU4aTQ5Q0NMcEd2d0tMaW5YME4yYjJpNFluMjl2eEJ6TXRhMk54bHAtaFdmakR2Q3ZoR1VmaFhPVVhHZWxXVUY0b1NOQnlsaUVtUXp1aUY0SlpDMW9GR0g3WmlLbElRSGNic3BIdEM4MjRWVGN2ZmRwR28?oc=5
+
+### Bundestag - Widerspruchsregelung beschlossen: Worum geht es bei der Organspende-Entscheidung? - Deutschlandfunk
+*GN Bundestag Gesetz - 09.12. 22:29*
+
+Bundestag - Widerspruchsregelung beschlossen: Worum geht es bei der Organspende-Entscheidung? Deutschlandfunk
+
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FxLTRoMU9CT0NHUjFQOXhMNF9mMTVQa1BsS1otcVRmeUgtR0pvRVdjQ3NqSEMxYm4ya0M0dmxhbnp6Z3hoZXNJUTVOZWtRdmx6cU1WUlo1dGdlYy1vN20zbm45N3dLNG5UQ1k5VWFDb1BuZW45cnYzekozNVRLTm1YQ2hPMEV0bFl5Rm5nVnlQNUd0b2lIN2ctOFAwZkxNOER5dFVRalpvR3pzMnVEM3doNTVPcmp0QWJF?oc=5
 
 ### 21/9648: Gesetzentwurf Entwurf eines Gesetzes zur Verbesserung des Schutzes von Opfern häuslicher Gewalt im familiengerichtlichen Verfahren, zur Einrichtung eines Elektronischen Vollmachtsregisters und zur Änderung weiterer Vorschriften (PDF)
 *BT Drucksachen - 09.12. 11:00*
 
 https://dserver.bundestag.de/btd/21/096/2109648.pdf
 
-### 21/9649: Unterrichtung Entwurf eines Gesetzes zur Ablösung des Abfallverbringungsgesetzes und zur Änderung weiterer Rechtsvorschriften – 21/8866 – Stellungnahme des Bundesrates und Gegenäußerung der Bundesregierung (PDF)
+### 21/9649: Unterrichtung Entwurf eines Gesetzes zur Ablösung des Abfallverbringungsgesetzes und zur Änderung weiterer Rechtsvorschriften - Drucksache 21/8866 - Stellungnahme des Bundesrates und Gegenäußerung der Bundesregierung (PDF)
 *BT Drucksachen - 09.12. 11:00*
 
 https://dserver.bundestag.de/btd/21/096/2109649.pdf
@@ -210,17 +418,55 @@ https://dserver.bundestag.de/btd/21/096/2109649.pdf
 
 https://dserver.bundestag.de/btd/21/096/2109650.pdf
 
-### 21/9647: Gesetzentwurf Entwurf eines Gesetzes zur Änderung des Strafgesetzbuches – Stärkung des strafrechtlichen Schutzes des Gemeinwesens (PDF)
+### 21/9647: Gesetzentwurf Entwurf eines Gesetzes zur Änderung des Strafgesetzbuches - Stärkung des strafrechtlichen Schutzes des Gemeinwesens (PDF)
 *BT Drucksachen - 09.12. 11:00*
 
 https://dserver.bundestag.de/btd/21/096/2109647.pdf
 
-### Organspende-Entscheidung im Bundestag: Verband mahnt – „Jeder von uns kann selbst auf der Warteliste stehen“ - Frankfurter Rundschau
-*GN Bundestag Gesetz - 09.12. 09:03*
+### 21/9700: Entschließungsantrag zu der dritten Beratung des Gesetzentwurfs der Bundesregierung – 21/6588, 21/7735, 21/9695 – Entwurf eines Gesetzes zur Modernisierung des Städtebau- und Raumordnungsrechts (PDF)
+*BT Drucksachen - 09.12. 11:00*
 
-Organspende-Entscheidung im Bundestag: Verband mahnt – „Jeder von uns kann selbst auf der Warteliste stehen“ Frankfurter Rundschau
+https://dserver.bundestag.de/btd/21/097/2109700.pdf
 
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlJKcXhQYWZpV0YtcFZHNVNhNnZVSk9VSDJWMl93MTNFMXNMb05EM0UxSEZJUU9ZdkF5azhKNlMxdHl4clZBZ0FiX3A5WGxDOV85OWtWYXA2TURUZVV3bE9pWFpOOHJGalJoOHkxZlJrb1pCcTkybWNQNUlmdjFON2ctNWljLVRteHFLcl9CTjVKckpCdTNVUFpGV0tKOFR1eHNocnZ1N0tHNGJSZnc?oc=5
+### 21/9699: Entschließungsantrag zu der dritten Beratung des Gesetzentwurfs der Bundesregierung – 21/6588, 21/7735, 21/9695 – Entwurf eines Gesetzes zur Modernisierung des Städtebau- und Raumordnungsrechts (PDF)
+*BT Drucksachen - 09.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/096/2109699.pdf
+
+### 21/9698: Entschließungsantrag zu der dritten Beratung des Gesetzentwurfs der Bundesregierung – 21/6588, 21/7735, 21/9695 – Entwurf eines Gesetzes zur Modernisierung des Städtebau- und Raumordnungsrechts (PDF)
+*BT Drucksachen - 09.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/096/2109698.pdf
+
+### 21/9697: Änderungsantrag zu der zweiten Beratung des Gesetzentwurfs der Bundesregierung – 21/6588, 21/7735, 21/9695 – Entwurf eines Gesetzes zur Modernisierung des Städtebau- und Raumordnungsrechts (PDF)
+*BT Drucksachen - 09.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/096/2109697.pdf
+
+### 21/9696: Änderungsantrag zu der zweiten Beratung des Gesetzentwurfs der Bundesregierung – 21/6588, 21/7735, 21/9695 – Entwurf eines Gesetzes zur Modernisierung des Städtebau- und Raumordnungsrechts (PDF)
+*BT Drucksachen - 09.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/096/2109696.pdf
+
+### 21/9692: Entschließungsantrag zu der dritten Beratung des Gesetzentwurfs der Bundesregierung - 21/7868, 21/8298, 21/9691 - Entwurf eines Gesetzes für einen planbaren, kosteneffizienten, netzverträglichen und marktorientierten Ausbau der erneuerbaren Energien im Stromsektor (PDF)
+*BT Drucksachen - 09.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/096/2109692.pdf
+
+### 21/9689: Änderungsantrag zu der zweiten Beratung des Gesetzentwurfs der Bundesregierung – 21/8869, 21/9361, 21/9687 – Entwurf eines Gesetzes zur Neuordnung der Pflegeversicherung (Pflegeneuordnungsgesetz) (PDF)
+*BT Drucksachen - 09.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/096/2109689.pdf
+
+### 21/9688: Änderungsantrag zu der zweiten Beratung des Gesetzentwurfs der Bundesregierung – 21/7403, 21/9686 – Entwurf eines Siebzehnten Gesetzes zur Änderung des Luftverkehrsgesetzes (PDF)
+*BT Drucksachen - 09.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/096/2109688.pdf
+
+### 21/9686: Beschlussempfehlung und Bericht zu dem Gesetzentwurf der Bundesregierung – 21/7403 – Entwurf eines Siebzehnten Gesetzes zur Änderung des Luftverkehrsgesetzes (PDF)
+*BT Drucksachen - 09.12. 11:00*
+
+https://dserver.bundestag.de/btd/21/096/2109686.pdf
 
 ### Organspende-Reform: Bundestag entscheidet über umstrittene Neuregelung - Video - WELT
 *GN Novelle Reform - 09.12. 07:00*
@@ -228,27 +474,6 @@ https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlJKcXhQYWZpV0YtcFZHNVNhNnZ
 Organspende-Reform: Bundestag entscheidet über umstrittene Neuregelung - Video WELT
 
 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWVhVaUR2eXQwMGlrVUdmSmE2Qm9EbWtpemtvUXBXYTF0NXVGcUpidDZ0YTlkYWg4ZkNnTW1HYWF0NnA4cjI5ZkVla2RzbV9aNl9nMXpaNWI2TTNhNkFUc3RQemU3MkNOS3FKU19HV2J0WURtMzg5XzJyczZZNHFRQkVCTEY2aFBjN3BWZVY0ZzFObWpwdVF5UHItVzFwbkJxdFpFandUaXRhTk01VWxqcjladk0tUHNxWkVoZVVhOXZuU0p0X1ZmdGF5Zk1WRjFjS3ZQNl9FZVRRb1BxLWc?oc=5
-
-### Bundestag beschließt Änderung des Bundeswaldgesetzes: Sitzen erfolg künftig auf eigene Gefahr - CHIP
-*GN Bundestag Gesetz - 09.12. 05:30*
-
-Bundestag beschließt Änderung des Bundeswaldgesetzes: Sitzen erfolg künftig auf eigene Gefahr CHIP
-
-https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS25iWWVLSDFLaHN4bm4wYnZ6dE51ejhaanVWaXhwU2o4SWVoNnBhZjV6UjUyaHY5S2F1VVpzYXMzandNLXN4eW9jSktRWnE4Y2ctQk9ybDU0RmZvUkxvdlhkdzhGRTMtX0hRY3dHRVVIa2tTTkowUnBHVjE0el9KREQzTHpueTI5SXRCQ3VTdWJGRkFsYUU0cUtCTnoySkRYM2xzT0FZSnFCUUxSMGRuQmlSQUMzN2lPZE9wS0s3ekhzVlpjSWJxTTlucnl2ZlQ5WGdicHRsWW51alliNmliSmk5SGdLMzZJaG5yWk9fdlhfN080TlBhY1RyaEktWkZRdUdNRmxGUm4?oc=5
-
-### Große Änderungen beim Führerschein beschlossen: Soviel günstiger soll er werden - T-Online
-*GN Bundestag Gesetz - 09.12. 04:50*
-
-Große Änderungen beim Führerschein beschlossen: Soviel günstiger soll er werden T-Online
-
-https://news.google.com/rss/articles/CBMixgFBVV95cUxPLU0zS09ZSWJNNHR6Y19xTnRzOXprR1poalhBaDNDb3dKNGk2c1NTNVRpa3Njb3I3T19aYzJuMXczeTB4WU93emdySEp3enEtS01pcW4tZWJkUjQ5TldXT3g5Q21YRWdOZmw4SzR1RlhoZkl0RkRpMWVYOEtRbXM2bHhHc2NQLWZ0NFRhMlQ3MzJCRkJrbnA4X0dVMkQwdlRsc2JRR3pyQ19LN0RYeVF6VnBBYUxYd3liRjNkNFBOWUFBSVhBSHc?oc=5
-
-### Pflegereform 2027: Wann wird entschieden? Welche Termine jetzt wichtig sind und wann die nächste Reform kommt - Allgäuer Zeitung
-*GN Novelle Reform - 09.12. 04:38*
-
-Pflegereform 2027: Wann wird entschieden? Welche Termine jetzt wichtig sind und wann die nächste Reform kommt Allgäuer Zeitung
-
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1dJZmxudDBySkhteXZua0Y0bjRLOWRqcldUTDE5WVd4QU0zdk9yVlpxTGFoaXJHYXlxMVYteGpBYmpsRy12N19SSEJWVTdOT1NYR3hxU3h5dnFQXzFwa0YyclkzRWRmV05BRm5FOW9nN3VISFZYM0tCQVBGYndHbmNUejBxY1dEWk9McWdYb1V5YmlncFVuZUVOUC02R21SODlkemI4OG4tUmlyZXRIcHlLLUY4T1djMjlFU25pNGw?oc=5
 
 ### Tagesordnungen & Termine - Bundesrat
 *GN Bundesrat - 09.12. 02:07*
@@ -264,12 +489,12 @@ Staatsanwaltschaft - Seite 4112 - Aktuelles aus Recht, Gesetz und Justiz Legal T
 
 https://news.google.com/rss/articles/CBMid0FVX3lxTFBrNjhYUmxOMVJiMUd5SFZERkFzbG9lbW1PRDNralFpcFFFUUVOdnhWQ0xMazJjcVI1ckh4b2tnOTBjeHFzZXZPNFZxMGlSZE56Nk0ydW10U0lOQ2lqLUk3dFBrZWg3cnJvaGpUQmxQZmwyTXg1aWdN?oc=5
 
-### Short and dry: Welche Gesetzesänderungen erwarten die HR-Abteilungen 2027? - OMR
-*GN Bundesgesetzblatt - 08.12. 23:07*
+### Doping - Seite 1383 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
+*GN Recht Fachpresse - 08.12. 21:52*
 
-Short and dry: Welche Gesetzesänderungen erwarten die HR-Abteilungen 2027? OMR
+Doping - Seite 1383 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
 
-https://news.google.com/rss/articles/CBMif0FVX3lxTFB2VzVxak93c2xnRTl0Z0Q4Nlc4QVlTS1dweWJMWkFrVV9JUVh1QThXeE1KOVdwZWJVM0w4cGdMRDRCOVhZbjM2R19PRkZWZ0plQVhvZUpQUHN5U2lqeFVzSWJEbkRsTURuT1N2NG5KN0piWHM4bnNVcjhZeW9GN2s?oc=5
+https://news.google.com/rss/articles/CBMiakFVX3lxTE8zNUE0MFFLSGV1YndYUVJkVTVIalVoZEdSYTBrTWd6WjFOSXlEaGVIUnluRThZQTZXVkxab3ViT0lFdlhwU2NYbVJJYy1KTXAtTC1oUzQxOFFMOTBHWWEtbm9WRnN6VEF5Wnc?oc=5
 
 ### Regionalliga-Reform: NOFV-Vereine sprechen sich mehrheitlich für das Kompassmodell aus - MDR.de
 *GN Novelle Reform - 08.12. 21:03*
@@ -285,34 +510,6 @@ BGH - Seite 4085 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
 
 https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6Y3kyTU9tNzFTQmRrbnJsOXJwdlBUeWxqSzFlY1hkcXVSbTBrZHZiaDkzNUNsUVZWWXprVzlodlRRbXpUb085SXFZaHFleldUUDN0NG5EZGdpc0RlQXZyUHVtWQ?oc=5
 
-### Bundestag stimmt über Organspende-Reform ab - Hasepost
-*GN Novelle Reform - 08.12. 18:12*
-
-Bundestag stimmt über Organspende-Reform ab Hasepost
-
-https://news.google.com/rss/articles/CBMifEFVX3lxTE40ams2TkFaXzhaNTY2cVUzVkM0c0UwRDJlaHo4eXY3TGxXMW1RTHNaVUl4RjFaeDktYlJ0U3BVSzl0Tzg4Y2dEWGhIbjBWTHp5YXNhbjQ4ek5rajkyRllsMzBMTXAzMDk0NFhNbHZ5enZfb3hSTTZnWWV5UEQ?oc=5
-
-### Organspende: Bündnis drängt Bundestag vor Abstimmung - ad-hoc-news.de
-*GN Bundestag Gesetz - 08.12. 17:48*
-
-Organspende: Bündnis drängt Bundestag vor Abstimmung ad-hoc-news.de
-
-https://news.google.com/rss/articles/CBMingFBVV95cUxOcUE5a3N5S0xxUXpFVXlnbDh5ZDhOcGJtUEJSZ3RfamhiWVUwU2YwNnZOTEh3YmhpWnd1dl9FdUNVZEV1a2RwUm9VQWpoandvd2UweUZRNHItN01najZoRXl0NnVPWlJnM1BfZWRxajRWd3NFd3czWWRxbndFX0Y2YjdFWkVPRFd2R0xDc0pvaGNZZGJIQUJoQzlHWWh4QQ?oc=5
-
-### Haushaltsplan 2027 beschlossen: Investitionsplan sieht mehrere Großprojekte vor - Mittelhessen
-*GN Steuer und Arbeit - 08.12. 17:00*
-
-Haushaltsplan 2027 beschlossen: Investitionsplan sieht mehrere Großprojekte vor Mittelhessen
-
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbG9nNFhQYjUzcS00UjN4R3hMeHFMbEZkeU1ZdnZpdHlBX2M3RTNwNnplTEExcjZweHZCSXRUaWxPX1gtREpTMEQzUURLZlYwcl9tVk95REZVR0I4NlU1TXFvU1RfLVE5TGJNdXA2dG83Tjd3MVdTY0RqbTdXNUNjRlFRYWtJaFhja0R5WnpiWElZYmNVejVxNDZkLWFwTzZndU43S0F6N3FIUnM1d2hPQWlwLXVXbHM1eTNhLTZHbVF6OHM?oc=5
-
-### Neues Kabinett – das werden Siegmunds Minister - Legal Tribune Online
-*GN Recht Fachpresse - 08.12. 16:51*
-
-Neues Kabinett – das werden Siegmunds Minister Legal Tribune Online
-
-https://news.google.com/rss/articles/CBMioAFBVV95cUxOUzJBRGxxMnZOck9mQlAxeGVvcllwOVdkcmpJNXhvMnNtMXFQMzRTMUdONmh4d0FjNjV4aTdXRVJpSDNXZW1xTUJuakNGLThPbmZfSjhLNVNnWFJadDU5T2RxTEk2amsyRnpyY0pWekxrTU5ObC1XQUpfeWRfd3ZVemwzTnJEMGh5OGJxV2JpQ1FDRllSWVlQVmtodHBndWFZ?oc=5
-
 ### Nachrichtendienste - Bundesrat
 *GN Bundesrat - 08.12. 16:46*
 
@@ -320,36 +517,12 @@ Nachrichtendienste Bundesrat
 
 https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTI4MGxqeWJQUUJzVG51MXE3dFE3ZXg5a0RkbWxydlZRaUJFcHAxQVpoamkxUGlwWURGOXlQZUYxSVBwZ1J0VDVzUmdwUVFXbUw2Z05XYUNzcWM5TWNpZ3YxX3Z1RVNpWDNmSWMxYkwwMlQycVNrSmVYZGtRb1ZwM09PckNzZmt4?oc=5
 
-### Haushalt 2027 - Bundesrat
-*GN Bundestag Gesetz - 08.12. 14:03*
+### Zusammensetzung - Bundesrat
+*GN Bundesrat - 08.12. 08:00*
 
-Haushalt 2027 Bundesrat
+Zusammensetzung Bundesrat
 
-https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUhZUTVuSUNhZFNDWld5NGRMVXlyUGNKWUhfVExwLXM5ZFB1Qk1mOFNMdHktN2dOVDVLU2JCblljWDhnQlNzc2xGVGVtUmZIRERPMkRYWlZXMU13SUE5clJtTHpaVlBubzQyUVg1ZEgyRHFFX0ozclR4ZUFqZUJUZl9DWGlJSERiYXc?oc=5
-
-### 21/9617: Gesetzentwurf Entwurf eines Gesetzes zur Demokratisierung der Wahl des Bundespräsidenten (Bundespräsidentenwahl-Demokratisierungsgesetz) (PDF)
-*BT Drucksachen - 08.12. 11:00*
-
-https://dserver.bundestag.de/btd/21/096/2109617.pdf
-
-### 21/9616: Gesetzentwurf Entwurf eines Gesetzes zur Stärkung des Schutzes von Beschäftigten im öffentlichen Personennahverkehr und im Eisenbahnverkehr (PDF)
-*BT Drucksachen - 08.12. 11:00*
-
-https://dserver.bundestag.de/btd/21/096/2109616.pdf
-
-### Insider: Koalition einigt sich bei Ökostrom-Reform - Bundestag noch in dieser Woche - TradingView
-*GN Novelle Reform - 08.12. 09:05*
-
-Insider: Koalition einigt sich bei Ökostrom-Reform - Bundestag noch in dieser Woche TradingView
-
-https://news.google.com/rss/articles/CBMid0FVX3lxTFBLOUxMSTZHUXJ0NmN3dENNNmtnbHR4S3F5WV9iSWJNeEVOQW9hWHRPa09pckxVTGlGYnJpdnpWRXJ5bWVaRnQzRW9hNjNLRHNfMEtPV1dzeU0xaTA2T0RSeTk1LS1CdlZPdjJDUVVBZm8wT3czeWY0?oc=5
-
-### Stromsteuer 2027: Ausschüsse empfehlen dem Bundesrat, das Gesetz passieren zu lassen - Verbandsbüro
-*GN Bundestag Gesetz - 08.12. 05:37*
-
-Stromsteuer 2027: Ausschüsse empfehlen dem Bundesrat, das Gesetz passieren zu lassen Verbandsbüro
-
-https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XQ3BVRDRUMl9KdWFqc3c1Zm5SQzVfc294dzBzLUhSdkl5NXNDNzJSckZOOHRXQjEySkRxODQxVzdHMTFCXzVJaGVZMUpPVVRhVGxXRFYyYk5CdEEwVTl1b1Y5LXJ5TjA?oc=5
+https://news.google.com/rss/articles/CBMieEFVX3lxTE5XZ2NkN0V4c19LTEU1SFZDZDFZdVpEYzU3RXktdHFNNGd6RW5DTzItUnhNN0hDR0Fqbnh0NmVVOENDYVcyOHlqTzlvd3p2THBWZEh6Zi1yMmIwLVZPaE54bmFzdmRtcEplWGFYT2p0Vkc5VWF4eU55ZQ?oc=5
 
 ### Das Fahrzeuggesetz tritt in Kraft, Serben reisen ohne „Probleme“ nach Jarinje ein - Bota Sot
 *GN tritt in Kraft - 08.12. 05:20*
@@ -357,13 +530,6 @@ https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XQ3BVRDRUMl9KdWFqc3c1Zm5SQzV
 Das Fahrzeuggesetz tritt in Kraft, Serben reisen ohne „Probleme“ nach Jarinje ein Bota Sot
 
 https://news.google.com/rss/articles/CBMiugFBVV95cUxQamRRRmdUWkN6SmNxcV93UmtXdG1hMXlPOERLTUlwMkpobUhleVJ6SWFkaUZ0Zk9ZalQ4TE8yRVRBVVFtYUpnYkRsT2sxbWxLdm1NZUNOVWE1dkcyUDBxbkFzTkwwM2RJVERNaVN4cmJtREFPS2RSRFBBMDRQOUpyQUNsZnN3WHRvazZPQ0NwWDJXRUxWdTN6VndKd2gwQXBtbF9KLV9BOE9SMzNRMWViaXUyblI4RDhjS3c?oc=5
-
-### Bleibt die Expo ein Wunschtraum? Gesetz spaltet die politische Schweiz - NZZ
-*GN Bundestag Gesetz - 08.12. 04:25*
-
-Bleibt die Expo ein Wunschtraum? Gesetz spaltet die politische Schweiz NZZ
-
-https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlgzdU56NUVWNndQQlNDc0RzaFpUcm05Z2lUZFZ3SUV4TXpES2tnWDdJaU1weFROS3VXTGtsd3ZLX2xsVlFvY0V6TllMNHV5TTJoUEg5WkpRbWVJbElENjR3cDBkWU5NdGJTcl9rV2Rwc1BsaFo3dndBLTk2Zk5JcmdORTZLUldYQ1FiT2V3TzdfY3R3OVJDQk9tS3lJR3pEMDY0MQ?oc=5
 
 ### Gesetz zu dem Vertrag vom 12. März 2025 zwischen der Bundesrepublik Deutschland und der Tschechischen Republik über die gemeinsame Staatsgrenze
 *BGBl Teil I und II - 08.12. 00:00*
@@ -407,103 +573,12 @@ Typ: Gesetz | Initiant: Bundesministerium für Verkehr | Fundstelle: BGBl. 2026 
 
 https://www.recht.bund.de/eli/bund/bgbl-1/2026/368
 
-### Streaming - Seite 1359 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
-*GN Recht Fachpresse - 07.12. 20:16*
-
-Streaming - Seite 1359 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
-
-https://news.google.com/rss/articles/CBMibkFVX3lxTFB1S2R6N0tLZ2dHbWJlc0Y0dVVkWVRQMmJUanFZZ0tDUEphZ1RLbE55UlZFdEhVNG9jbDJQQ2J5Z25GZ25yMnFFZ0JBV0NFdElPRGJ5NXJNS0dQTHJPcmZSTVRPNG9WVHZEYmNxblR3?oc=5
-
-### Polizei - Seite 1382 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
-*GN Recht Fachpresse - 07.12. 20:15*
-
-Polizei - Seite 1382 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
-
-https://news.google.com/rss/articles/CBMia0FVX3lxTE5qbzNUdUx6XzItYjFYT3k3R2Jpc0VPZFJEa2ROT2tYVEd3SjZGaVBvQTRDUXdjVHFPUXE1MlRDN3lPR3ltV1FwdjZabzdhaWtaN2xxbTdSRF9NZUNvVXVhZlUzR3lwTXgzRmRN?oc=5
-
-### Bundesrat will UNO-Konvention gegen Cyberkriminalität unterzeichnen - PCtipp
-*GN Bundestag Gesetz - 07.12. 18:00*
-
-Bundesrat will UNO-Konvention gegen Cyberkriminalität unterzeichnen PCtipp
-
-https://news.google.com/rss/articles/CBMipAFBVV95cUxORnYtSEVqdUNfbnJOUEM1azYyczRnTWlHcjFfUkxMU1hNR2VoSWYtckpfaEd2dTdEazdGNUNtOEZWUkNORng2akJTRFR6bW1RNllGaXVsVmRMZDFUM09RbU9DN0taMHZUU05GLXFJRjR4c0lWTDZmZHZuSVpJQTh0QU9WMS05RERQeHFCTlhDSWZKNXN1cjh6SGpUeDZnRHlBbzdZWA?oc=5
-
-### Göttlich: "Scheitern der Regionalliga-Reform wäre Katastrophe" - sportschau.de
-*GN Novelle Reform - 07.12. 13:50*
-
-Göttlich: "Scheitern der Regionalliga-Reform wäre Katastrophe" sportschau.de
-
-https://news.google.com/rss/articles/CBMivAFBVV95cUxQV3dYZnl4NkZLOXByeC1NOTJDbThOYk1zRWMyQnhfbHZtQWlPUDJCMGVIREp5QUZNNkgzeUhpNlNTOHV0Y3cxWUhha2RkeXNnRHBTakxkU3Z0N0VKX093bGRLV0xZZW45bm1kN1RXbVdaSDNuVV9TSklMNm1GaXo5REVHeTRNT0N5YzdRQjlrenRKYVc0RkRhYmp5cndlSm5NVnpzUkV0NGRSVC1KNXRWcmdWdGhMSWxGenJaNg?oc=5
-
-### Gesetzesentwurf: Bundesrat will Datenschutz für Firmen und NGOs vereinfachen - heise online
-*GN Bundestag Gesetz - 07.12. 10:25*
-
-Gesetzesentwurf: Bundesrat will Datenschutz für Firmen und NGOs vereinfachen heise online
-
-https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmpYdUc5ejRGbF9UWnA3ajN0M3BqVkFTb0R3MjM4TVVQSHhYUW0yVWx6TW43THc0SHBTV0xtZGFJVFdob3dRaGlFQUV0bzZwemkwSnhBNVJkSlkwTU1ZODJXN3RQNlVGSmg4OEFfMXVLdUpoUjhncHdkeV91aW92bjlGQW1kNllGN3VsTHlOZWc4TnREc0hWdjNKUU1fYV80bEI1NERR?oc=5
-
-### Mög­liche AfD-Regie­rung in Sachsen-Anhalt / Letzte IMK ohne AfD? / LG Ham­burg vor White Tiger-Urteil / - LTO.de
-*GN Recht Fachpresse - 07.12. 06:25*
-
-Mög­liche AfD-Regie­rung in Sachsen-Anhalt / Letzte IMK ohne AfD? / LG Ham­burg vor White Tiger-Urteil / LTO.de
-
-https://news.google.com/rss/articles/CBMiowFBVV95cUxNbUlJblh1STd1aVF2Vl96QTJwd21DdU0zakpuSFJ4Z2VrYkhvVFFMcC1tc1p0UDdaRVhWREZNckx5NDdVZVFSekJDcU43bGE3U0R2a1dnSmxEOFFhQ2F4REQ2R19LQW5ZUktXNzNmYnVhN05uWTN2ZEYzUmduLVQ3VTZzU0tGQWxIblJJR2JkRng3Y1VvSWhzTTFTWms4N2tPbDdz?oc=5
-
-### Wenn das Wirtschaftsministerium den Bundestag ausbremst - klimareporter°
-*GN Bundestag Gesetz - 07.12. 05:55*
-
-Wenn das Wirtschaftsministerium den Bundestag ausbremst klimareporter°
-
-https://news.google.com/rss/articles/CBMijwFBVV95cUxOdl9JLUlRUHp4ZzlsMGE1b3E1RHY4RGZPdlNwX1AzV1ZwcVc5cEt5SGx4b2h2S0Iwc3UzUV8xX1ZCczZDQjlyR1RjZWFiRV9vQ0g3Rm5rd0dYSlhzeDVFX0dxM2dMTVlvU2hUbzZ6NzN0d2lSMzNKRHh0THVRbUxERTE0eHkydmYydVJFS1NaMA?oc=5
-
-### SPD-Fraktionsvize Vogt: Fracking-Gesetzentwurf jetzt rasch verabschieden - AktienCheck.de
-*GN Bundestag Gesetz - 07.12. 03:47*
-
-SPD-Fraktionsvize Vogt: Fracking-Gesetzentwurf jetzt rasch verabschieden AktienCheck.de
-
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWGducVNMdUlaMTZLZEkwaEVMWmQtSktuY0Flb2NBLVp5OUh4NWVidV93WTk4RkREZTRaM0tfTDJkTWc4N2dOcktjQ2tPR3E3ODREY3dERVlzeU9YRkJmZjlqakRqd1lQTmJsUlRCNHVxLW93UXlyamktZ0hQY19hOERsSUpFNnNMYy12c0x0ckpVa2t0b19icTBhSERsLV90MlNUbVU5bnBhZ2MyZGZMTTQwX2FlVTExTUJn?oc=5
-
-### Deutscher Bundestag beschließt Energiewende - AktienCheck.de
-*GN Bundestag Gesetz - 07.12. 02:21*
-
-Deutscher Bundestag beschließt Energiewende AktienCheck.de
-
-https://news.google.com/rss/articles/CBMilwFBVV95cUxQUi1PemVBVzhtZjIyM2d3MFpJd0QxcFdra3p6ODV6amxEdkZuWnBuSExZLW9mNDlrVFJOa3BuNF9yRWkxMVpmZEN2Z1duaVZ1Zl9fd3p5RllxNm8zbDg0TzZ6bUF2cXJDRjVfODQ0cjF6Q1NhMXRIaVV5VzRvLUtmV3VQUEZic25hbTZDdlRRZ08ya2FheEx3?oc=5
-
-### Plattformregulierung - Seite 4104 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
-*GN Recht Fachpresse - 07.12. 02:21*
-
-Plattformregulierung - Seite 4104 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
-
-https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTNnb1N2MmFmcUR2N1dvU0pjMnJBZWNIRXl1QVNKQTR5WHprdnBFVjNsSGxsck9yMnlETkNpdlNSbFA4R3oyVlVMMkc0MjNlWVNXZHVud0JJOU5oQVRxOEx6dzRyU0pFNmwyenc2UGJ5Zk43cnF1R2l2dTRobHlsLXQ5Yw?oc=5
-
 ### Elfte Verordnung zur Änderung der Elektro- und Elektronikgerätegesetz-Batterierecht-Durchführungsgesetz-Gebührenverordnung
 *BGBl Teil I und II - 07.12. 00:00*
 
 Typ: Verordnung | Initiant: Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit | Fundstelle: BGBl. 2026 I Nr. 366 vom 07.12.2026 | Sachgebiet: Umweltschutz
 
 https://www.recht.bund.de/eli/bund/bgbl-1/2026/366
-
-### Bundesregierung: Bundestag verabschiedet Gesetzreform - Mehr Sicherheit im Luftverkehr - AktienCheck.de
-*GN Bundestag Gesetz - 06.12. 23:58*
-
-Bundesregierung: Bundestag verabschiedet Gesetzreform - Mehr Sicherheit im Luftverkehr AktienCheck.de
-
-https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDhCWktkOVc0cW16VGZjSFlYYzI1ekJpZ3BKcXR1dmdhXzJSY016Y3M0ZGRXc1FvY2praFVPVjNfWWhzaTE2WlhkOXhlNjlKdW5zczdQZ2xpLWtfSWZvTG02aDlIR3V5alNYR0VLMWwxN0FsY3EwTmtrMzlVVDEzSm1OeElteFNlYm45aWxjUm9Ld3N6QmV2Mjc3a3Ffb2hsSnR5bWZ6UXJmWk4xWGU0eXlBT29acktaQmNkNGE4cWJYNlZrNGdr?oc=5
-
-### Fixum: Verordnung ist final - apotheke adhoc
-*GN Bundesgesetzblatt - 06.12. 14:20*
-
-Fixum: Verordnung ist final apotheke adhoc
-
-https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFFRUGJmdzN0Qnd5dHp0UDIwRkM4QVpqOV9WcDFwQTM4WmVPQnRxNnROYjBBYTE3Q3Z6ZUpzVmR2cDBqRlBWRW0xbzkxa0M3dGRrWGRaTy1sM2hlaE1nN2NrVzFfdlhCOWNreTJpVm5SNGM5TkVEU1d2UHJwU3A2dk95MHZKWTFZVkRpWDlCTWNaa3VEQjQ4?oc=5
-
-### Erste Befunde aus dem Bericht zum Ganztagsausbau diskutiert
-*BT Aktuelle Themen - 09.12. 10:30*
-
-Bei einem Fachgespräch im Bildungs- und Familienausschuss unter der Überschrift „Mit dem Ganztag Bildung fördern und Familien stärken“ am Mittwoch, 9. Dezember 2026, hat die Parlamentarische Staatssekretärin im Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend, Mareike Wulf (CDU), einige zentrale Befunde aus dem am gleichen Tag im Bundeskabinett beschlossenen „Vierten Bericht der Bundesregierung zum Ausbaustand der ganztägigen Bildungs- und Betreuungsangebote für Grundschulkinder“ dargestellt. Laut Wulf zeigt der Bericht, dass die Mehrheit der Familien die Ganztagsangebote in
-
-https://www.bundestag.de/dokumente/textarchiv/2026/kw50-pa-bildung-ganztag-1238252
 
 ### Bundeszuschuss entlastet bei Stromkosten
 *BReg Artikel - 07.12. 09:30*
@@ -512,47 +587,96 @@ Die Bundesregierung führt den Bundeszuschuss zu den Netzentgelten ab 2027 fort.
 
 https://www.bundesregierung.de/breg-de/aktuelles/niedrigere-netzentgelte-2382396
 
-### Grünes Licht für Wärmeplanungsgesetz
-*BT heute im bundestag - 09.12. 16:28*
+### Antrag zum Wirtschaftsstandort und zur Chipproduktion debattiert
+*BT Aktuelle Themen - 10.12. 19:15*
 
-Wirtschaft und Energie/Ausschuss Das Gesetz für kommunale Wärmeplanung zur Beschleunigung und Vereinfachung für kleine Gemeinden erhält grünes Licht im Ausschuss für Wirtschaft und Energie.
+Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals über einen Antrag der AfD-Fraktion mit dem Titel „Wirtschaftsstandort stärken – Wertschöpfungskette für die Chipproduktion in Deutschland ausbauen“ (21/9632(Dokument, öffnet ein neues Fenster)) debattiert. Nach 20-minütiger Aussprache wurde der Antrag zur weiteren Beratung an die Ausschüsse überwiesen. Federführend ist der Ausschuss für Wirtschaft und Energie. Antrag der AfD Die AfD-Fraktion fordert eine Halbleiterstrategie und den Aufbau einer nationalen Chip- und Halbleiterherstellung. Die Abgeordneten verweisen auf Länder wie Japa
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1244360
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wirtschaftsstandort-1238532
 
-### Abstimmung über Widerspruchslösung bei der Organspende
-*BT Aktuelle Themen - 09.12. 16:00*
+### Anträge zur Lage der Menschenrechte in Afghanistan erörtert
+*BT Aktuelle Themen - 10.12. 18:15*
 
-Der Bundestag entscheidet zur Stunde über die Einführung der Widerspruchslösung bei der Organspende. Nach einem vergeblichen Anlauf im Jahr 2020 will eine fraktionsübergreifende Gruppe von Abgeordneten erreichen, dass die umstrittene Widerspruchsregelung doch noch eingeführt wird. Andere Abgeordnete sind strikt dagegen. Gefordert wird die Widerspruchslösung sowohl in dem fraktionsübergreifenden „Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung“ (21/7570(Dokument, öffnet ein neues Fenster)) von 254 Abgeordneten als auch im Gesetzen
+Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals Anträge der Fraktion Bündnis 90/Die Grünen mit dem Titel „Schutz statt Deals mit den Taliban – Menschenrechte in Afghanistan verteidigen“ (21/9630(Dokument, öffnet ein neues Fenster)) und der Fraktion Die Linke mit dem Titel "Aufnahmezusagen für gefährdete afghanische Personen umsetzen – Abschiebezusammenarbeit mit den Taliban beenden" (21/9631(Dokument, öffnet ein neues Fenster)) debattiert. Nach 30-minütiger Aussprache wurden beide Anträge zur weiteren Beratung an die Ausschüsse überwiesen. Der Innenausschuss ist dabei federführend
 
-https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-afghanistan-1238706
 
-### Grüne wollen "Demokratie in Sachsen-Anhalt verteidigen"
-*BT heute im bundestag - 09.12. 15:44*
+### Regierungsbericht über Migration, Flüchtlinge und Integration debattiert
+*BT Aktuelle Themen - 10.12. 17:40*
 
-Inneres/Antrag Der Bundestag debattiert am Donnerstag erstmals über einen Grünen-Antrag mit dem Titel "Menschen schützen, Freiheit und Demokratie in Sachsen-Anhalt verteidigen".
+Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals über den als Unterrichtung (21/9100(Dokument, öffnet ein neues Fenster)) von der Bundesregierung vorgelegten 15. Bericht der Beauftragten der Bundesregierung für Migration, Flüchtlinge und Integration in Deutschland, Staatsministerin Natalie Pawlik (SPD) debattiert. Im Anschluss an die halbstündige Aussprache wurde der "wissenschaftsbasierte und indikatorengestützte Lagebericht" zur weiteren Beratung an die Ausschüsse überwiesen. Federführend ist der Innenausschuss. Dem Bericht zufolge lebten in Deutschland im vergangenen Jahr in Pri
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1244352
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-migrationsbericht-1243522
 
-### Ausschuss stimmt für Änderungen im Energiewirtschaftsgesetz
-*BT heute im bundestag - 09.12. 15:44*
+### Anträge zum Schutz der heimischen Tier- und Pflanzenwelt beraten
+*BT Aktuelle Themen - 10.12. 17:05*
 
-Wirtschaft und Energie/Ausschuss Eine Mehrheit im Ausschuss für Wirtschaft und Energie spricht sich für einen gesetzlichen Rahmen zum Umbau der Gasnetzinfrastruktur aus.
+Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals drei Anträge der AfD-Fraktion zum Schutz der heimischen Tier- und Pflanzenwelt debattiert. Nach 30-minütiger Debatte wurden der Antrag „Unsere bedrohte Tier- und Pflanzenwelt schützen – Monitoring und Schadenserfassung invasiver Arten bundesweit einführen“ (21/9627(Dokument, öffnet ein neues Fenster)) sowie wie der Antrag „Bundesverantwortung beim Management der Asiatischen Hornisse wahrnehmen“ (21/9628(Dokument, öffnet ein neues Fenster)) dem federführenden Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit zur w
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1244348
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-tier-pflanzenwelt-1238708
 
-### Nach Sachsen-Anhalt-Wahl: Heftige Debatte zum Schutz der Demokratie
-*BT Aktuelle Themen - 09.12. 14:55*
+### Arbeitsförderung wird modernisiert und digitalisiert
+*BT Aktuelle Themen - 10.12. 16:30*
 
-Einen Tag nach der Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten von Sachsen-Anhalt ist es im Bundestag zu einer heftigen Kontroverse über die erste Bildung einer AfD-Landesregierung in Deutschland gekommen. "Heute ist der erste Tag des Endes der Regierung Siegmund", sagte Katharina Dröge (Bündnis 90/Die Grünen) in einer von ihrer Fraktion beantragten Aktuellen Stunde am Mittwoch, 9. Dezember 2026. Den Rechtsextremen, die jetzt "von einem rein weißen Deutschland träumen", sage sie: "Ihr werdet verlieren, denn wir sind heute ein anderes Land als damals - wir sind heute eine freie und v
+Der Bundestag hat am Donnerstag, 10. Dezember 2027, nach halbstündiger Aussprache den Gesetzentwurf der Bundesregierung zur Modernisierung und Digitalisierung der Arbeitsförderung (21/7870(Dokument, öffnet ein neues Fenster), 21/8301(Dokument, öffnet ein neues Fenster)) in der vom Ausschuss für Arbeit und Soziales geändlerten Fassung (21/9677(Dokument, öffnet ein neues Fenster)) angenommen. Dafür stimmten CDU/CSU und SPD, dagegen votierten die AfD und Bündnis 90/Die Grünen. Die Linksfraktion enthielt sich. Zur Abstimmung lag auch ein Bericht des Haushaltsausschusses gemäß Paragraf 96 der Gesch
 
-https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-aktuelle-stunde-demokratie-1243968
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-arbeitsfoerderung-digitalisierung-1243976
 
-### Anhörung zur Modernisierung des Schiedsverfahrensrechts
-*BT Aktuelle Themen - 09.12. 14:30*
+### Linke will Gewinnmargen bei Lebensmitteln begrenzen
+*BT heute im bundestag - 10.12. 16:22*
 
-Die von der Bundesregierung geplante Modernisierung des Schiedsverfahrensrechts ist bei einer öffentlichen Anhörung im Ausschuss für Recht und Verbraucherschutz am Mittwochnachmittag, 9. Dezember 2026, auf ein positives Echo gestoßen. Die Sachverständigen begrüßten grundsätzlich den von der Bundesregierung vorgelegten Entwurf eines Gesetzes „zur Modernisierung des Schiedsverfahrensrechts sowie zu weiteren Änderungen der Zivilprozessordnung im Bereich des internationalen Zivilverfahrensrechts“ (21/8414(Dokument, öffnet ein neues Fenster)) als Baustein zur Stärkung des Rechtsstandortes Deutschla
+Landwirtschaft, Ernährung und Heimat/Antrag Die Fraktion Die Linke will übermäßige Gewinnmargen im Lebensmittelhandel in Krisenzeiten überwachen und gesetzlich begrenzen. In einem Antrag fordert sie entsprechende gesetzliche Regelungen.
 
-https://www.bundestag.de/dokumente/textarchiv/2026/kw50-pa-recht-1233836
+https://www.bundestag.de/presse/hib/kurzmeldungen-1244606
+
+### Abgesetzt: Abstimmung über das Reservestärkungsgesetz
+*BT Aktuelle Themen - 10.12. 16:00*
+
+Von der Tagesordnung des Plenums am Donnerstag, 10. Dezember 2026, abgesetzt hat der Bundestag die geplante Abstimmung über den Entwurf der Bundesregierung für ein „Reservestärkungsgesetz“ (21/8407(Dokument, öffnet ein neues Fenster)). Zur Abstimmung sollte ursprünglich die Beschlussempfehlung des Verteidigungsausschusses (21/9717(Dokument, öffnet ein neues Fenster)) sowie der Bericht des Haushaltsausschusses gemäß Paragraf 96 der Geschäftsordnung des Bundestages zur Finanzierbarkeit (21/9718(Dokument, öffnet ein neues Fenster)) vorliegen. Gesetzentwurf der Bundesregierung Die Bundesregierung 
+
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-reservestaerkungsgesetz-1238530
+
+### Antrag zur weltanschaulichen Neutralität an Schulen erörtert
+*BT Aktuelle Themen - 10.12. 15:55*
+
+Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals über einen Antrag mit dem Titel "Unsere Jugend vor Gewalt und einseitiger politischer Einflussnahme schützen – Familien stärken und die politische und weltanschauliche Neutralität an Schulen gewährleisten" (21/9626(Dokument, öffnet ein neues Fenster)) debattiert, den die AfD-Fraktion eingebracht hatte. Nach halbstündiger Aussprache wurde der Antrag den Ausschüssen zur weiteren Beratung überwiesen. Der Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend ist dabei federführend. Antrag der AfD Die AfD-Fraktion fordert in ihrem A
+
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-jugendschutz-1238528
+
+### Einspruch gegen Ordnungsruf zurückgewiesen
+*BT Aktuelle Themen - 10.12. 15:30*
+
+Ohne Debatte hat der Bundestag am Donnerstag, 10. Dezember 2026, den Einspruch des Abgeordneten Vinzenz Glaser (Die Linke) gegen einen ihm erteilten Ordnungsruf zurückgewiesen. Der Ordnungsruf war ihm tags zuvor während der Regierungsbefragung von Bundeskanzler Friedrich Merz (CDU) von Bundestagspräsidentin Julia Klöckner erteilt worden. Für die Zurückweisung des Einspruchs stimmten CDU/CSU, AfD und SPD, dagegen votierten Bündnis 90/Die Grünen und Die LInke. Glaser hatte die Eingangsrede des Kanzlers mit den Worten "Partei der Steigbügelhalter!" kommentiert. Zuvor hatte Friedrich Merz gesagt, 
+
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-einspruch-ordnungsruf-1244424
+
+### Forderung nach einem Aktionsplan gegen Antifeminismus beraten
+*BT Aktuelle Themen - 10.12. 14:45*
+
+Der Bundestag hat am Donnerstag, 10. Dezember 2026, erstmals einen Antrag der Fraktion Die Linke mit dem Titel „Bundesweiter Aktionsplan gegen Antifeminismus – Rechte von Frauen und queeren Menschen stärken – Demokratie schützen“ (21/9195(Dokument, öffnet ein neues Fenster)) debattiert. Im Anschluss an die 30-minütige Debatte wurde der Antrag an die Ausschüsse überwiesen. Federführend bei den weiteren Beratungen ist der Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend sein. Antrag der Linken Die Fraktion fordert einen bundesweiten Aktionsplan gegen Antifeminismus und einen besseren 
+
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-antifeminismus-1238524
+
+### Abschließende Beratungen ohne Aussprache
+*BT Aktuelle Themen - 10.12. 12:45*
+
+Ohne Aussprache hat der Bundestag am Donnerstag, 10. Dezember 2026, über mehrere Vorlagen abgestimmt: Unternehmensstatistikreform: Der Bundestag hat den Gesetzentwurf der Bundesregierung für ein Erstes Unternehmensstatistikreformgesetz (21/6586(Dokument, öffnet ein neues Fenster), 21/7559(Dokument, öffnet ein neues Fenster)) verbschiedet. Die Vorlage wurde mit der Mehrheit von CDU/CSU, SPD und AfD bei Enthaltung von Bündnis 90/Die Grünen und Die Linke angenommen. Dazu lagen eine Beschlussempfehlung des Wirtschaftsausschusses (21/9674(Dokument, öffnet ein neues Fenster)) und ein Bericht des Hau
+
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-abschliessende-beratungen-1154866
+
+### Überweisungen im vereinfachten Verfahren
+*BT Aktuelle Themen - 10.12. 12:40*
+
+Ohne Aussprache hat der Bundestag am Donnerstag, 10. Dezember 2026, Vorlagen zur weiteren Beratung an die Ausschüsse überwiesen: Kolumbien: "Zehn Jahre Friedensabkommen in Kolumbien – Zusammenarbeit fortsetzen, Frieden und Menschenrechte stärken" (21/9076(Dokument, öffnet ein neues Fenster)) lautet der Titel eines Antrags der Fraktion Bündnis 90/Die Grünen, der federführend im Auswärtigen Ausschuss beraten werden soll. Abgesetzt: Wintertourismus: Einen weiteren Antrag von Bündnis 90/Die Grünen mit dem Titel "Wintertourismus ohne Schnee – Für einen umweltfreundlichen und klimaneutralen Ganzjahr
+
+https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-ueberweisungen-1154854
+
+### Fragen und Antworten zur Organspende
+*BReg Artikel - 10.12. 07:00*
+
+Der Deutsche Bundestag hat die Widerspruchsregelung für die Organ- und Gewebespende nach dem Tod beschlossen. Die neue Regelung soll ab dem 1. Januar 2030 gelten. Bis dahin gilt die bisherige Entscheidungsregelung. Wichtige Fragen und Antworten im Überblick.
+
+https://www.bundesregierung.de/breg-de/aktuelles/faq-organspende-2194126
 
 ### Produkthaftung im Zeichen von Digitalisierung und Künstlicher Intelligenz
 *BReg Artikel - 09.12. 07:45*
@@ -561,15 +685,66 @@ Das von der Bundesregierung auf den Weg gebrachte Gesetz zur Modernisierung des 
 
 https://www.bundesregierung.de/breg-de/aktuelles/produkthaftung-digitalisierung-ki-2399966
 
-### Nachholbedarf bei der Bekämpfung von Gewalt gegen Frauen
-*BT Aktuelle Themen - 07.12. 13:00*
-
-Bei der Bekämpfung von Gewalt gegen Frauen gibt es gesetzlichen Nachholbedarf. Das wurde bei einer öffentlichen Anhörung des Ausschusses für Bildung, Familie, Senioren, Frauen und Jugend am Montag, 7. Dezember 2026, zu einem Antrag der Fraktion Bündnis 90/Die Grünen mit dem Titel „Gewaltschutz ganzheitlich denken - Istanbul-Konvention vollständig umsetzen“ (21/2803(Dokument, öffnet ein neues Fenster)) deutlich. Die Forderung der Grünen nach einer konsequenten Umsetzung der Istanbul-Konvention zum Schutz von Frauen vor Gewalt durch eine ganzheitlich ausgerichtete Gewaltschutzstrategie traf bei 
-
-https://www.bundestag.de/dokumente/textarchiv/2026/kw50-pa-bildung-1225684
-
 
 ## EU-Recht
+
+### Commissioner Albuquerque speech at the High-level discussion on Europe's venture capital ecosystem and the financing of European growth, European Parliament
+*EU-Kommission - 10.12. 08:57*
+
+European Commission Speech Brussels, 10 Dec 2026 Thank you, Eva Maydell, for organising this important event. Honourable Members, ladies and gentlemen. By 2024, Europe had four times as many early-stage compan...
+
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2795
+
+### CELEX:32014R0165R(07)
+*EUR-Lex Amtsblatt L - 09.12. 23:00*
+
+The corrigendum does not concern the English version.
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32014R0165R(07)
+
+### CELEX:32019L0771R(04)
+*EUR-Lex Amtsblatt L - 09.12. 23:00*
+
+The corrigendum does not concern the English version.
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32019L0771R(04)
+
+### CELEX:32026R2704: Regulation (EU) 2026/2704 of the European Parliament and of the Council of 25 November 2026 amending Regulations (EC) No 261/2004, (EC) No 1107/2006, (EU) No 1177/2010, (EU) No 181/2011 and (EU) 2021/782 as regards enforcement of passenger rights in the Union (Text with EEA relevance)
+*EUR-Lex Amtsblatt L - 09.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2704
+
+### CELEX:32026D2100: Commission Implementing Decision (EU) 2026/2100 of 8 December 2026 amending Implementing Decision (EU) 2026/889 as regards the period during which the situation in the Middle East as of 28 February 2026 is considered an exceptional event causing a significant disruption of markets
+*EUR-Lex Amtsblatt L - 09.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2100
+
+### CELEX:32026R2736: Commission Delegated Regulation (EU) 2026/2736 of 16 July 2026 supplementing Directive 2009/138/EC of the European Parliament and of the Council with regard to regulatory technical standards specifying the factors to be considered to identify undertakings that are under dominant or significant influence and undertakings that are managed on a unified basis, and the conditions and criteria to be used to determine which activities carried out by insurance and reinsurance undertakings under the right of establishment or under the freedom to provide services are of relevance with respect to the host Member State’s market
+*EUR-Lex Amtsblatt L - 09.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2736
+
+### CELEX:22026X02741: Notice concerning the date of entry into force of the Agreement between the European Union and the United Kingdom of Great Britain and Northern Ireland regarding cooperation on the application of their respective competition laws [2026/2741]
+*EUR-Lex Amtsblatt L - 09.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026X02741
+
+### CELEX:42026D2735: Decision (EU) 2026/2735 of the Representatives of the Governments of the Member States of 9 December 2026 appointing four Judges to the Court of Justice
+*EUR-Lex Amtsblatt L - 09.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:42026D2735
+
+### CELEX:32014L0092R(03)
+*EUR-Lex Amtsblatt L - 09.12. 23:00*
+
+The corrigendum does not concern the English version.
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32014L0092R(03)
+
+### CELEX:32026R2697: Regulation (EU) 2026/2697 of the European Parliament and of the Council of 25 November 2026 on a public interface, connected to the Internal Market Information System, for the declaration of the posting of workers and amending Regulation (EU) No 1024/2012
+*EUR-Lex Amtsblatt L - 09.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2697
 
 ### Außenhandel: Handelszoff mit China: EU-Kommission für neue Abwehroptionen - News.de
 *GN EU-Verordnung - 09.12. 13:40*
@@ -585,6 +760,11 @@ EU-Kommission baut Bürokratie ab. Linke wehren sich dagegen Bilanz
 
 https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeXJjaG1FOURIXzhvbXk1WG1EcXlXWG83UFBQY2VNeW9XanVROUxlUXhLaTNmR0R1YlN3VEJXQ095dDJTSmxMMEJzalpXYjdSZ3dkNlAxVmh6YTk0WGVlczEtczI0Q1NLczFwUFJlNklUbEFjcmVmMkN0VDU4TXdqVFByY3Zfa0xQVGhzbUxjazVTems0UDRSb1lPdzhYbm9abmdfcDdXcnQzUQ?oc=5
 
+### CELEX:32026R2711: Commission Implementing Regulation (EU) 2026/2711 of 8 December 2026 concerning the authorisation of L-arginine produced with Corynebacterium glutamicum CCTCC M 20232577 as a feed additive for all animal species
+*EUR-Lex Amtsblatt L - 08.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2711
+
 ### CELEX:32026R2672: Commission Implementing Regulation (EU) 2026/2672 of 8 December 2026 amending Implementing Regulation (EU) 2022/1391 as regards administrative changes to the Union authorisation of the biocidal product family Lactic acid based products – CID Lines NV
 *EUR-Lex Amtsblatt L - 08.12. 23:00*
 
@@ -595,45 +775,20 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2672
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2717
 
-### CELEX:32026R2711: Commission Implementing Regulation (EU) 2026/2711 of 8 December 2026 concerning the authorisation of L-arginine produced with Corynebacterium glutamicum CCTCC M 20232577 as a feed additive for all animal species
+### CELEX:32026H2698: Commission Recommendation (EU) 2026/2698 of 8 December 2026 on the monitoring of mineral oil hydrocarbons in food
 *EUR-Lex Amtsblatt L - 08.12. 23:00*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2711
-
-### CELEX:32026R2684: Commission Implementing Regulation (EU) 2026/2684 of 8 December 2026 designating European Union reference laboratories for public health on Clostridioides difficile, on mycobacteria, and on invasive bacteria
-*EUR-Lex Amtsblatt L - 08.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2684
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026H2698
 
 ### CELEX:32026R2666: Commission Implementing Regulation (EU) 2026/2666 of 8 December 2026 amending Implementing Regulations (EU) 2023/366 and (EU) 2024/3166 as regards the terms of the authorisation of a preparation of Bacillus velezensis ATCC PTA-6737 as a feed additive for poultry (except poultry for laying or reproduction), ornamental birds and porcine species (holder of authorisation: Kemin Europa N.V.)
 *EUR-Lex Amtsblatt L - 08.12. 23:00*
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2666
 
-### CELEX:32026H2698: Commission Recommendation (EU) 2026/2698 of 8 December 2026 on the monitoring of mineral oil hydrocarbons in food
+### CELEX:32026R2684: Commission Implementing Regulation (EU) 2026/2684 of 8 December 2026 designating European Union reference laboratories for public health on Clostridioides difficile, on mycobacteria, and on invasive bacteria
 *EUR-Lex Amtsblatt L - 08.12. 23:00*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026H2698
-
-### CELEX:32026D2692: Commission Implementing Decision (EU) 2026/2692 of 8 December 2026 on the publication of the reference of the European standard on electronic invoicing and of the list of its syntaxes in support of the Directive 2014/55/EU of the European Parliament and of the Council and repealing Commission Implementing Decision (EU) 2017/1870
-*EUR-Lex Amtsblatt L - 08.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2692
-
-### CELEX:32026R2696: Commission Implementing Regulation (EU) 2026/2696 of 8 December 2026 amending Regulation (EC) No 333/2007 as regards the methods of sampling and analysis for the control of levels of mineral oil hydrocarbons in foodstuffs
-*EUR-Lex Amtsblatt L - 08.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2696
-
-### CELEX:32026D2680: Commission Implementing Decision (EU) 2026/2680 of 8 December 2026 determining the date from which the central repository for reporting and statistics is to start operations pursuant to Regulations (EU) 2019/817 and (EU) 2019/818 of the European Parliament and of the Council
-*EUR-Lex Amtsblatt L - 08.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2680
-
-### CELEX:32026R2677: Commission Regulation (EU) 2026/2677 of 8 December 2026 amending Annex III to Regulation (EC) No 1925/2006 of the European Parliament and of the Council as regards monacolins from red yeast rice
-*EUR-Lex Amtsblatt L - 08.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2677
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2684
 
 ### CELEX:32012Q0929(01)R(10)
 *EUR-Lex Amtsblatt L - 08.12. 23:00*
@@ -641,6 +796,26 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2677
 The corrigendum does not concern the English version.
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32012Q0929(01)R(10)
+
+### CELEX:32026D2692: Commission Implementing Decision (EU) 2026/2692 of 8 December 2026 on the publication of the reference of the European standard on electronic invoicing and of the list of its syntaxes in support of the Directive 2014/55/EU of the European Parliament and of the Council and repealing Commission Implementing Decision (EU) 2017/1870
+*EUR-Lex Amtsblatt L - 08.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2692
+
+### CELEX:32026D2680: Commission Implementing Decision (EU) 2026/2680 of 8 December 2026 determining the date from which the central repository for reporting and statistics is to start operations pursuant to Regulations (EU) 2019/817 and (EU) 2019/818 of the European Parliament and of the Council
+*EUR-Lex Amtsblatt L - 08.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2680
+
+### CELEX:32026R2696: Commission Implementing Regulation (EU) 2026/2696 of 8 December 2026 amending Regulation (EC) No 333/2007 as regards the methods of sampling and analysis for the control of levels of mineral oil hydrocarbons in foodstuffs
+*EUR-Lex Amtsblatt L - 08.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2696
+
+### CELEX:32026R2677: Commission Regulation (EU) 2026/2677 of 8 December 2026 amending Annex III to Regulation (EC) No 1925/2006 of the European Parliament and of the Council as regards monacolins from red yeast rice
+*EUR-Lex Amtsblatt L - 08.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2677
 
 ### CELEX:32026R2695: Commission Regulation (EU) 2026/2695 of 8 December 2026 amending Regulation (EU) 2023/915 as regards maximum levels of mineral oil aromatic hydrocarbons in food
 *EUR-Lex Amtsblatt L - 08.12. 23:00*
@@ -652,15 +827,15 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2695
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2683
 
-### CELEX:32026R2682: Commission Implementing Regulation (EU) 2026/2682 of 8 December 2026 concerning the authorisation of cornmint essential oil from Mentha arvensis L. as a feed additive for all animal species
-*EUR-Lex Amtsblatt L - 08.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2682
-
 ### CELEX:32026R2685: Commission Implementing Regulation (EU) 2026/2685 of 8 December 2026 concerning the authorisation of laurel leaf essential oil from Laurus nobilis L. as a feed additive for certain animal species and its withdrawal from the market for all other animal species
 *EUR-Lex Amtsblatt L - 08.12. 23:00*
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2685
+
+### CELEX:32026R2682: Commission Implementing Regulation (EU) 2026/2682 of 8 December 2026 concerning the authorisation of cornmint essential oil from Mentha arvensis L. as a feed additive for all animal species
+*EUR-Lex Amtsblatt L - 08.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2682
 
 ### CELEX:32026L2671: Commission Implementing Directive (EU) 2026/2671 of 7 December 2026 amending Directives 2003/90/EC and 2003/91/EC as regards the protocols for the examination of varieties of hemp, soya bean, sunflower, bent grass, festulolium, cauliflower, broccoli, Brussels sprouts, kohlrabi, cabbage, chili and pepper, lettuce and tomato
 *EUR-Lex Amtsblatt L - 07.12. 23:00*
@@ -687,148 +862,71 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2694
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2688
 
-### CELEX:32026D2701: Commission Implementing Decision (EU) 2026/2701 of 7 December 2026 setting the date from which the Member States and Europol are to start using the European Police Record Index System pursuant to Regulation (EU) 2024/982 of the European Parliament and of the Council
-*EUR-Lex Amtsblatt L - 07.12. 23:00*
+### Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer
+*EU-Kommission - 10.12. 16:49*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2701
+European Commission Speech Riga, 10 Dec 2026 At 4:45 in the morning on 13 January 1991, a voice broke the silence on Latvian Radio. Hours earlier, Soviet troops had stormed the TV tower in Vilnius. Fourtee...
 
-### CELEX:32026R1979R(01)
-*EUR-Lex Amtsblatt L - 07.12. 23:00*
+https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804
 
-The corrigendum does not concern the English version.
+### Tägliche Nachrichten 10 / 12 / 2026
+*EU-Kommission - 10.12. 10:37*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R1979R(01)
+European Commission Nachrichten des Tages Brussels, 10 Dec 2026 Kommission nimmt überarbeitete Leitlinien zur Unterstützung der Mitgliedstaaten bei der Gewährung vorübergehenden Schutzes für Vertriebene aus der Ukraine an Di...
 
-### CELEX:32026R2707: Council Regulation (EU) 2026/2707 of 30 November 2026 fixing the fishing opportunities for certain fish stocks and groups of fish stocks applicable in the Baltic Sea for 2027 and amending Regulation (EU) 2026/249 as regards certain fishing opportunities in other waters
-*EUR-Lex Amtsblatt L - 07.12. 23:00*
+https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2800
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2707
+### Remarks by Commissioner Dombrovskis at the Eurogroup press conference
+*EU-Kommission - 10.12. 10:11*
 
-### EU Council Adopts Single Regulation on Plant Reproductive Material - Wisevoter
-*GN EU law English - 07.12. 09:39*
+European Commission Statement Brussels, 10 Dec 2026 Thank you, Kyriakos. Good evening, everyone. Before turning to today's discussions, let me begin with some good news: The political agreement reached in the ear...
 
-EU Council Adopts Single Regulation on Plant Reproductive Material Wisevoter
+https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2798
 
-https://news.google.com/rss/articles/CBMihwFBVV95cUxQY19OMFYtaEFLZ2t4MjNlUXhPNHAyS0tEU2dEX3Rtb3FSZEZicllFRUVQMEFObXRaMnd6Qzl3VGNlUklkZ3lQVnVsdUxVNlJjQWNFUmZGVjJSMHltQS1kU2hrbWdXR1ZIb2tMOFZMVEZUUlpONDYtMHV3ejF2eW16SmlhNVp6bzA?oc=5
+### Remarks by Executive Vice-President Séjourné on the European Product Act
+*EU-Kommission - 10.12. 09:41*
 
-### Kapitalmarktunion: Europaparlament stellt sich gegen Ausnahmen für Deutsche Börse - FAZ
-*GN EU-Verordnung - 07.12. 07:13*
+European Commission Discours Brussels, 10 Dec 2026 Bonjour à toutes et à tous, Après une grande loi pour notre défense commerciale – DiversifyEU, Je suis fier de vous présenter aujourd'hui une grande loi pour no...
 
-Kapitalmarktunion: Europaparlament stellt sich gegen Ausnahmen für Deutsche Börse FAZ
+https://ec.europa.eu/commission/presscorner/detail/fr/speech_26_2797
 
-https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSl9FdUp2LVQ4WnpwR1ladXFDQzZsdmhvYU5lOE8zY1J5QWszenBzWFJoV1M1YmVZQ05HREZRUmluLWl3X3c5UGFqZlI3Q19mMWRQQXVIZUxnX3I3aGFLdVYtNVV2QnI2RGJBVGZSc3prRHp5MUZIVlItMFl0Vk5xOXlxeUZnUl9LbGw5ZDNBSXFyQ0J1clNNZDlmTTlHdEhjRHdtcWxnVGQwVGJDMExCNlJnNkJKOFRRZ1V3cjhsWUZBOUQ1dVE3VXEwREptdEZJVm9SWWROSnI?oc=5
+### Fragen und Antworten zum Europäischen Produktgesetz
+*EU-Kommission - 09.12. 23:00*
 
-### CELEX:32016L0798R(11)
-*EUR-Lex Amtsblatt L - 06.12. 23:00*
+European Commission Fragen und Antworten Brussels, 10 Dec 2026 Warum schlägt die Kommission das Europäische Produktgesetz vor?Die Kommission schlägt das Europäische Produktgesetz vor, um den Produktrahmen der EU zu modernis...
 
-The corrigendum does not concern the English version.
+https://ec.europa.eu/commission/presscorner/detail/de/qanda_26_2739
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32016L0798R(11)
+### Factsheet - European Product Act
+*EU-Kommission - 09.12. 23:00*
 
-### CELEX:32026D2575R(01): Corrigendum to Council Decision (CFSP) 2026/2575 of 16 November 2026 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine (OJ L, 2026/2575, 16.11.2026)
-*EUR-Lex Amtsblatt L - 06.12. 23:00*
+European Commission Factsheet Brussels, 10 Dec 2026 Factsheet - European Product Act Factsheet - European Product Act
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2575R(01)
-
-### CELEX:32026R2068: Commission Delegated Regulation (EU) 2026/2068 of 18 September 2026 supplementing Regulation (EU) 2022/2371 of the European Parliament and of the Council as regards the granting of partial access of third countries and international organisations to the functionalities of the digital platform for surveillance
-*EUR-Lex Amtsblatt L - 06.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2068
-
-### CELEX:32026B2675: Decision (EU) 2026/2675 of the European Parliament of 21 October 2026 on discharge in respect of the implementation of the general budget of the European Union for the financial year 2024, Section II – European Council and Council
-*EUR-Lex Amtsblatt L - 06.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026B2675
-
-### CELEX:52026BP2676: Resolution (EU) 2026/2676 of the European Parliament of 21 October 2026 with observations forming an integral part of the decision on discharge in respect of the implementation of the general budget of the European Union for the financial year 2024, Section II – European Council and Council
-*EUR-Lex Amtsblatt L - 06.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026BP2676
-
-### CELEX:32026R2574R(01): Corrigendum to Council Implementing Regulation (EU) 2026/2574 of 16 November 2026 implementing Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine (OJ L, 2026/2574, 16.11.2026)
-*EUR-Lex Amtsblatt L - 06.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2574R(01)
-
-### Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-TWM)
-*EU-Kommission - 09.12. 17:03*
-
-European Commission Speech Abu Dhabi, 09 Dec 2026 Excellencies, Honourable Ministers, Distinguished representatives of the African Union and African Ministers' Council on Water, Dear partners, ladies and g...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794
-
-### Commissioner Roswall's speech at the event, ‘Meet the Leader Engagement with Young Water Envoys'
-*EU-Kommission - 09.12. 16:54*
-
-European Commission Speech Abu Dhabi, 09 Dec 2026 Dear Global Youth Water Envoys, Ladies and gentlemen, I am delighted to have this chance to meet you. Water is a “super connector”. It connects people to ...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793
-
-### Remarks by Commissioner Várhelyi on the poultry welfare proposal and the Commission's response to the European citizens' initiative 'Fur Free Europe'
-*EU-Kommission - 09.12. 16:36*
-
-European Commission Speech Brussels, 09 Dec 2026 Good afternoon, everybody. It has been two years to the day since we took up this mandate. At the start of the mandate, I think I made a very clear commitment t...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792
-
-### Speech by Commissioner Lahbib at the Humanitarian Leadership Group on Supply Chain
-*EU-Kommission - 09.12. 15:32*
-
-European Commission Speech Brussels, 09 Dec 2026 The humanitarian system is under immense pressure. 300 million people need aid just to survive. That is the equivalent of two out of every three people in the E...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2791
-
-### Tägliche Nachrichten 09 / 12 / 2026
-*EU-Kommission - 09.12. 13:26*
-
-European Commission Nachrichten des Tages Brussels, 09 Dec 2026 EU verbietet Ausfuhren von schwarzer Batteriemasse in Nicht-OECD-LänderAb dem 9. Dezember 2026 wird die Ausfuhr von Batterierecyclingabfällen – der sogenannten ...
-
-https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2789
-
-### Speech by Commissioner Kubilius at ASD Brussels Conference 2026
-*EU-Kommission - 09.12. 12:07*
-
-European Commission Speech Brussels, 09 Dec 2026 Soon we'll reach the 5th anniversary of the war against Ukraine. And recently we had the 2nd anniversary of this Commission. A lot has been achieved. But a lot ...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787
-
-### Remarks by Executive Vice-President Séjourné and Commissioner Šefčovič on the DiversifyEU package
-*EU-Kommission - 09.12. 11:00*
-
-European Commission Speech Brussels, 09 Dec 2026 Executive Vice-President Séjourné Bonjour à toutes et à tous, Je voudrais d'abord remercier l'ensemble des équipes qui ont travaillé ces derniers mois sur ce pa...
-
-https://ec.europa.eu/commission/presscorner/detail/ov/speech_26_2784
-
-### Factsheet on DiversifyEU
-*EU-Kommission - 09.12. 10:55*
-
-European Commission Factsheet Brussels, 09 Dec 2026 Factsheet on DiversifyEU Factsheet on DiversifyEU
-
-https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2782
-
-### Commissioner Roswall's speech at the event ‘100 Parties Initiative - Celebrating New Parties to the UN 1992 Water Convention'
-*EU-Kommission - 09.12. 10:15*
-
-European Commission Speech Abu Dhabi, 09 Dec 2026 Excellencies, distinguished guests, ladies and gentlemen. Water is a thread that ties us together – across time and across regions. All over the world, freshwat...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2781
-
-### Commissioner Roswall's statement in the Panel on ID-F ‘Investments for Water' at the UN Water Conference 2026
-*EU-Kommission - 09.12. 10:10*
-
-European Commission Speech Abu Dhabi, 09 Dec 2026 Excellencies, Ladies and Gentlemen, If we want to deliver on SDG 6 and all water-related goals, we must move decisively from commitments to implementation. That...
-
-https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2780
+https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2786
 
 
 ## Steuern und Abgaben
 
-### EEG und Netzpaket: Koalition steuert auf Einigung bei Energiereformen zu - WirtschaftsWoche
-*GN Novelle Reform - 08.12. 13:26*
+### Bundestagsbeschluss weiter offen: Union und SPD bleiben im Streit um Steuerreform unversöhnlich - RP Online
+*GN Steuer und Arbeit - 10.12. 20:30*
 
-EEG und Netzpaket: Koalition steuert auf Einigung bei Energiereformen zu WirtschaftsWoche
+Bundestagsbeschluss weiter offen: Union und SPD bleiben im Streit um Steuerreform unversöhnlich RP Online
 
-https://news.google.com/rss/articles/CBMixAFBVV95cUxNMTJIS0NEeGpNX3VvbVA1eUp1LU1NVVg1QkozS3lxYmQ2dWxUV1ZvTUQxY0pWUW10ZjNzY1NzQUlxLXpYWF9udjJXck1qbFZyY0VjMVhLZEg0ZjRMcGFSbXFzTUFOS2lFVTJXV09MR2F1YjdDYnB1dGhMdldWaEJ4QVpUOEdYR19BU2RMdWUwV1BZMTNnZ21tY2pCVmpLaFozMXoxUE10NGIwd3BuSUZZZlVyOWJqU3hKNHpNcjZsb3E4dTlr?oc=5
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFhCQ0FpSGNVZHVuN1JpTTdLdmVZNm1rUHhsbDA3emNhc2hraXVEYVc0bnF6MkpydDZxZE15UXNXOERNTTV3Y2tGWGNIbUl2YXUwSXgxYmdKR2JULTdfVEh2bGFKY08yXzdEMFo2R3RLemxoWXlqRzBROXNjTDF5NS1EWUIyc2tJSWp0RUMwYmJwRXp0Q1lObGRzTVR3UU50a0FVUzZqSkVZRjhqQXN6bDZMNzRDb2FU?oc=5
+
+### Zur Körperschaft- und Gewerbesteuerpflicht nach Sitzverlegung | Steuern - Haufe. Intelligenz, die bewegt.
+*GN Recht Fachpresse - 10.12. 09:41*
+
+Zur Körperschaft- und Gewerbesteuerpflicht nach Sitzverlegung | Steuern Haufe. Intelligenz, die bewegt.
+
+https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHJuQkdkWHUtdlpRUHk5UDBCY1F2dHgzS0dsQzlzSFhwWjNmSjM2N3l6cXE5WGIxNEdfN0kyNEFPZnZGRXRyc3ItajZpa0oyamdzNl9jeUpYZU1FRjhQeFBoOWlGenRmYXBRbXA3enVaemNVRFRTRkxQeERQMHdOeVUzYUxqbEtTS2JWUW1hOVZydUo3NmsyUGJvQUxWNnRxN0ZyOVM0UkZmRkF4ZzBmblNJdXFsbE1PMGJ1Q01R?oc=5
+
+### Wann verjährt Steuerschuld? Das bedeutet die Verjährungsfrist - T-Online
+*GN Steuer und Arbeit - 10.12. 06:53*
+
+Wann verjährt Steuerschuld? Das bedeutet die Verjährungsfrist T-Online
+
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWGZzamdUdUs4OTRvbHFjLXVBd2RGQ3N5cFVqbm83X0J0dEg5bjJDQ0xEanFaZVBTVnVIclNPRnB3eTYwcEFvTE5BempxRW9EX1VNNWtaZlh5eXpHVVM1OGdLTUxkbFlJVkZyMUFNRlgwRXNHZjNDY2x4U1lPdUY3QUxZMmdiWnVSd2FCcFNvcldCNXhEZWpUZXk0T2c0aG1tc0NDNGZpOHQ4ckl3a29IV1Eza3JXa1NPQXpDU0RvalNFNDNQWlF1YzYxcHd0UHFhYmFMYQ?oc=5
 
 ### Steuerreform blockiert: Weniger Netto und 860 Millionen Euro Kosten - BILD
 *GN Steuer und Arbeit - 09.12. 17:47*
@@ -837,40 +935,12 @@ Steuerreform blockiert: Weniger Netto und 860 Millionen Euro Kosten BILD
 
 https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXgxcmRJanFHSGxCWll3NUt6cmNkeWN2ZHJnM29PenlfWlJDMkhJeTJoQVBfdmJheHR0dndtS1F0dkcwMjBqc0JxSmZXVmlkUUZIQ0JlenR2VGNDbWxuZU5ZSk44blZva0ZxWmMyeXNfMUxFUHhva3Y1MThzZFVsblVwaW5La2Yxd3hrVFV1enVsVUd4NjN6SjR1X2I3MHB1SnJxNUhtN3FQZWxDcDRiV0xuMlhIUDlydXU5emNqRnZkVnNH?oc=5
 
-### Geplante Rentenreform: Die wichtigsten Änderungen im Überblick - Haufe. Intelligenz, die bewegt.
-*GN Novelle Reform - 09.12. 16:45*
-
-Geplante Rentenreform: Die wichtigsten Änderungen im Überblick Haufe. Intelligenz, die bewegt.
-
-https://news.google.com/rss/articles/CBMixwFBVV95cUxOc0pCMW5zWDhkMktuMjBHcXpaLXZEYll5SllRX1Z0azNPZ2VhY2hTOGNxQWt4ekRIMWp3SjFwQUNici1XUXdwVkhSeDUySmc1cENvRHhQcVd1NlJDVHk4bVJLQlo0YmFBU1RwTWdGSm1mejBNT3lmOGdWbHJrNkZEWkN3aWVDS1c3SExLMUV0YVltMzhyOU5KRFQydVBRMndsTG85Q3FuZlZ2X3JhRDJ6Q3N3czBFYjgzWHBqTmlVY1ZwOFFpTTlZ?oc=5
-
-### Wann verjährt Steuerschuld? Das bedeutet die Verjährungsfrist - T-Online
-*GN Steuer und Arbeit - 09.12. 12:36*
-
-Wann verjährt Steuerschuld? Das bedeutet die Verjährungsfrist T-Online
-
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWGZzamdUdUs4OTRvbHFjLXVBd2RGQ3N5cFVqbm83X0J0dEg5bjJDQ0xEanFaZVBTVnVIclNPRnB3eTYwcEFvTE5BempxRW9EX1VNNWtaZlh5eXpHVVM1OGdLTUxkbFlJVkZyMUFNRlgwRXNHZjNDY2x4U1lPdUY3QUxZMmdiWnVSd2FCcFNvcldCNXhEZWpUZXk0T2c0aG1tc0NDNGZpOHQ4ckl3a29IV1Eza3JXa1NPQXpDU0RvalNFNDNQWlF1YzYxcHd0UHFhYmFMYQ?oc=5
-
 ### AUTOHAUS SteuerLuchs: So kommt der Spritpreisdeckel - autohaus.de
 *GN Steuer und Arbeit - 09.12. 09:30*
 
 AUTOHAUS SteuerLuchs: So kommt der Spritpreisdeckel autohaus.de
 
 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN1Z0X3l5alRhS3V0ZFRta2o4d2lYYmQ4T0tKb091c1EzLThSWGUwbUhMR3ZOd01lM1JNX0h5V0VwWDVMUE1VWTdpMFE4MXVhaXJ2YWR1UFhhc29nZkJDekY3QmdiN25zajUwY1J2ZDNyWmcwa2lWQkFZS1V4SWZFWUh6ZTVscnYtaE43bnlWalZnbkNHRDdtSXR5b2RDQlFSUGpGRldkTDRySzFkczMwZ0o4bTdzZTQ2VXZR?oc=5
-
-### Mehr als viele denken: Was Hauseigentümer von der Steuer absetzen können - Capital.de
-*GN Steuer und Arbeit - 09.12. 07:24*
-
-Mehr als viele denken: Was Hauseigentümer von der Steuer absetzen können Capital.de
-
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaXV2LWdqdDlNa0JLN2VqdjR0eVpRN2NjUWpBeEdsbTNrZDdnU3lWR0RzTlg3aTA4MVp5cWU0YW00bmxGWmw4cGhSMVhtMFI3QUU0ZEVaVE5BOHhlY05IRHVtSzdOVHY3Wl9CVXc0UUE4eHRiX2RKS3lJLUYxR3dJUnBaMnl6RElCUjQxU2FmcWtVWlVyelh5MVFZMlY1bzcteFVoVW9iemhrcVdGR3BMemdjUTM0SWVTTzM5TjVqT2RLVENlcFFJMHRkVWJueGtpTHFDbGZ0dnBpaVE?oc=5
-
-### Früher in Rente gehen: Diese Jahrgänge müssen mit deutlich höheren Abschlägen rechnen - Frankfurter Rundschau
-*GN Novelle Reform - 09.12. 07:23*
-
-Früher in Rente gehen: Diese Jahrgänge müssen mit deutlich höheren Abschlägen rechnen Frankfurter Rundschau
-
-https://news.google.com/rss/articles/CBMitwFBVV95cUxPN01DYkF2cVhuYkx5M01pMW5XMXBvcnhZWGV2LThETlk5M3hjU294cmJkbFJ6MlVDNTVoU1FvOFlzM0tsMi1oYTRLMnItZzVpVTJhdVJ5SXFkalpjSjU3bEhTMmdhcnlBTExnQlNvdE1NZklmVmp6eWlaOHl0bEFTeGFqQlJ3OTBWZ3NyYzBDYmlSX2xIOVNzVzlYZ2hXR0VGbFVNZl82amVaMTNhd3dnaGV3TUZwb2c?oc=5
 
 ### 1.587,40 Euro netto unpfändbar: Die neue Pfändungstabelle bringt Schuldnern mehr Freibetrag - Merkur
 *GN Bundesgesetzblatt - 09.12. 05:30*
@@ -879,12 +949,12 @@ https://news.google.com/rss/articles/CBMitwFBVV95cUxPN01DYkF2cVhuYkx5M01pMW5XMXB
 
 https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0pqVTdCUXFTWW1BYzdlOHFMSGt4VDl5a2VfVU84M1ZqS2oxVUQxQ0Zwc2ZPYW9YT1BwZ1BiVVotYnVpNlFkbmFyb0pJX094VktZMndFVmo4ZzhGTkxxUzJfSUpiX0FSY3NQZE1FRzdrLU5DRjhqTDFJRjhXLUFpWGlkMzJyZ1FibWxhYTVMVmJleS1tOU8yeVBoclJwejVScWowNTBuRFRSWTBBTi1wdGRR?oc=5
 
-### Rentenreform verschiebt sich auf 2027: CDU und SPD streiten um Rente mit 63 und Kapitalrente - FAZ
-*GN Novelle Reform - 08.12. 15:18*
+### Sozialversicherungstage / 6 Zusammentreffen von Kranken-/Kurzarbeitergeld - Haufe. Intelligenz, die bewegt.
+*GN Recht Fachpresse - 09.12. 02:32*
 
-Rentenreform verschiebt sich auf 2027: CDU und SPD streiten um Rente mit 63 und Kapitalrente FAZ
+Sozialversicherungstage / 6 Zusammentreffen von Kranken-/Kurzarbeitergeld Haufe. Intelligenz, die bewegt.
 
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTEhUZzBJa3NfcFVZendDTzNySGVUUzhuZ21iVlpOMzlyd2NfM3AxdFlXaF8teUVnTHJPTHF4UFZvcThIWkYzTDR3Rm51UU5jWE9BV2FCSTJ5dlJaSEpxMzZKenFEWFY1aHMtTnd2Z3BWcV9idTRCQ2ZSWS1oZzhqVDg2dEJPdGJZU1lVcU5FVWdKM3N6dXpEc1drRUVzenhfTEwyVWQxNnZVN3l4Y2JYRUotV1VxYXRWOFd4X09uVUt2Y1dQNEE4QnNhcGlEcVJfSEFvekxIV2dZS3lHUVE?oc=5
+https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWtPcjBnWjRMZ1NudUpTN1E0NVVmeEcxeGtva0FSSThpTDBwX2liMEsxN0pIR09mcTBSQXVtcWQ5SnRCYmFQVHMyQy1BWE9pTkhGWlhfVzFwN2xMRlFnZjB3YVBZU2k5N2hWZ3dGRHVGRHFtTWMzRXVqY2VmaWE1WjlfNFhveXNQZkRGc1JKNnBQVU9KNEtlUEI3VHViV001ckkyRG1wMXN0T0FMVkZLWlJxelZUay1CVEdYMWM5ZFd3bGlS?oc=5
 
 ### Beseitigung von Hindernissen bei der Umstellung der Steuerberechnungsmethode von Unternehmen im Jahr 2027. - Vietnam.vn
 *GN Steuer und Arbeit - 08.12. 14:40*
@@ -893,26 +963,12 @@ Beseitigung von Hindernissen bei der Umstellung der Steuerberechnungsmethode von
 
 https://news.google.com/rss/articles/CBMihwFBVV95cUxPOU1YRHNjUHlrMGFqV2tfSEt3RV9yZml3NXlndTRKeW9weE1iU0lqOUloSVk2VDliQWhaU0hwMzRPNEduVUxqcG13SWw2Nl9qUzFLVktjeTVZS002d3JTWVZWWnF3OTlhdC1GYmxlb3BLLVc5RHpNbklhUWtUWWxCZHNIdXM4QlU?oc=5
 
-### Altersvorsorge: Koalition verschiebt den Beschluss zur Rentenreform - Politik - SZ.de - SZ.de
-*GN Novelle Reform - 08.12. 12:52*
-
-Altersvorsorge: Koalition verschiebt den Beschluss zur Rentenreform - Politik - SZ.de SZ.de
-
-https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXpCVHZDaVZwUGpxZ3NUXzc1SHZMSjVfaG5UVENWZHU4bnRxdzcwbkJlTzlTbzU3dDdkZUloclhTLVYwbXJFNjN6S1JvTXEzMkdObTkxTDJjM2ZCYXdKdHdSd0YyR0NFZWhLamlmUW5aYmE4NHlueUdSbTJ3VjV4cl9OTHpzWFZaTEdVbDE1MUtrSHdGdDhhUUdVWV92Qnc?oc=5
-
 ### BVerfG: Steuerregelung zu Aktienverlusten verfassungswidrig - Legal Tribune Online
 *GN Steuer und Arbeit - 08.12. 11:28*
 
 BVerfG: Steuerregelung zu Aktienverlusten verfassungswidrig Legal Tribune Online
 
 https://news.google.com/rss/articles/CBMiowFBVV95cUxNdndVc1hsVjdFNmlzbWNfT0k3cUVoYnFxRUlPMFdRaFF4eTdjbWFKTFloMklkdC1MblQ2YTVFSmJhQW1WeklCcTlzZ2ZGRDZtZ20talFqWUUzM1o2UVdZalVtYmVtaHRMVjhzXzFLaF9OZGJwMFdfUWxYRHBIZS1Wa2lqeFVFUmRkeXp0MlVYelhCdVEzWXFLbzFMQW4xRVJLR2tn?oc=5
-
-### Bundesregierung will Rentenreform erst 2027 verabschieden - VersicherungsJournal
-*GN Novelle Reform - 08.12. 10:41*
-
-Bundesregierung will Rentenreform erst 2027 verabschieden VersicherungsJournal
-
-https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXVVTmVMelpTTlJNaDd6bnRWUTgwSXBVRjhpV3d2QU1TMmYzVFFFSUFRcFhONXRSV1A1LVB4akROZzJaSWFmUUJVSTZrVU8xSkxfNnFaOWtrTmxfUXlBU2NjVTFsOUE3UTUwangyY19oWUFPOUJieTRLdVFoc1dTQzctOXN1TUk4Y3lYXzNyTFB2U3NGQXBjQ053NnNvZVp1SE80UlRRb2pxNExCVEpGZDZNWFhtOXAxUnc?oc=5
 
 ### Hilfmittelerlass Steuerberaterprüfung 2027 sorgt für Frust | Steuern - Haufe. Intelligenz, die bewegt.
 *GN Steuer und Arbeit - 08.12. 09:49*
@@ -921,12 +977,12 @@ Hilfmittelerlass Steuerberaterprüfung 2027 sorgt für Frust | Steuern Haufe. In
 
 https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWxtRlFfZFVEY3A5Q1pIOEhnZE0xOXdVUjBMUW1OUzdabW5GZXVmZE80eG9QWGFaMjVhTlpuLW1HbHM3Rm5WdG13NlM5OGcxNnNzOEN6alFCR3ZkUUdnSGhVQ0hxdFJYOWFzOHJYenpUR1JnbE04cXp4SFExNmhYSlpfNEZUa0tWU3YwakduNjY2aTRCUlBDWjNudDJCdnJZRzAwcUlPcy1FVHNLT1JhbjhnWElYZEVXWnc?oc=5
 
-### Rentenreform: "Wenn vor Weihnachten nichts Gutes gelingt, dann lieber etwas Besseres danach." - MDR.de
-*GN Novelle Reform - 08.12. 08:56*
+### Wie sich die Kfz-Steuer ganz einfach berechnen lässt - ADAC
+*GN Steuer und Arbeit - 08.12. 08:00*
 
-Rentenreform: "Wenn vor Weihnachten nichts Gutes gelingt, dann lieber etwas Besseres danach." MDR.de
+Wie sich die Kfz-Steuer ganz einfach berechnen lässt ADAC
 
-https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTNOWXN1MGVuakZPcWlYX3F5c3ZPUGZZMG9LODFhOVZWcUVCRl8yZzIzRnRjNkZkUXd5Y09QMGYzZzkwMnl1Yk5RYnpyWm50aVZEajMyNV9hQWd1a3gwblV5Tms1ZXl4REZSandTeFQzVkFMWS1leFJ2czZSZW9OUlFhWWZhM2pnZEhhWEJQVFR1NHYwcDJHS3F1c3hnbnh2eVFmdQ?oc=5
+https://news.google.com/rss/articles/CBMilAFBVV95cUxPMjFRSFg5VTNpY0lsTlhFbUFQVXdPRGdQOEZLVWpQaWdzd25ZbHpkczMxNUdXb1RLbDN4dHRGS0xhRzg0ZzJucjE0VVVOVVVwVDd0VFF5VUVQS1dsM2Q5OFRqR3pHVTFBcEVPVmNLVDI4OW9aTVZsMDdtdjc1YlFETzRlaElNblo1Qjh5ZUE5UURCNW95?oc=5
 
 ### Grundfreibetrag: Ab diesem Einkommen muss man 2027 Steuern zahlen - inFranken.de
 *GN Steuer und Arbeit - 08.12. 07:39*
@@ -949,50 +1005,29 @@ Leere Stadtkassen: Neu-Ulms OB Albsteiger spricht offen über höhere Gebühren 
 
 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeXBxUkVmNWhObmxIR1Y5SktSMFlNeC1pU25FODVLaG1RU1BMSGpGWE9HSFh2aTFFWVJJZjBQRlJWdEJ5STU3WTZsc2NfVzZyTkJkSXhnS1F6R0xFdGdKVC1iSjUtMFBPNUVMblhtalN6dXRkbVFCVFVsMWRncWFYOGFWdUpvUHI2VC03aHcxN0RhODVDeXI2R09QalpDanhfWVR5R0V5SW1PaE84LVRiQW9kSDZ4RVI4ZXZsa3Rtb2pPakpnclR4QQ?oc=5
 
-### Steuergesetze aktiv aktualisieren und richtig verstehen. - Vietnam.vn
-*GN Steuer und Arbeit - 08.12. 04:35*
-
-Steuergesetze aktiv aktualisieren und richtig verstehen. Vietnam.vn
-
-https://news.google.com/rss/articles/CBMie0FVX3lxTE5BU2I3VWlWaVJEcmE0SGd1eC1EaUh2YW5zOThMWXRhdWl4c0dnRkFBaFd0UktnbnpfZWEtVzkwZkg0OGRUM01xQlktN0kzc3NfS0JDUHhhWlJtZS1aY3VFUXdUMHdsSU9xYV9adjh6aWY3b1dKWGFKdmZMNA?oc=5
-
-### Wohngeld-Kürzung 2027 wackelt: Zwei Ausschüsse wollen den Plan stoppen - Gegen-Hartz
-*GN Bundestag Gesetz - 07.12. 21:34*
-
-Wohngeld-Kürzung 2027 wackelt: Zwei Ausschüsse wollen den Plan stoppen Gegen-Hartz
-
-https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUNMOFF5OUk4QkU0WnB4cl9PV0ZGeTljaTg4cUo2N1JoS1o2R1A3OVdjUU9vLUN6RFczenZiYjZpQnlqY29DdWtsRmt5UXlmb2UyNkR3UnNNN3QyaDIwQldXakZfQjdFakpaVU1tX0VwODFIdnVDRFRldXRxcWs2bFFLV3pVSXN3d2RHZHlycEZzWTU0dnhHUEJyNjdQZ3hJdE1uSENB?oc=5
-
-### Grüne fordern 100-Millionen-Steuer - Steady
-*GN Steuer und Arbeit - 07.12. 15:26*
-
-Grüne fordern 100-Millionen-Steuer Steady
-
-https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEFDRk5ITXdYR0xBR2NDZDd6VVh0UmxQWEQzOW1GNjF4aExZaXZjcWxOYXkzQ19XZzE5TXduRDRyc09VdVhMTndLODhYWC1ET0V6RmNvUDZ4akVja0FGWC1hMjdxaFNHTEY2cy1rdEw3aXJ2WlFOMzI1ZnZnQzRaU0ZWYXROeDRvZ3c?oc=5
-
-### Winkel und Hoppermann sehen „kein Fundament“ für Rentenreform - FAZ
-*GN Bundestag Gesetz - 07.12. 14:07*
-
-Winkel und Hoppermann sehen „kein Fundament“ für Rentenreform FAZ
-
-https://news.google.com/rss/articles/CBMitAFBVV95cUxOblhBZU5hQ3M3U09DdUhLRmh2VWxfZFVxQmcyaTRZY0pGWWxOaDBlSzBFb08tQnJScktvMUpyNXdTSmNXeGhmZ280d0FJQ0VfYXNlM3NlTE5xVjZhWVEyOVBWaWM4eFVRTHQ0ZERHRHZON1NiOTdEMmJCVFdFUG5fdFJ0YnhaalZMSjQ0bVNrZzBZMXRWamN0MU82WnhEa056RmpLZzg1TnNaTExJWkJjaDcza18?oc=5
-
-### Steuerstreit entscheidet über Entlastungen zum Jahreswechsel - Ihre Vorsorge
-*GN Steuer und Arbeit - 07.12. 10:11*
-
-Steuerstreit entscheidet über Entlastungen zum Jahreswechsel Ihre Vorsorge
-
-https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjZSMU5MaXFTUVNtblRYeWlueUd3UE9XNjVNc0dZQ2pmVU1Vai1ZeTBMVTQ2MGdCNTdYT2EyVUw4YmxkU3MzRUJsR0RiM2g4Sk5uYUF2bVBETEUxR29BSjBTcUZpZ3pQbE1QUzV5NHBfWGtlZTVaazZGb3hlSFJneGcya1BvTV9CckFEMTRqQVlYUmduRmpEa0hucHhiQTRoSTNZTVZHTWZtZHVpelV4eg?oc=5
-
 
 ## Foerderung
 
-### EU- Energieeffizienzrichtlinie wird umgesetzt
-*BT heute im bundestag - 09.12. 15:30*
+### Energiepaket 2027: EEG, Netzpaket, Netzausbau - Cleanthinking.de
+*GN Bundestag Gesetz - 10.12. 12:36*
 
-Wirtschaft und Energie/Ausschuss Koalitionsmehrheit aus CDU/CSU und SPD stimmt für das Energieeffizienzgesetz der Bundesregierung und damit für die Umsetzung der EU- Energieeffizienzrichtlinie.
+Energiepaket 2027: EEG, Netzpaket, Netzausbau Cleanthinking.de
 
-https://www.bundestag.de/presse/hib/kurzmeldungen-1244324
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yV05aS0l3NUdXOTBMNUNIaXBWZklQdTkxUUItU24waGpwQVB3eFl1REZ5MEFXQU1Fa0FEZkFURmtxY1o4V0hRYncyS0VMbGJHNkdPRGJwbm16VE0?oc=5
+
+### EEG 2027: Alle Änderungen im Überblick - Cleanthinking.de
+*GN Bundestag Gesetz - 10.12. 12:00*
+
+EEG 2027: Alle Änderungen im Überblick Cleanthinking.de
+
+https://news.google.com/rss/articles/CBMiT0FVX3lxTE93Z1hSSjRSbWFMQVNadE02a25kNUxleG4zWW83cHU3a2JITkRJY1dES1FrZXVSdldnd3ExQ0x3eHRqNkduQV81bDh3XzFNU1E?oc=5
+
+### Interview - Energie-Expertin: EEG-Einigung eine gute Nachricht - Inforadio
+*GN Novelle Reform - 10.12. 08:05*
+
+Interview - Energie-Expertin: EEG-Einigung eine gute Nachricht Inforadio
+
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNlVkUW1uZzRJWGZsejRlS0VsZV9CNktsMmx0a0tnekpTMi1BbTZfYklzWG5xank0cVVOMUszVWVfSjQ1QlNBNllXdVJPYXUxc1o1N0RFMzB4d2lJQkVCTkdpUk5CejEzSW4wbVVYTEZ2Z2FoWlc0VDlILWtlUFhlSVZ5Y3lQRlZBTl9YOER2SDIzTXVVMndOaGthSFJtSHlhMHNKTzgtVW4?oc=5
 
 ### So beantragen Sie online die Förderung der Bundesregierung
 *BReg Artikel - 09.12. 11:00*
@@ -1001,12 +1036,22 @@ Käuferinnen und Käufer von Elektroautos können bis zu 6.000 Euro Zuschuss onl
 
 https://www.bundesregierung.de/breg-de/aktuelles/e-auto-foerderportal-2403088
 
-### Reiche verliert EEG-Machtkampf: Diese Änderungen gelten für Solarbesitzer ab 2027 - T-Online
-*GN Bundestag Gesetz - 09.12. 02:12*
+### Kulturbauten-Initiative: 50 Millionen Euro für den Erhalt des kulturellen Erbes – Staatsminister Weimer: „Denkmäler sind das Gedächtnis unserer Nation“
+*BReg Pressemitteilung - 10.12. 17:16*
 
-Reiche verliert EEG-Machtkampf: Diese Änderungen gelten für Solarbesitzer ab 2027 T-Online
+Rund 50 Millionen Euro stellt der Bund für die 15. Auflage des Denkmalschutz-Sonderprogramms bereit. Die Fördermittel kommen zahlreichen dringend erforderlichen Sanierungsmaßnahmen an kulturell bedeutsamen Denkmälern und historischen Orgeln in ganz Deutschland zugute. Die Vorhabenauswahl erfolgte durch den Haushaltsausschuss des Deutschen Bundestages in dessen gestriger Sitzung. Staatsminister Weimer: „Mit dem Denkmalschutz-Sonderprogramm investieren wir gezielt in den Erhalt unseres kulturhistorischen Erbes und stärken zugleich die kulturelle Infrastruktur. Dass wir mit dem 15. Denkmalschutz-
 
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdEgxU2NBckpFdlNCQ1NmQzlCamI2LWl3LW5CeHlBcFBUQXJUMXM0dFlMbWNBN1pxSzUwemNudDdWN2FSYmhwbndtSnk4VzlXVXhNaVh2TGN1d0xBejhZdE9tMEpURnRRT0xVaEE3SHhRRktzZ1hwNHU3WklDczZkU0ZMakFYRi1ZRGFjMEhfdHMtdVQtdkp0N3ROWW1WMTRyclJKTlpnM2t2SnM5OENEMVFpSEVNX0ZBY0tjMGlmaXVNVzlsSGdGb1BKaU9HWl9v?oc=5
+https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-50-millionen-euro-fuer-den-erhalt-des-kulturellen-erbes-staatsminister-weimer-denkmaeler-sind-das-gedaechtnis-unserer-nation--2465958
+
+
+## Arbeit und Unternehmen
+
+### Job-Sharing / Arbeitsrecht - Haufe. Intelligenz, die bewegt.
+*GN Recht Fachpresse - 08.12. 03:56*
+
+Job-Sharing / Arbeitsrecht Haufe. Intelligenz, die bewegt.
+
+https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdhWFJNY3JYSnhBQ3VyR3U3TGNRTm91WkktZ0YtcTZHLTJhV1dMX0JYZENQd3ZSdEF2aWNpbl9GZEpHZmRPZUhxdXA2eWRwUEN3MnRHSG11cC1nZVlyazduUEl1SWluRlBKNllYTW9VejJNZnZ1WmdxcWhDTVFiakRDSUJfUQ?oc=5
 
 
 ## Pflichten und Fristen
