@@ -1,6 +1,6 @@
-# Rechtslage 19.12.2026 10:46
+# Rechtslage 20.12.2026 10:50
 
-167 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
+178 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
 
 ---
 
@@ -18,13 +18,6 @@ Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vors
 
 https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSVkyeUF1c294V1duaUtlN3dnaDMtdGIxMVRmcFJ3cDI3NlZILUZSajhicG43Z0hwdmZZWm5EX2VGT0tmaENDd3ZaNldlVW1Gb2VWYWNrcVV5OFk0?oc=5
 
-### Kassenpflicht beschlossen: Was auf Selbstständige zukommt - Steuertipps
-*GN Steuer und Arbeit - 18.12. 23:04*
-
-Kassenpflicht beschlossen: Was auf Selbstständige zukommt Steuertipps
-
-https://news.google.com/rss/articles/CBMiywFBVV95cUxQSEhUWEd2d1p4NWR2QV95NWpHRi1pTkM3YlNnZV83S3gwWW1fZU5PWEdLRkJXZE1vZUk3T0ZpdUNybVllNG9weVhQX011OXl5SDNNSkJqbWpUMS13WkhiVEJwY2dRa1JSU1pleEE5VHE2Snp2dVg2TDhJSHM0SGhERGhoZlBuNXplTGhpZ3dBSGhOaHRyRFpkb1pQNWVwcml3b3ZFM09DemloUDJkWndQbVBfRkljcE5nTVdCTUJ4NmthZlhQUFczbWtKbw?oc=5
-
 ### Individualarbeitsrecht im Wandel: geänderte Gesetze, neue Pflichten, mehr Risiken - Das Arbeitsrecht 2027 - Anwalt.de
 *GN Steuer und Arbeit - 18.12. 17:10*
 
@@ -40,7 +33,7 @@ Bundestag beschließt Reform des Rentenausgleichs VersicherungsJournal
 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGE0WDVSaDJiN1V2TUJJSmNNcm5iUHd4cXhhWnp1aDRnOXd5Z0JoOXppRmQ4aUp1eXJkQkpHZlhZTzdJZm1CZURpVUtWeFBkcVg4ajE3eXM2bFlEZE5OM0x2bmpsbzI1RUNrSm9mbzR5bXYtVkV0SHZpdm1iLW00QzdqT09VTlJvcUJDbUlnaFNTV19JcUJ1TV83ZkdoQmY2ZnRCeHRoR2ZvcmJpdjlocE1WMkpLVVd1aEt6NA?oc=5
 
 ### Der Bundesrat entscheidet heute über Spritpreis, Solarförderung, Zuckersteuer, Alkoholsteuer, Pflege und Rente - FOCUS online
-*GN Bundestag Gesetz - 18.12. 13:34*
+*GN Steuer und Arbeit - 18.12. 13:34*
 
 Der Bundesrat entscheidet heute über Spritpreis, Solarförderung, Zuckersteuer, Alkoholsteuer, Pflege und Rente FOCUS online
 
@@ -57,6 +50,13 @@ https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUHZXNFBWbU42cFhGdHRBQmMzV2N
 *BT Drucksachen - 18.12. 11:00*
 
 https://dserver.bundestag.de/btd/21/099/2109982.pdf
+
+### Kassenpflicht beschlossen: Was auf Selbstständige zukommt - Steuertipps
+*GN Steuer und Arbeit - 18.12. 08:00*
+
+Kassenpflicht beschlossen: Was auf Selbstständige zukommt Steuertipps
+
+https://news.google.com/rss/articles/CBMiywFBVV95cUxQSEhUWEd2d1p4NWR2QV95NWpHRi1pTkM3YlNnZV83S3gwWW1fZU5PWEdLRkJXZE1vZUk3T0ZpdUNybVllNG9weVhQX011OXl5SDNNSkJqbWpUMS13WkhiVEJwY2dRa1JSU1pleEE5VHE2Snp2dVg2TDhJSHM0SGhERGhoZlBuNXplTGhpZ3dBSGhOaHRyRFpkb1pQNWVwcml3b3ZFM09DemloUDJkWndQbVBfRkljcE5nTVdCTUJ4NmthZlhQUFczbWtKbw?oc=5
 
 ### Verordnung über maßgebende Rechengrößen der Sozialversicherung für 2027
 *BGBl Teil I und II - 18.12. 00:00*
@@ -107,6 +107,76 @@ Typ: Verordnung | Initiant: Bundesministerium der Finanzen | Fundstelle: BGBl. 2
 
 https://www.recht.bund.de/eli/bund/bgbl-1/2026/384
 
+### Schutz für Eltern im Beruf: AGG-Reform verbietet Diskriminierung wegen Fürsorge - Frankfurter Rundschau
+*GN Novelle Reform - 20.12. 10:32*
+
+Schutz für Eltern im Beruf: AGG-Reform verbietet Diskriminierung wegen Fürsorge Frankfurter Rundschau
+
+https://news.google.com/rss/articles/CBMixgFBVV95cUxNakhEREhzWkcyZ1dDNjEtcXp5RXREY3JkV2RaYWk0Vkx4MFdEYjVQbXRaRmVDaEcwMURlYUx1YXdtZF9OUUZyNnNVck9kcWZDN2ZLZWZiR01JMndUWGUtSzFtMGdVaC1nekdZQVdRYndtWTdsby1lcnZoMnE3bzM4Rm9pQllhRmN0ei1pa0pRR080Q2tqY19odmRxdGpfMnlieTM3Rkk0MmhqaHpPc2ZSWGpjODV5VF9JTVVIYlFlSnNiRUM0UUE?oc=5
+
+### MDR aktuell 19:30 Uhr - Bundestag beschließt Reform des Mietrechts - hier anschauen - ARD Mediathek
+*GN Novelle Reform - 19.12. 22:45*
+
+MDR aktuell 19:30 Uhr - Bundestag beschließt Reform des Mietrechts - hier anschauen ARD Mediathek
+
+https://news.google.com/rss/articles/CBMilgJBVV95cUxOUS1USHZlQVJlWHFjaEkwU3IzeFo2TVZtbFNlWUhCMFFYanlJNWZEMVpBUmUtNnhOeGxadm54TDNnOWVISWNFU1Vmakg4VGxvQWl3MG1hbjhNVzBfLUM2WE1DbmZOZ25wYmVTOTNRbXFsWmZPbGN6Um5zb08yTWFBMGdLbEdWVlJTMWlqOWJIVTczcFBiT3JkbVpSV0tPMnR4S1ZwSl9CSFVwNFZadXZuTjVPY3hybjltcjJtYXNNMnJ0ZkRhc1BYNS15c3JRSVZIVjB1VGE1dGpiWW5Na25Cdm1RT0htWmIzZ29abkJzb0ViRmptUW85aTcxZzZWNGdEY3AtYnZIMXdTSUlOUWZSR05USXV5dw?oc=5
+
+### Herrmann: Erste bayerische Modellregionenverordnung tritt in Kraft - Aschaffenburg News
+*GN tritt in Kraft - 19.12. 21:19*
+
+Herrmann: Erste bayerische Modellregionenverordnung tritt in Kraft Aschaffenburg News
+
+https://news.google.com/rss/articles/CBMixwFBVV95cUxOVlBva2FBMWNFTGRMckpCTkJFZFZZcEdIeVEzR21IYnE0d2FSZFpzTUx5MFV0TE5PVkhNZGdvX3lyd3BTTm01UVZvM1NkSTc3V2NUOFhwdXFvNHllaHBQUWc3MUc3SVN6UERSZERxWXYtUk51bWpnRzFFcV9GMDd1QW55bWVzT1M4OWZJOVNGVE56VWJYU2NjQnlIeW5WOEdqN3JOOTJfN3ZBZWdIZTY2aERaZ0I3YnVfVlJDdm1HQVdJamJ3UmMw?oc=5
+
+### Streamingdienste: Bundestag beschließt Investitionspflicht in Filmstandort Deutschland - Deutschlandfunk Kultur
+*GN Bundestag Gesetz - 19.12. 20:27*
+
+Streamingdienste: Bundestag beschließt Investitionspflicht in Filmstandort Deutschland Deutschlandfunk Kultur
+
+https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUZBTkdLU3FodE1xeG9qNHNJMks5QlFYY0NOOVhWWVc0UjAzUEw2cW13dnJNQUlFc2RIVUFtUmxFRXNFRHdEZzZ6UEJKQ0k3OVF5OGtIOVg3SzNHX2RZRWZ0Q01BdGpPendXRUxxTmtWNEZYbzVMalZScm5qMVBLODFqWXhpSkxqSU9qNmhEemdreWo5X0dRaHJMOUpYRzhWSmk4ZXpKQjBQbHdMamI3cEhYZk12MGVXTmQ0c3NuRnRYUlZNX0ZmWHQ1cDk?oc=5
+
+### Tierhaltungskennzeichnung: Bundesrat bestätigt Aufschub bis Oktober 2027 - food-monitor
+*GN tritt in Kraft - 19.12. 18:23*
+
+Tierhaltungskennzeichnung: Bundesrat bestätigt Aufschub bis Oktober 2027 food-monitor
+
+https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmpfZW5HRGVEV1FmVnlQdkxmYWhKRHlNeHRPdE5fTG00SU9haGxYTDBfekwzWnR2VlFBS1ZEcFFNT2hPV3lQY2JWblFpRV83bTNxODVlWUljU2dpMi1UU2JLTW0wcTVwWmhzdmNzMEtLWVdBSURDQTd6Y1NBTFA2ZkxwWHhNeEpmRG4yRGZUU29VRktoWDlUSVdKYWtqMXJUdGdhTUg0N0N3RG8wVGc?oc=5
+
+### Vorratsdatenspeicherung: Bundestag beschließt 3-monatige IP-Speicherfrist - TARNKAPPE.INFO
+*GN Steuer und Arbeit - 19.12. 15:47*
+
+Vorratsdatenspeicherung: Bundestag beschließt 3-monatige IP-Speicherfrist TARNKAPPE.INFO
+
+https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnBENVFXVHdldW5xYzJUMy02WVczbE80b3E1THcycnNUVzFEUThMN3lONk41ajhHLVVHQ19uQUllWlpPN0szMDhGQ1Zub3JNLVYxbU1KU3pVNVBKY0hEc0Uxd0kxOVNXVDAwQlpXYi16WHZ2dmtqYnZ4RUxtQWlhcW40dDdYWVdpZjlfR2tkNVQ5VHlIRFZqS2JQUQ?oc=5
+
+### Bundesrat gibt grünes Licht für Pflegeneuordnungsgesetz - Care vor9
+*GN Bundestag Gesetz - 19.12. 13:31*
+
+Bundesrat gibt grünes Licht für Pflegeneuordnungsgesetz Care vor9
+
+https://news.google.com/rss/articles/CBMikgFBVV95cUxPaFlBTmstTW5tWlhNeGhzZVdpVFVTVE1HNC1PSVluZmlMdXJqbDdLRUdicjk5enVtNHBzODgtMjVOcWl2d3JSU3JMR2MxNGhVdzc5ZTlFVk8zcFdCand5QTlOdVdsZlh1dUFLOV9WMEVSTWdGYTBLOWlSS0RjcWI4djYtU2Q2Y3k2SHBKeHdoamNwdw?oc=5
+
+### Bundesrat stimmt für Jahressteuergesetz 2026 - STB Web
+*GN Bundestag Gesetz - 19.12. 12:34*
+
+Bundesrat stimmt für Jahressteuergesetz 2026 STB Web
+
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DbU1wTndVYUhram9pV1hEVWhYNDZfMnpVbndHcFh1NlplemQwRE5PRnhsUm9kVVRDdUJJT0d3S2dTY21UVk9zNnJZOTVrTEJFYUJIcExVdWJ4SWRm?oc=5
+
+### Todesstrafe - Seite 4096 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
+*GN Recht Fachpresse - 19.12. 11:55*
+
+Todesstrafe - Seite 4096 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybG1jemcxUzB1c0FMaUJHeEJmMi1BLTE3YXBUUFdvN0loUl9Cem5XMlNtTGJNR2dlaXRwUWlGN3k2M3V2UXhwYjdtZURCUlZQclRwUHd6MGwwODRSbTI1THI3NWxmU1N5aG9jNlZB?oc=5
+
+### Haushaltsplan 2027 beschlossen: Hoffnung auf sinkende Grundsteuer in Bensheim - Bergsträsser Anzeiger
+*GN Steuer und Arbeit - 19.12. 10:40*
+
+Haushaltsplan 2027 beschlossen: Hoffnung auf sinkende Grundsteuer in Bensheim Bergsträsser Anzeiger
+
+https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ0NCZmpyZklURHBwYXNRZHJNWEx1MjVNUUV4VS0xX282VVNWMHdtWmlKS1hRV3hQZHZKQkZZb2o5VW1OQW1QWEc0V1R1SFpvQWN5VEFGRi1LdGV0d2xISWFsM2RNbUthMWlzd1NTNi0yeUZaZEhDZzZjYk9Ja2JxOXIyU0VWdUR6MXZjcjBsbGFTSHM3Tl9ORDhfNFdaay04OU1EdkJ5N0l4bFdxenRXQmdfZkMySGsxQU9PMmQ0ZHdnN2RwYzVYV3Z1OVg0SDljQ2JUWWI3NzhCM1BmX2g1OTQteHZFMzA5akVHOFk0ekVTRGNERlM0bQ?oc=5
+
 ### Haushalt 2027 in Espelkamp beschlossen: Grundsteuer und Gewerbesteuer werden erhöht - Neue Westfälische
 *GN Steuer und Arbeit - 19.12. 09:33*
 
@@ -114,33 +184,19 @@ Haushalt 2027 in Espelkamp beschlossen: Grundsteuer und Gewerbesteuer werden erh
 
 https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaXhnajV5RmhrMERhcWpMS1JHWm1RcGlVcHBmN3h4WDQ1XzQ2WVRrcU9jWmdkV3paOUpGYk5IYTF1Y0RyV054LXZucjU5YmtlVkNMdUpIa2Z4a1VvNmhWdnhGNWxKSzlHN3BkMWJHbTdXbDF2LW96aUFETWwtU3UyY051YktWYWxYa2VBVGhMdkhSX3ROSDVCdm1UNTR6c19DeUFYSFAtNmljdVdwZXAyemV3SGQ4ZUlaNHVVYWdQT29PMUExQWVvSGJpT1hyM3NzbGs1UzRVUkRrYTBpbjc5eWZ4VjZqSDZpWUE?oc=5
 
-### Strafrecht - Urteile, Gesetzesänderungen, Nachrichten - Seite 826 - Legal Tribune Online
-*GN Recht Fachpresse - 19.12. 06:24*
+### 18.12.2026 | 1071. Sitzung des Bundesrates - Bundesrat
+*GN Bundesrat - 18.12. 23:42*
 
-Strafrecht - Urteile, Gesetzesänderungen, Nachrichten - Seite 826 Legal Tribune Online
+18.12.2026 | 1071. Sitzung des Bundesrates Bundesrat
 
-https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2NZS1dfMjNEWmRoR1RSY3dCQ3ZuZmtsZ1J0Mm45UExkMXQwYjlNYXVjYmNvcmYyb05SUk9wRTh5ZmlsQTdSZk5lVEdfR1c0QWhKRmZHeFJvMWJEczV1ZHEwMThUdk5DZE1CTHJTLUlvRXhKVnpERUFYZEVlV2lIakgyM0RBM3dLVVlqMkVkeG81ZkVRTWMtWg?oc=5
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUFNrX1YzWkJGSEF6X256aFdZVTluTjJJSHFLVEQwNV80cmJaYUNfcmNnbmlhMHlaSmJoYzc1Tk93RVdaRHVScHNZRFhsTkNpbW5FZHgza3pwb3EtemZqRklVdjBieUk?oc=5
 
-### Streamingdienste: Bundestag beschließt Investitionspflicht in Filmstandort Deutschland - Deutschlandfunk Kultur
-*GN Bundestag Gesetz - 19.12. 04:02*
+### AfD-Ministerpräsident im Bundesrat: Wüst setzt auf neue Hausordnung und schärfere Regeln - fnp.de
+*GN Bundesgesetzblatt - 18.12. 21:08*
 
-Streamingdienste: Bundestag beschließt Investitionspflicht in Filmstandort Deutschland Deutschlandfunk Kultur
+AfD-Ministerpräsident im Bundesrat: Wüst setzt auf neue Hausordnung und schärfere Regeln fnp.de
 
-https://news.google.com/rss/articles/CBMizAFBVV95cUxPeVlIay05QTBFaUhZR21hLUFSejYzOWZIdE5XT0Y1QmtLMERCMm5ZTUpOaUp5YU5ORXZNRTVnM2hGTHhzeUpONEQ5czdpTGlaRmNUcURpUVUwYThGQVdIRVNOOGFuTmRaaXI0X2lQanZ2UkMzbXRfdDY5Szg2SUtqSFF0dU8xcHlVTlJXa0lvTG5aTGRaZFVsSFp2WDlobnpQNUM0S2VqVHVtTzhINENrTTQyT3NDQTA5TV92aFlka0JrOXQ2eEhrZEptUzc?oc=5
-
-### Tagesordnungen & Termine - Bundesrat
-*GN Bundesrat - 18.12. 23:34*
-
-Tagesordnungen & Termine Bundesrat
-
-https://news.google.com/rss/articles/CBMidEFVX3lxTE5XYWxUUVpUQmwwRk1DYlJYWGM4Q0FtZDZxTGoybnBQaHE0REw2aW5Ja2djTHlERXJQaS1WQ1BBN2pvblJLSk9wbHFybXAtSkhyVkUtM0QtUW9LdXc1OUhvb0JvMzFZd2dhbDFTWkNSNHhjcFlY?oc=5
-
-### Berlin - Bundesrat verabschiedet Führerschein-Reform - Erwerb soll bezahlbarer werden - Deutschlandfunk
-*GN Bundestag Gesetz - 18.12. 22:00*
-
-Berlin - Bundesrat verabschiedet Führerschein-Reform - Erwerb soll bezahlbarer werden Deutschlandfunk
-
-https://news.google.com/rss/articles/CBMitgFBVV95cUxNTC1hdzRiSE9ZbUpfYlk0OHdTSWd5elpiRUtBWko5LXFWUjN6QlpwMWVvNWY5R3hvbzhXd1RiQldFNkQzYmpJTVRYS25lME9nUm44OUFmWlQwX0g5OW9RWlY1Q0lnR2xwNVcyaDdpTXMtck9HMFZ6REFubU1QT1dzLU0weUpRNzRxSDR0cV9SUlIxSGR1MkF6enVSWW1JUzFiQmhUX0dYYVFjNDRLYW1Zd1FkOWVzZw?oc=5
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTB4UF9zUE9iQlpndEpFYmE2M1ZmeE1pdFd4TlBDeXQzSVl3TDRKcU82NFhfTzQ4ZmRoQzhJY0wzSXpmVnFYUEVHQ25XTTdyS0lSX0FiYW9ub1JmMEpMNWd3MHUtTUFJTXZnaEhuZG9pdFZJa1MzcjZtVlo5T2NZOWxMQ0JzQkp5bTMxME1pR2FJNUFILXV4N3FNc1ZHb2diQ2ZRcDBITUFlUV9Ud1E?oc=5
 
 ### Bundesrat lässt PNOG passieren – Rettungsfonds in Beratung - kma Online
 *GN Bundestag Gesetz - 18.12. 20:14*
@@ -162,27 +218,6 @@ https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTE4LUp5U3NIWTFxX2FxdF9WVzB
 Termine - 1071. Plenarsitzung Bundesrat
 
 https://news.google.com/rss/articles/CBMif0FVX3lxTE10TzZVbkxKcGZwNXo2MnJiSm1XbUtmQXc3UUVQZnZSOUFmUEdHMy1LMDVyUzZpd2ozWXEwbjdlVVhoUnZwdE1ONHlpMFpSdWh5YTBpSDA4ZUl3M0YtcFF3MXhGeE04eEdvaVM0bExJaUdRTHVsRjQyc3ZKYTRIcnc?oc=5
-
-### Berlin - Bundesrat macht Weg für höhere Strafen bei K.o.-Tropfen frei - Deutschlandfunk
-*GN Bundestag Gesetz - 18.12. 17:00*
-
-Berlin - Bundesrat macht Weg für höhere Strafen bei K.o.-Tropfen frei Deutschlandfunk
-
-https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXZwbXY2UDQyQUdZMi0xXzFQNG12Y0VIbHI1ZDNlemx4YXVvWWZDQ1pERk9naGVneVptVk9qOWxKMmxiTU5SdzVORGdMVklEWWdpb1NLbGZsZGg3X1RHSnR6TE1rQU16XzRObGdaY082NndZelZZZWRKX05Sck9acDJUVllPU3kyZDRfQXRzUXJHejBfenR1cUVFMTRzTlZSUnM0?oc=5
-
-### 1071. Sitzung des Bundesrates am 18.12.26 - Beschluss - Drucksache 0637-26 - Bundesrat
-*GN Bundesrat - 18.12. 16:49*
-
-1071. Sitzung des Bundesrates am 18.12.26 - Beschluss - Drucksache 0637-26 Bundesrat
-
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdzJIWE9xQXhmWkpEN0VhYTdDMGlMMzJzd3JQYVV5b1VyMGNkNnpIX1c3eXJ5WUNVN0VtRXN3aGxXZ2RLcXUxQUNKVnNFY1loTTN4LVUxeHdCelpHNW9wYXp2SThTaFF4V0o3ZTBVMFFkRS02ekdvb0wxcGNGYmpnN2JUOXdYb2VYTHoyb3JpMldSUEc4MHZ1cGxKcEFZUXhXb29WTHRfa2p0Vms?oc=5
-
-### Fahrschulen: Bundesrat billigt Führerscheinreform - Bilger: Kosten senken - DIE ZEIT
-*GN Bundestag Gesetz - 18.12. 16:32*
-
-Fahrschulen: Bundesrat billigt Führerscheinreform - Bilger: Kosten senken DIE ZEIT
-
-https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmtmRTNtMnQwZ2JNZ2dIODdpS3Z0SHpXdTdYVXNnWHdZVzI2d05VV3RYT082SENTN29lVC1XeXRzMlZwQTgwdHRwWVJTYk94ZzVTWDhqY0l2X2pDV3U1SFJDaWFLOFViNmtMOGcxeUNfelJWRkhmaDJrVGphdjFvTWx2SkhlYnQtTUNMR0pZN2F3U2E2NEFEMTBn?oc=5
 
 ### Von Agrarprämien bis Zuckersteuer – was der Bundesrat für Landwirte beschlossen hat – und was nicht - agrarheute.com
 *GN Steuer und Arbeit - 18.12. 16:07*
@@ -219,13 +254,6 @@ DFB-Bundestag beschließt Reform der Regionalliga tagesschau.de
 
 https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4M19sc1NDNUo3VjVRcklQV0RsZVhTeS1YeU5PVzRSd04yZkI2ZWhiU0dycy1VMklHZ1FNUS0zQWx2ODBWVHA1SUluUmZZOWNGemk5ekduTUZsVGtwNzd3?oc=5
 
-### Neues Gas-Gesetz tritt in Kraft: Verbraucher dürfen jetzt vom Gas getrennt werden - T-Online
-*GN tritt in Kraft - 18.12. 15:11*
-
-Neues Gas-Gesetz tritt in Kraft: Verbraucher dürfen jetzt vom Gas getrennt werden T-Online
-
-https://news.google.com/rss/articles/CBMixwFBVV95cUxOOVhMUXk3dVhKYUE0cGItSVZFTExTYnBzM28yVGhUZkprZTdDdjNhSHlSdm1CUTFiWXhNT0xidll1bEI0WDBoVXZGMzJfUmJfWmR4X0FGc3BzX28yN1dXNUFXMThtZUxZaFhYT09NMFdqcVVHT1UtME9MdWc3YlY5R2U0LUhuRURCV09XWDVyU21pcmlrVHRXeXE0dGR5SlMxbl80LUtqRkFXNnFLN2ppa3g4TjNmcktRNElhMXhMdjVnd1poZHdn?oc=5
-
 ### Ziele bei der Reform der globalen Gesundheitsarchitektur
 *BT heute im bundestag - 18.12. 14:58*
 
@@ -233,10 +261,17 @@ Gesundheit/Antwort Die Bundesregierung verfolgt bei der Reform der globalen Gesu
 
 https://www.bundestag.de/presse/hib/kurzmeldungen-1246428
 
-### Spritpreisdeckel bis Zuckersteuer: Diese Beschlüsse hat der Bundesrat gefasst - Tagesspiegel
+### Neues Gas-Gesetz: Verbraucher dürfen ab jetzt vom Gas getrennt werden - T-Online
+*GN tritt in Kraft - 18.12. 14:24*
+
+Neues Gas-Gesetz: Verbraucher dürfen ab jetzt vom Gas getrennt werden T-Online
+
+https://news.google.com/rss/articles/CBMizwFBVV95cUxQZXlzZWdKU1BhZGNyYVRNVTJOODVyUS1NM1Zfc0tKMUlFallPaklqRV8yajJzdEM2NjB5eUJuYTZ1ckl5X0d2NVY3anRyc1NXTWI4LUdHVGVLaFUzeHBjdmI3Y2pJUHUyRE9SaGZBdFlNOEdGbkRFUWV1SmMzS3JDSGdfdkYzQVJFNzNWRWJwMmFFcGV3aHVkc05DeFhHQ1NDR1c0QTFDbVQ1WXFqTjdOcW5RczU5SkpVNU1yWkY5WnEwTERrYVBPUjNwZ0lfMjg?oc=5
+
+### Spritpreisdeckel bis Zuckersteuer: Diese Beschlüsse hat der Bundesrat gefasst - Der Tagesspiegel
 *GN Bundestag Gesetz - 18.12. 14:21*
 
-Spritpreisdeckel bis Zuckersteuer: Diese Beschlüsse hat der Bundesrat gefasst Tagesspiegel
+Spritpreisdeckel bis Zuckersteuer: Diese Beschlüsse hat der Bundesrat gefasst Der Tagesspiegel
 
 https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ2FjakdVYkNhb2FJQzlkcUR2NWZZaUk3MUpKTkNRMXYyTUR1QVM3VDhxVGlmckhvQkhDbkwzck9MMVE3b3djbHc5WkZ1MWoydlFZUEhra3FxbnRMNmFjTDZnak40ektfTHM4VjRvU2FEUzhsQVNaS3lEZ1lHZFVUVnpxZ3k3TUp0Q3l4YnhFVEZpVzRyYnR1OXU1OHl1WUZKcWxraWsyalFpOVB2V0RLejcxVHJmc0JaNjhlZjNscHdRaWdzMjJvaGFzRGZsMDQ2SWc?oc=5
 
@@ -253,6 +288,13 @@ https://news.google.com/rss/articles/CBMijAFBVV95cUxNNFZDWnBHVzVIblhreWtlUE5FYzJ
 DFB-Bundestag beschließt Kompassmodell: Reform geglückt, Bedenken bleiben - Sport - SZ.de SZ.de
 
 https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGpia1U5RHhONTF5Z3hEaUs4SDRWa3NRZUFGdmhjVG4zS2ZjMFJhNGhwRDRTM2ZvVzUzLXMwRGdpV2lDQkdhcXFzN3hGb2VmeWRUVGFybHFkeV9tLW5mUzJQYVdLbVgwUGRYZlJkZHJiTUxWTTFKc1Z3Vk1ZeTFJMHdCNWJLOEVFSUFSMVZWcw?oc=5
+
+### Verfahren BFH - IX R 10/26 BFH: Zugewinngemeinschaft , Grundstück , Ehe , Vergleich IX R 10/26 - Beck-Online
+*GN Recht Fachpresse - 18.12. 13:53*
+
+Verfahren BFH - IX R 10/26 BFH: Zugewinngemeinschaft , Grundstück , Ehe , Vergleich IX R 10/26 Beck-Online
+
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdEVweG5Kb3JkUG51TnZzWFY2LWlCR3FObzJRZXctdlVrS0UxU2s0RGRPZ3FDY3pMV2VMY1lHV2piaTJYTThFVUxrSVFfS2FoSFVONUw1VmMzeWU1bGdzVTBNNjFyRjRxYWJVdXlHaU1tMmxiLUtPM2VoT0NFM1hHWExySXp4UTZDbFcwLW5MUFVTZW9XY3ZDdmpoMHZyNW9UM081Z0t0dlBndVoxMGVvaF9RX0hhZTROUl9J?oc=5
 
 ### Pflegereform beschlossen: Höhere Beiträge für Kinderlose und Gutverdiener - BibliomedPflege
 *GN Bundestag Gesetz - 18.12. 13:41*
@@ -275,12 +317,12 @@ https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYWZMWU4yRkZkMmFWa3RMUV9OeFR
 
 https://news.google.com/rss/articles/CBMitwFBVV95cUxQblEtWnpTbmROVWV0SGVTQnktbUVnM0k3djJEQ3RsUjF5by0xa2ZnLWZ3RnMwVmJsM01CU0w5bUctdmNxWWdXYmhGWjFXdkxJMzJUVkhBUWEwVURWQU95UnVBM1UxUDk2dU1Xc24wb2ZTZUhjQ1hicjlzUkxlQmxkZEpiU0xRQ3VWZVdGNkQzaTNEM2F6SDVZZ01ab09VeHVta2hwM0d5VS05X2RWbTJoRURLbVZ2VjQ?oc=5
 
-### Abstimmung: Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen - DIE ZEIT
-*GN Bundestag Gesetz - 18.12. 13:07*
+### Bundesrat beschließt Stromsteuersenkung und Zuckersteuer - Yahoo! Finanzen Deutschland
+*GN Steuer und Arbeit - 18.12. 13:12*
 
-Abstimmung: Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen DIE ZEIT
+Bundesrat beschließt Stromsteuersenkung und Zuckersteuer Yahoo! Finanzen Deutschland
 
-https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1piLWxaaXFFcEJXNjZnZThvdjBtNHlXb2k0SGtmUUJVMWJOLWYtajA1aHJlVG9TdHVUaTJaNjQzUURlT0ZsYlhYMVl5amoyamhrTTV3SzhnWkxaaTlLdlMzRTFqcXhDb2dhakwzUmMtY0dYck5KRVVqemN6OWZFQ0JuSE9oVWUtd3BObzVyRG4ycUtsb21qMHlDLWFhbDQ1dkVxYklJd2V1UnNHbEFDSWxR?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2k1S1ZiU3NMSlFmb0ZmUDgzSUc3cGc5MGdJYzh3R1ZfU1ZmbmtEY0taeENOSmZ3anJSLVdMUnVSal81NV9rekxZcjNjWHFSN3NOZWRPckJlRVlWMXVDd2FBVFdQd0ZMMUU3OEpkQkw2V1RnZnA1YTh1eTZqTEZCcUxNZEE0eEZINjVrV3VVa2pneG5pNllpR2pQV01Eemx1NjJfRVJERHFnd3hhdXlOSHk5bw?oc=5
 
 ### DFB-Bundestag beschließt Regionalliga-Reform - MDR.de
 *GN Novelle Reform - 18.12. 13:00*
@@ -288,13 +330,6 @@ https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1piLWxaaXFFcEJXNjZnZThvdjB
 DFB-Bundestag beschließt Regionalliga-Reform MDR.de
 
 https://news.google.com/rss/articles/CBMiakFVX3lxTE5JUHl4NERKdzFhWjBWRnpHc3N0OWpwb3BGWUVVTkdiWEQ1d19DRktJUXRQZUs4UlpGQWJWR2Q2VW93Y242aEYwSFJlbW1PRnY1aWNqZVRRRXNLdWlIY0JwV3pGZVF2QjEzbkE?oc=5
-
-### Regionalliga-Reform – Zeichen großer Schwäche: Bernd Neuendorf und der DFB - nd-aktuell.de
-*GN Novelle Reform - 18.12. 12:54*
-
-Regionalliga-Reform – Zeichen großer Schwäche: Bernd Neuendorf und der DFB nd-aktuell.de
-
-https://news.google.com/rss/articles/CBMivAFBVV95cUxPU1BMUUJsU0dmUFlNeWR1TTRiVUxnYXZROWVNdE1UYmozWF9Nc19laWdVd2lkejRycHBNOF9VRVZxMHFtOWRtU2lIOEY3TDVBQURCckpaOHhpMi1VZ3JOb0V6RE5LcG5PTUhjTTVFNFRXWlRSOEZBZHR5bWtXcWdHTHJubXM0Z0preTIwcW00c01CMXNXZXhpNTlSRFVtSDRRUkYxVmtOa0dwZVpUN2plMFM0U0doUWVMTFAtMA?oc=5
 
 ### Energiepaket im Bundesrat beschlossen – Wirtschafts- und Energieminister Panter: »Sächsische Forderungen finden sich im Energiepaket wieder« - Medienservice Sachsen
 *GN Bundestag Gesetz - 18.12. 12:44*
@@ -359,10 +394,10 @@ DFB-Bundestag: Meister steigen auf: DFB beschließt Regionalliga-Reform Tagesspi
 
 https://news.google.com/rss/articles/CBMivgFBVV95cUxPSE1ORzU5MDdKSFRHYXJkdDZlSXdCbXhRb2R3bDE0M3FsYkI5bWdyejdDYi02UWNJcS13MGhiUDdFakdXbWdXR2ZRRHZOMnM0THJvSVJRY1I5YUo3UDRiT1R2aFM4Q3o5eWJHd3dSQVRPd25KcHR5bWxvLWhBbElSNXpIRkdMZG9IaUtaOHVwbTNHVW5RTzVJc2JGNnhBWDRRVzhuejkyajlNVGJaam1kNmx1b3pqd3NpajJ0ZzRR?oc=5
 
-### AfD: Bundesrat stimmt für Kommission, die Verbot prüfen soll - Spiegel
+### Bundesrat stimmt für Kommission, die AfD-Verbot prüfen soll - Spiegel
 *GN Bundestag Gesetz - 18.12. 11:16*
 
-AfD: Bundesrat stimmt für Kommission, die Verbot prüfen soll Spiegel
+Bundesrat stimmt für Kommission, die AfD-Verbot prüfen soll Spiegel
 
 https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaVdNWFUtUHVXdkVqNGlqRGthblIybDVKVXBFRDlET0hhSlJjcGlYaDBlZGE1empaajRKY1d2TXh0TGxoaHpSVnMxZVdIVW1CYXlSX0xkOVQ5akpzQkY2Yjk0SDRsLUNKcDVVekpkUTk1b0VUaGtzMkNmQmM2V2ZvZnlBSERoUS13c2g2TlRJRngtTXY1czN3eGN2c0ZtM255ZnhydFl0RWhVa2g5UXA2SmFRNy04WnNMSWdmMEpoUjgzRHhUMjdac084bHF3MU5JSFo5NWNUVmdhdw?oc=5
 
@@ -450,12 +485,40 @@ IP-Adressenspeicherung: Bundestag beschließt umstrittene Vorratsdatenspeicherun
 
 https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXlKem4wNFFVMmxsNklnc0Z5RENTUllZWUFRT0xBRjE1aHQzdFB0bTY3UjhLWWNqUmhpUXMyMW5ncWJreTM4ZnBhaW4zb1N2RE5DUXJxU3d3dkd1RnhscDg5cEk4RXFrS3cwMjVhYlpHNHgwNkJlQ1pxX1BtLVVtQ0xzdm5qbkZiY1JUSDloLVAtZy1zNHZWTlZOYkxtbkpYVWw0TQ?oc=5
 
+### Pressemitteilungen - Rede von Bundesratspräsident Hendrik Wüst anlässlich der Gedenkstunde für die Opfer der nationalsozialistischen Verfolgung von Sinti, Roma und Jenischen - Bundesrat
+*GN Bundesrat - 18.12. 09:38*
+
+Pressemitteilungen - Rede von Bundesratspräsident Hendrik Wüst anlässlich der Gedenkstunde für die Opfer der nationalsozialistischen Verfolgung von Sinti, Roma und Jenischen Bundesrat
+
+https://news.google.com/rss/articles/CBMikwFBVV95cUxOUHh2TFJXNFhWamJycVBPeDlpZFVUQzJXMFkzbGFJdkxFZ2o0R0FNa1FZQnBtTjhlNzhoT2Q0a1I1WXllM0ZuZEJtUS1kQ3Z3STJhdnlPazBLWGstanY4NlZhb2Q4cmJ2UDBYOVFqTEltM1dUMXg3a1pMd3ZrM2M1NEhvUmRZYlh1djhfRmlRN2x4VFk?oc=5
+
 ### Einführung einer IP-Adressspeicherung beschlossen
 *BT Aktuelle Themen - 18.12. 08:00*
 
 Schutz des Fernmeldegeheimnisses versus Verfolgung von Verbrechen: Zwischen diesen beiden Polen wird seit mehr als 20 Jahren über die Speicherung sogenannter IP-Adressen diskutiert. Die internet protocol address gilt als „digitale Anschrift“ für Computer in Netzwerken oder im Internet. Am Freitag, 18. Dezember 2026, verabschiedete der Bundestag mit den Stimmen der Koalitionsfraktionen CDU/CSU und SPD nun ein Gesetz, das Internetanbieter verpflichtet, diese IP-Adressen und damit auch die Namen von deren jeweiligen Inhabern für drei Monate zu speichern. Polizei und Justiz erhoffen sich damit ein
 
 https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328
+
+### 1071. Sitzung des Bundesrates am 18.12.26 - Beschluss - Drucksache 0637-26 - Bundesrat
+*GN Bundesrat - 18.12. 08:00*
+
+1071. Sitzung des Bundesrates am 18.12.26 - Beschluss - Drucksache 0637-26 Bundesrat
+
+https://news.google.com/rss/articles/CBMioAFBVV95cUxPRnRuQlMxbGI5OXUxcnYyR2VKaG95YURRamlkdmFtb196VVdVX0tJcWEzWUdOX191Z0RXZHcwNUFkT1FYbklxenVOVHc4QUpnQVU2R2Z2bnJfMzdVYjhYejJnemNXQjlwdndRYXhfTThZd1dqSS1nU1ZUR2dnNjBKRFM4VF9CUXlWUnZkR3I5aDdtZjFwSTFjR0ItdlpXalM1?oc=5
+
+### Bundesrat gibt sich strengere Hausordnung - MMnews
+*GN Bundesgesetzblatt - 18.12. 06:01*
+
+Bundesrat gibt sich strengere Hausordnung MMnews
+
+https://news.google.com/rss/articles/CBMijwFBVV95cUxQTERyNm1tbmtUbU04UUF6SjFQVUlCZHE5MnpsRnotekFMamY3ZTI0dC1YZkZlV1pfLVdSb1ZQX1Bnd0RJcUc2T0dhZnk5cko2T0xMNVZjNFQzQjNaZGMxVmlhLWVxdnRvVUhMdk9vZXN0WE1VeHNOVDNCZDhDRGhtaVRuVHQxZVNkbGVZU2hFZw?oc=5
+
+### Bundesrat verschärft Hausordnung vor Siegmunds erstem Auftritt - AD HOC NEWS
+*GN Bundesgesetzblatt - 18.12. 05:56*
+
+Bundesrat verschärft Hausordnung vor Siegmunds erstem Auftritt AD HOC NEWS
+
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXNsUDBJd0kxa2pTT1ltLVVkOWN1SVdNUWpidmNvNUtYaVNqRXhCbUx2b05lVlFWbGlBVTZzTUVOYTdYQTNwbGRIVENyNXN6Q3N4NTdlWThsR0JaWVg3b0JyVVU1ejVNRTFVZExQZ1E3R20teGIxNFBaZjhycW0xSHJrVHdTVzQ3bExSeHB2SzdGOVdzc1JUekVETDU2SUpmRFBxLWVreFNlc3c?oc=5
 
 ### Altersvorsorge-Reform: Wie die Bundesregierung zur Marktgestalterin werden kann - Table.Briefings
 *GN Novelle Reform - 18.12. 04:32*
@@ -465,11 +528,18 @@ Altersvorsorge-Reform: Wie die Bundesregierung zur Marktgestalterin werden kann 
 https://news.google.com/rss/articles/CBMiswFBVV95cUxOcUFKTzMzSW9qMThGZmR5eW51SXdIX3ZRYWhXRW5QT0JxU196SmktLThhZzRLR2ZIem5rajVidzZWTnVMUnphQzlrMXJZMi0wR3RSRnowWmpzdnpaRjlvVW54YzhqeHhVRWVZWVFGcGU4TWxHb0swQUR0TWVYQno5UzR6bHdQX0E5UGhYMkNJY2hJWTd4SGxwMlFyY29LU3M3Q1pYbjFWSGRCMWhyeXVFMHFFWQ?oc=5
 
 ### Start am 1. Januar auf der Kippe: Bundesrat könnte umstrittene Pflegereform noch bremsen - NDR.de
-*GN Novelle Reform - 18.12. 04:13*
+*GN Bundestag Gesetz - 18.12. 04:13*
 
 Start am 1. Januar auf der Kippe: Bundesrat könnte umstrittene Pflegereform noch bremsen NDR.de
 
 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSExKSG1GRUFlY3l4S3c0M3V5QlR2RExuMnI2YlE1dU43M2V4NG04a0JYZkpUTDJwWFpIamVNUERMT3c5TzRQaUJOdTVhSGxUZFN0UmpCT1ZyQ1VkUnFDTzZvLW9TdENvWFpwZUdzNnZ1enY5Y3duT0Rnc3RuVGxub2FUQ1ZrdFZ6OTNNWmVodERoLW12bzBHaDNzSDN1MUF4Y1Ytc3d6SW01a1VGZ0I0a2taT3dMUlNIR0dmYTVLdGpXSnpQNWJsclljRzR6MXhJQkNzQm5pZFFFQQ?oc=5
+
+### Industriestrompreisgesetz im Nationalrat beschlossen - wko.at
+*GN Bundesgesetzblatt - 18.12. 00:43*
+
+Industriestrompreisgesetz im Nationalrat beschlossen wko.at
+
+https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmF1QXp0STYxelMyeFFSTjNORUs0RHgwWXU3ZVVKZmloSHM4ZS1vLVhMVzZWc0Nna2NvaUkzQVpNYUJvQ3NHVkRINDFhTEhrY2p2Ti1jWlU5eFR3a3dzd2o5ZHRoOWdSSElmV1NPMnpnc0NDVWUwWlpGdm4zMnc3RTV4dG9RTFhhazRwYl9YN1ZFbmdlaUQ5Tk1rZkl2dkN4ekE?oc=5
 
 ### Trump-Veto überstimmt: Gesetz zur Offenlegung der "Epstein-Akten" tritt in Kraft - 재경일보
 *GN tritt in Kraft - 18.12. 00:10*
@@ -519,6 +589,13 @@ https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZTVlRy1icklvUVoyRTRLRmR6RkU
 Der Bundestag hat am Donnerstag, 17. Dezember 2026, nach 20-minütiger Aussprache den Gesetzentwurf der Bundesregierung zur Änderung des Versorgungsausgleichsrechts (21/6510(Dokument, öffnet ein neues Fenster)) in der vom Rechtsausschuss geänderten Fassung (21/9935(Dokument, öffnet ein neues Fenster)) in dritter Beratung mit den Stimmen von CDU/CSU, AfD, SPD und Die Linke bei Enthaltung von Bündnis 90/Die Grünen angenommen (21/9935(Dokument, öffnet ein neues Fenster)) vor. In zweiter Beratung wurde auf Antrag der AfD-Fraktion über Teile des Gesetzentwurfs getrennt abgestimmt. Die Regelungen zum
 
 https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-versorgungsausgleich-1245324
+
+### Allgemeines Gleichbehandlungsgesetz: Bundestag beschließt umfassenderen Schutz vor Diskriminierung - DIE ZEIT
+*GN Bundestag Gesetz - 17.12. 21:53*
+
+Allgemeines Gleichbehandlungsgesetz: Bundestag beschließt umfassenderen Schutz vor Diskriminierung DIE ZEIT
+
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcjk0enNTTnVrTi01S2RiRkxpMFR6SWY1c3dZTUVyNkk5QzNCdzBRd0ZlZ1hhSlEySmlIOU9fQUphTGtFb3VnUlRFRXN2cXBsM1hsdjJYYjJiWExlYXlSWWN3R1BWVWRiWDBqSFZrUDBjc1ZaZWV3NGdLTjIzaG96ZVJkMC01VTgxeW5KQ3hrRGltWENDMUpvTXRvTTJlaEMwTnF0V3YtdlpRb2J5Qmh0ckY0RW9xM2w2?oc=5
 
 ### Ablösung des Abfallverbringungsgesetzes beschlossen
 *BT Aktuelle Themen - 17.12. 21:25*
@@ -576,19 +653,12 @@ Kommt die Regionalliga-Reform? DFB-Bundestag entscheidet am Freitag MDR.de
 
 https://news.google.com/rss/articles/CBMiuAFBVV95cUxObzdXS2VuUWpYQzhQWFBGYmdGQmhEVW1ScVhyN3NPZEJ4RHRGbFJNODU2ZGZBN0tiVFFaUE5tSEJpVUh2NXhSWXU1V3ZJZWwxUnFLbDZrWTZLWFQ0TTJvT29nQjEyelhGd0tDNzNVRF96STBjWFZMWmdHQWE0UFNueXdOMnhHNlg4VlNxTmNxOC1zZjRXWU0zNDhWeDViS0lDT2hIM1EtYmVLbi1zWXNuS1JnUGdXeXVV?oc=5
 
-### Bundestag beschließt Miet­rechtsreform: Diese neuen Regeln gelten für Vermieter und Mieter - Tagesspiegel
+### Bundestag beschließt Miet­rechtsreform: Diese neuen Regeln gelten für Vermieter und Mieter - Der Tagesspiegel
 *GN Novelle Reform - 17.12. 13:44*
 
-Bundestag beschließt Miet­rechtsreform: Diese neuen Regeln gelten für Vermieter und Mieter Tagesspiegel
+Bundestag beschließt Miet­rechtsreform: Diese neuen Regeln gelten für Vermieter und Mieter Der Tagesspiegel
 
 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc1BnWjJYVGpNUVNXQzF2TFlrYzFpZGYxTjVEeDdCd05qTTBSZEpmOVowRDlQU3pYUWpfVUNYUkl0bHZERkNETEktTXEzU01fMTBUN05lUGc5V0RrOWs4bDlZY0ZpRjhQRDQ2RFZfYkZreC1aQzJyVzF5UXgtOEw4Q1pMaTRxRVJoUXJQVy1hVkpvclNMamJDenJXRVVleTdPX3Y0STFGOTRpQjZxOGFJUXVfeDA5TC1aLWY2WGQ2aTkxQU1kUVZLcTYxd3VyMmZkYTByUmtn?oc=5
-
-### Termine - Bundesrat gedenkt der Verfolgung von Sinti, Roma und Jenischen im Nationalsozialismus - Bundesrat
-*GN Bundesrat - 17.12. 12:21*
-
-Termine - Bundesrat gedenkt der Verfolgung von Sinti, Roma und Jenischen im Nationalsozialismus Bundesrat
-
-https://news.google.com/rss/articles/CBMipAFBVV95cUxOWl9lYXV1dFFIZDlsQkZVaFRvQjVsUEVJQWpiN05jVDBKSjcyeTFWOXVPU1E4YTdMMnJJYVhKYVZ6c3Z2MmVBcml1UEFpLWZDMURHNGFvbXpQemY2Z0NtRU9MNzVqbXNFTkZVak5NdGt4Z01wVW5uTkk1TnB3anFXX1d6LWN3Y0NtaTdKM0w2X1BBLWVXbEpfSnJLeGgzNjIteUpoNg?oc=5
 
 ### Regionalliga-Reform – Männliches Versagen: Der DFB-Bundestag muss Gerechtigkeit bringen - nd-aktuell.de
 *GN Novelle Reform - 17.12. 11:53*
@@ -596,6 +666,13 @@ https://news.google.com/rss/articles/CBMipAFBVV95cUxOWl9lYXV1dFFIZDlsQkZVaFRvQjV
 Regionalliga-Reform – Männliches Versagen: Der DFB-Bundestag muss Gerechtigkeit bringen nd-aktuell.de
 
 https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVo2UHVia1R1dkttbVZ2MV9oU0tyY2xSUVZ1SE5nS3FmdTQzWGJIdFV2Q1NCNWRwSnQxQk1XX25vSFQxVTNBdE1ydmMxYjN4X0FRSVc1SUZBdHBfVmtpZ2pPSGpITnNSN3BpVTAzb2UwZk45al9KUHpDM3A4TXAtbjRhWWF5NnBjRm1aRlV3blBFWWFKZl9HSk80WlhNU29RbHhab1RYU2dZME9Cam1jbXFVZkdCekpmSkc0dEJrSjZzMlpRNkE0Ti1SOWU?oc=5
+
+### Notfallreform im Bundesgesetzblatt: Neues Dispensierrecht greift ab morgen – theoretisch - Pharmazeutische Zeitung
+*GN Bundesgesetzblatt - 17.12. 11:30*
+
+Notfallreform im Bundesgesetzblatt: Neues Dispensierrecht greift ab morgen – theoretisch Pharmazeutische Zeitung
+
+https://news.google.com/rss/articles/CBMingFBVV95cUxOcjRqaTNxUWY0VnZRTU5CS1ZJcl9KLU9uWk91WjI5UWRCbFNpMDJEcFRScUdlU09zUzZtV2stbTBpektmTkVJRDRCb3dMMFQ5R1o4TzZ4UmhCQ0pHdmdqYkZOVG96SU5mZXd0QlBGSFRTRmVpLTVQYnlYTDZZQmZTd0VOd3ZqZEVJSzhHOFBXMk5PRmZWZ3hHVGNmOEwxQQ?oc=5
 
 ### KWKG-Novelle: Kabinett verdoppelt Zuschlag für Wärmenetze – MVV Energie Aktie Rückenwind oder noch kein Gesetz? - AktienCheck.de
 *GN Novelle Reform - 17.12. 11:15*
@@ -629,47 +706,12 @@ https://dserver.bundestag.de/btd/21/099/2109960.pdf
 
 https://dserver.bundestag.de/btd/21/099/2109914.pdf
 
-### Regionalliga-Reform: DFB-Bundestag entscheidet - live im Ticker - FuPa ⚽️
-*GN Novelle Reform - 17.12. 08:21*
-
-Regionalliga-Reform: DFB-Bundestag entscheidet - live im Ticker FuPa ⚽️
-
-https://news.google.com/rss/articles/CBMimgFBVV95cUxNb04xVHNhbDFqaFJva0l3TDF3R0lIS1laM1M1dUxxSEpfN1JIMVRDZW9uMlNfankyTXhaNEdCaHhXWm1KNDZIbWhoSkZjUG9aU25SZTF6dzJEUE9OaWNJdHR5eElmOEhDaV9NeTB0UEdNRWxURFlNQU9VMmh1TkJGcnJLdkw1Q3BPRlVmeXhFZkNjNHd5ZW1pZnln?oc=5
-
-### PSD3 und PSR: EU-Parlament verabschiedet strengere Regeln gegen Zahlungsbetrug - AD HOC NEWS
-*GN EU-Verordnung - 17.12. 07:30*
-
-PSD3 und PSR: EU-Parlament verabschiedet strengere Regeln gegen Zahlungsbetrug AD HOC NEWS
-
-https://news.google.com/rss/articles/CBMixAFBVV95cUxPS2xiWkxTN0NpZWY0WkNLZEw1YUVuVkkxZkdhRnpub05ZRGdSOXlrbENRaXR2c2xUT3ZMUC1DS2Z1ZWZ1REUtUmVINGZYYjJIcUhsbmNENmQ0VzZsMDJ4QlhpeGRHVVhuSExRU0RkaU03T3BWM0cyS3lybFpGSjNVQmp3NWlVUGhVOXN0NVRGSEJTNE9FYlUzdWxKend5NU80UEc4ZXUtX3RxTktjdlR1ak1JWUFnR1kzTThBVHR1QXB5bHEz?oc=5
-
 ### Gesetz zur Reform der Notfallversorgung
 *BGBl Teil I und II - 17.12. 00:00*
 
 Typ: Gesetz | Initiant: Bundesministerium für Gesundheit | Fundstelle: BGBl. 2026 I Nr. 383 vom 17.12.2026 | Sachgebiet: Ergänzende Vorschriften zur Krankenversicherung; Künstlersozialversicherung; Genehmigungs- und überwachungsbedürftige Anlagen; Landwirte; Krankheitsbekämpfung, Impfwesen; Versicherungsaufsichtsrecht; Apotheken- und Arzneimittelwesen, Gifte; Arbeitsvertragsrecht; Sozialgesetzbuch
 
 https://www.recht.bund.de/eli/bund/bgbl-1/2026/383
-
-### USA - Seite 1390 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online
-*GN Recht Fachpresse - 16.12. 18:45*
-
-USA - Seite 1390 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online
-
-https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RMndIYkRRbXZfUlJ2S1k3UVNnNmRVZWE5Vk01aUtFeVRyZVZjbmpjaHRDWFhUWXVQYmxqZWRfVXExT1EwZGlvNC1mNllIWmV1YklvUVU1QnRRTGZkZUNUNXNlbHlIUQ?oc=5
-
-### Knappe Entscheidung im Stadtrat in Dormagen: Grundsteuer-Erhöhung beschlossen – Hebesatz steigt auf 750 Punkte - RP Online
-*GN Steuer und Arbeit - 16.12. 12:19*
-
-Knappe Entscheidung im Stadtrat in Dormagen: Grundsteuer-Erhöhung beschlossen – Hebesatz steigt auf 750 Punkte RP Online
-
-https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHpfNzd1UXJHYWxON0FadEFIVXFsdTNJRGtHWTBVUW1QTHBWTzQtcGVCdVJiTlN5X0tUTTlnRlBMdVd2WEFnZWo4UDFzQ2pDS2ZZd29TOHY4RzJ0R3l5d0JXUXNOem1Mc3djU0c4SnVSaW41emVZX3pFNndXcnpKelNpaU9JVVNCSnBsQk9CVUhCSXNDZWpkUnRmOTZDUXUzQUFHVlRka2JHcnJuUmliM2N3eGQ?oc=5
-
-### Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2027
-*BGBl Teil I und II - 16.12. 00:00*
-
-Typ: Verordnung | Initiant: Bundesministerium für Gesundheit | Fundstelle: BGBl. 2026 I Nr. 382 vom 16.12.2026 | Sachgebiet: Sozialgesetzbuch
-
-https://www.recht.bund.de/eli/bund/bgbl-1/2026/382
 
 ### Regelbedarfe bleiben stabil
 *BReg Artikel - 18.12. 13:13*
@@ -939,6 +981,20 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2802
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2755
 
+### Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions
+*EU-Kommission - 20.12. 09:51*
+
+European Commission Statement Brussels, 20 Dec 2026 Jordan's execution of a number of convicted criminals on 19 December is a deeply regrettable step. The acts of terrorism committed by those convicted were abhor...
+
+https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889
+
+### Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea
+*EU-Kommission - 19.12. 14:10*
+
+European Commission Statement Brussels, 19 Dec 2026 I strongly condemn Russia's attacks on 3 commercial vessels in Romania's territorial waters. They threaten freedom of navigation and European security. Europe s...
+
+https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887
+
 ### EU und Vereinigtes Königreich vereinbaren Fangmöglichkeiten für Fischer in der EU im Wert von mehr als 1,55 Mrd. EUR für 2027
 *EU-Kommission - 18.12. 14:01*
 
@@ -995,20 +1051,6 @@ European Commission Pressemitteilung Brussels, 17 Dec 2026 Die Europäische Komm
 
 https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2877
 
-### Erklärung von Präsidentin von der Leyen mit dem amtierenden Präsidenten Serbiens, Aleksandar Čupić
-*EU-Kommission - 17.12. 14:28*
-
-European Commission Erklärung Belgrade, 17 Dec 2026 Vielen Dank, Herr Präsident, als Sie mich am Eingang begrüßten, sagten Sie: „Freunde sind gekommen, um einander in schweren Zeiten beizustehen.“ Ich hätte es ni...
-
-https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2876
-
-### Daily News 17 / 12 / 2026
-*EU-Kommission - 17.12. 10:50*
-
-European Commission Daily news Brussels, 17 Dec 2026 Commission fines TikTok €1.91 billion for breaching the Digital Services Act Today, the Commission fined TikTok €1.91 billion for breaching the Digital Services...
-
-https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873
-
 
 ## Steuern und Abgaben
 
@@ -1033,26 +1075,61 @@ Der Bundestag hat sich am Freitag, 18. Dezember 2026, mit parlamentarischen Init
 
 https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-regelaltersgrenze-1244656
 
-### Jahressteuergesetz 2026: Wichtige Änderungen im Überblick - Steuertipps
-*GN Steuer und Arbeit - 18.12. 20:05*
+### Steuer auf Rente 2027: Bis 1.442 Euro im Monat steuerfrei - AktienCheck.de
+*GN Steuer und Arbeit - 20.12. 10:42*
 
-Jahressteuergesetz 2026: Wichtige Änderungen im Überblick Steuertipps
+Steuer auf Rente 2027: Bis 1.442 Euro im Monat steuerfrei AktienCheck.de
 
-https://news.google.com/rss/articles/CBMizwFBVV95cUxQY2NlaTJ5a1VaYmI5YlVGdjAtc2x1RW1jYURQWEZxTHBfMmxFM1hGdDd0YkpZSmlpQm5kMG51OXQ0cjEwRldScjh4QWprSHNVLUxFUW5mdmZodWR5TlJyakhZMjViVmZFcGlrOEMtd2VQM0l6MFRENzNSSXNlSGUtbGctdXBtZHBHUG1jRVpNMGNpazJVcDk3bnRlSF9LNG9STk5vdnBTaVFnc2UzaDZrRnpIc2JFX3BpdDRZY1R5alhZWGZ1TmhZWDh4ZUh0cHM?oc=5
+https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVRybGliM0ZXTzVseHQyblZIVEhfTHRXc1prbHZqcXNaZ2JvaF94YVRPT0hYdUkyWDhBUi14QWQzNkg2cUdycEV2bkFCVmpBS09nSXVvUFB0X1NSMUdna054MG80OTRNQVVtMWowTW1YSHFrc1lUZDY3ak9oV014QllwYWQ?oc=5
+
+### Beck'sches Steuer- und Bilanzrechtslexikon - Verlag CH Beck GmbH & Co. KG
+*GN Recht Fachpresse - 20.12. 07:30*
+
+Beck'sches Steuer- und Bilanzrechtslexikon Verlag CH Beck GmbH & Co. KG
+
+https://news.google.com/rss/articles/CBMioAFBVV95cUxQb3F1cWNlVzVDb295MWhfNE1nVGFIbjR2VzlSaGFvVUQzVjVqbk1HVzVNcHZGdm9GMVh1bkFqR0RkaVcwcVdqZnhIT3RoN1BmNWdFYVNIZzVEYVZpTzRiNFgwS2RsZmphNERUTUJkTlh1RE5uNVVxNzhSM1BYVVd0OWRhbFZsNU9hWlRneEF0QXllanJVWDhjMEIxVEVIZzdt?oc=5
+
+### Frankreich streicht umstrittene Krypto-Steuerpläne aus dem Haushaltsplan 2027 - BeInCrypto
+*GN Steuer und Arbeit - 19.12. 22:38*
+
+Frankreich streicht umstrittene Krypto-Steuerpläne aus dem Haushaltsplan 2027 BeInCrypto
+
+https://news.google.com/rss/articles/CBMieEFVX3lxTE5GdkJBZFQ1cTdZMGQwTjNubUYtZ3ZFTm1UakpIOG16VGJmck83MXYyVTkyM3ViaWZJQldPU2o3R1M4QWFEbDJZY3FWMk93cEdkelNPNS1IQUNoT1FMczBrZzZjeG1DQnpRcXN1WXdTUTlvNGd6YUNXZA?oc=5
 
 ### Steuer-Hammer: Diese geplanten Änderungen stehen jetzt auf der Kippe - Börse Online
-*GN Steuer und Arbeit - 18.12. 16:06*
+*GN Steuer und Arbeit - 19.12. 19:00*
 
 Steuer-Hammer: Diese geplanten Änderungen stehen jetzt auf der Kippe Börse Online
 
 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ3NuaWc0VjVwOTVlUEk3aExWWDBmZVJXMHpndGc3cTdyalRVcGlBWUF3RzJiZHhuMGFTRWlkYkU4WkxHVjgyNjNxamhrTWV5Z2xyQ01hMEY5Q0pfVDUwdGlJbnp2UE96SXh6OHpKSkFqOGg1Y1RucHJ0VzlQcXJBWFZ1am5pR0phRXVkVzdVbFRwS2J5aEZ1RDhOXzd1VEY3cGhXNEIzX2NDTktHMktjWnpBdi1saE5yNkRHMmZlcjJTS2xnZHUyd000bWZNTm1YLUJyVVRR?oc=5
 
-### Energetische Sanierung: Höhere Steuerermäßigung ab 2027 / Das ändert sich - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 18.12. 15:49*
+### Die Woche in Japan: Steuersenkung, Touristenabgabe und ein Streit um Mandarinen - Sumikai
+*GN Steuer und Arbeit - 19.12. 13:48*
 
-Energetische Sanierung: Höhere Steuerermäßigung ab 2027 / Das ändert sich Haufe. Intelligenz, die bewegt.
+Die Woche in Japan: Steuersenkung, Touristenabgabe und ein Streit um Mandarinen Sumikai
 
-https://news.google.com/rss/articles/CBMivwFBVV95cUxQUGJBNENFUWJtczNRejRZLUljZEVCdVBkckphUFQwOTVSLUdkYm9fdVk1WVV6Tkp2VGhma1V4ZGFYRERHLTV4ZmMyT1lPd0lBeFBJOTFHemF6dm9ZdVB5Y3FvOTQ1RXhzSDJ4NEVWWG5fN3BEd2JMT0VtLUljWXg4dXRUaklLLUJVaTdRVS1YSTl0WHQzTWh2R0RsWXRwZEpneUJOTjhqTXRPMVV2Mm1xaHRSLVAtMzdac3hFQ3BISQ?oc=5
+https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVdXZkg0VkhaZk5VZHJubkhleXhaMnRxUE5yZWtlYkJJT0pSMjd0eU1HVE52UmExaUxUOUg0NkE1bHgtakQ4X3VyWXFaNU4taEliX2RER0FFNHIzc0xJemU0ZG9nQThzZjQ0N2ZUQXpDQ3ExZ3JQWEtFNmM3d0ZZZmt0Z1hNRmpvWjRLMjJjdWxmRUJSSF9OUWd2N3o0aUJTS19lQmNrdjhUOWJvWjlkMHdJRWJ5LThhbWtnMUcycFEyWl9OQUE?oc=5
+
+### Neue Steuerregeln 2027: Was ab Januar sicher gilt – und warum die große Entlastung erst einmal ausbleibt - AktienCheck.de
+*GN Steuer und Arbeit - 19.12. 12:28*
+
+Neue Steuerregeln 2027: Was ab Januar sicher gilt – und warum die große Entlastung erst einmal ausbleibt AktienCheck.de
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxPSXN5MEE4M3NpaHZwZENGRGxEZlBIcGJBN1FLR29TZ2ttRlBJcS1hVFBiUWpiTGtSUW44TjdSalR3d0phbFpXazB5QnlidVNWS0UwRV95WFRROUJaRGZnOEhqcWxuTzVRVHluVVRMZHAtX2tRd1k1amhhdzY2S3JqbXBDOUE3eHZwQkhPUHVZR3JESXhFQUt4SGdheHQwWXVnZ0tfZC1ZVHZWcWFNdkQ4Sw?oc=5
+
+### Steuererhöhungen sollen Millionenloch verkleinern - Westfalen-Blatt
+*GN Steuer und Arbeit - 18.12. 11:27*
+
+Steuererhöhungen sollen Millionenloch verkleinern Westfalen-Blatt
+
+https://news.google.com/rss/articles/CBMizwFBVV95cUxQNUx4TU53S1dhemdXcWdiM241elVnSGNJWndTVjdLM3hLN2lHV3pyZXhvVlVWelVjMjV3VlFaa3pmMkVTWl9xZGY1ZWF1OEtxbGpDVWtKcXJUU2ZjN0VHTTZPMmtfczRBb2FtTTVCRWlTRlhSaUgtNzkyOElKMlJHcl9pNHVlSmVDaXdWS3B3dmgwV09hbTM0VVVqOEs4QVYyUU5TdzJLTUV0MzRjTXVINFRHTmlESHN6Yld3N0JmeDFXdnNCZXBnOWNHbXhZVHM?oc=5
+
+### Jahressteuergesetz 2026: Wichtige Änderungen im Überblick - Steuertipps
+*GN Steuer und Arbeit - 18.12. 08:00*
+
+Jahressteuergesetz 2026: Wichtige Änderungen im Überblick Steuertipps
+
+https://news.google.com/rss/articles/CBMizwFBVV95cUxQY2NlaTJ5a1VaYmI5YlVGdjAtc2x1RW1jYURQWEZxTHBfMmxFM1hGdDd0YkpZSmlpQm5kMG51OXQ0cjEwRldScjh4QWprSHNVLUxFUW5mdmZodWR5TlJyakhZMjViVmZFcGlrOEMtd2VQM0l6MFRENzNSSXNlSGUtbGctdXBtZHBHUG1jRVpNMGNpazJVcDk3bnRlSF9LNG9STk5vdnBTaVFnc2UzaDZrRnpIc2JFX3BpdDRZY1R5alhZWGZ1TmhZWDh4ZUh0cHM?oc=5
 
 ### Krypto-Steuer: Kein Kabinettsbeschluss am 16. Dezember – was das für Käufe ab Januar 2027 bedeutet - Anwalt.de
 *GN Steuer und Arbeit - 18.12. 06:42*
@@ -1061,6 +1138,13 @@ Krypto-Steuer: Kein Kabinettsbeschluss am 16. Dezember – was das für Käufe a
 
 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMjA0cWd5N2o2Y21OR0Ixb0NhRzRvMnRWUm9yUEYxcUxqZkNrdVVuZ3p6ZFktbFhacUxITVVLV0JnbzVyTFQ5UGtIeTd2eVdWSWE5cDhjWFczei1QcllSU1duckl3b1hEaU9iekhPZndQRkJDNW5hWVJkSmJkdGR1VkhSdTJwREJ3MjRoa3hYcEQ5T1cwc0lya1dkOGlLR3NCYVBDLUM4ZWN6UEppbmhfTXZNbk1WOU5nWVVILVV0cldmYUJEendvaGI2dWF3dUpQVGJnaG5CRjd2UQ?oc=5
 
+### Kindergeld: Erhöhung auf 267 Euro verzögert sich - Lausitzer Rundschau
+*GN Steuer und Arbeit - 18.12. 05:32*
+
+Kindergeld: Erhöhung auf 267 Euro verzögert sich Lausitzer Rundschau
+
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTU81cVhYUFFydTJxcktvSlBLd0Q0b3UzcjlJVjk4STVoQmJoV1VwT1hNYzZRMVYxdV9BX056aTR6cF85aWtkOTF1ZjB2R2tzWmI1bGtDcTBuTU5scXc4c3R0QVdkYjRJLVZUcXJIOXI4LU1WMHVtWGhnQW5PUjFiZzhHZlQ2d19MQnlQVzFNQnBUcmRhYXFBVk4tRG52UGFDVU93ZnhUOFdkQQ?oc=5
+
 ### Bekanntmachung zu dem Übereinkommen über die gegenseitige Amtshilfe in Steuersachen in seiner geänderten Fassung
 *BGBl Teil I und II - 18.12. 00:00*
 
@@ -1068,36 +1152,8 @@ Typ: Sonstiges | Initiant: Auswärtiges Amt | Fundstelle: BGBl. 2026 II Nr. 305 
 
 https://www.recht.bund.de/eli/bund/bgbl-2/2026/305
 
-### Steuererleichterung für Immobilienkäufe: Wer Geld zurückbekommen kann - Luxemburger Wort
-*GN Steuer und Arbeit - 17.12. 19:34*
-
-Steuererleichterung für Immobilienkäufe: Wer Geld zurückbekommen kann Luxemburger Wort
-
-https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHNaQkU1b0dybERPWTJ3T3l2NHdSUm92N1hOeWRwYXB3WGtSWkVQb1hQUDJWbXU3NmhValZtbm5EN2NpNy1rS2N2UDA1eDZzcVRGNWVkb3hnS0xIQmpURGlCbkVLZjJ6RUI4cTRRYVdlVTBBWGdVbTZHSTlGWHlRZlhBOG9IVi13SW5Ccll3d0hqZDR1R19HeW5Hb1BCN3ZtNDhVVHZRWWU3bndFQ1NONjlGQXA?oc=5
-
-### Koalition: Steuerreform kommt noch nicht: Das sind die Folgen für die Bürger - Lausitzer Rundschau
-*GN Steuer und Arbeit - 17.12. 13:45*
-
-Koalition: Steuerreform kommt noch nicht: Das sind die Folgen für die Bürger Lausitzer Rundschau
-
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxOckRaNUJlMnBhQ09LZzFiclhzdHQ2SDVGc2FqckgtQnJiZ0VsamJTVnd6ZXp6a2xKQ25qUlhvYU5Ydl9RTVdqTURWaTFWaENQYVdjYnJud3NaeTZYVXd5NXo0cjRPTUx2aGRDbDdNU2F2UVJwUC1vT2V3cWpxSGYtdXlWTUl6YmdUWThpTzk2SFY0UHRvaUREREhGR2N3Tlh3YWM3dDdKTVRlXzl5REdUaGxtT0xHMEd3bldJZkJIVmpPZWZvTE1xc2phdElZVHVi?oc=5
-
-### BMF: Neues AStG-Anwendungsschreiben | Steuern - Haufe. Intelligenz, die bewegt.
-*GN Steuer und Arbeit - 17.12. 07:31*
-
-BMF: Neues AStG-Anwendungsschreiben | Steuern Haufe. Intelligenz, die bewegt.
-
-https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXc3aWNBRlFjODlraXdOZkx5YnlMaUtONVFIa05YWDBCMmFsd1dBMkJFNm1PY0JwTXhJcEhfbFJjU19pYTBlM1RHb3BmNEU5UWZ3R1ctdTI3b1pJdVh4RnJzRUZtVS0tMmt4N00tNzBJejhRMFBlV3lEMGRUeTVOQ29oSmYyNl9Kb2JJeVg1MnAzSURtWVVmLXdYU18?oc=5
-
 
 ## Pflichten und Fristen
-
-### Rechtsprechungsreport: Embargos und Sanktionen - Legal Tribune Online
-*GN Recht Fachpresse - 18.12. 23:01*
-
-Rechtsprechungsreport: Embargos und Sanktionen Legal Tribune Online
-
-https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU1EYWVkZWhCZUVaX29mbzlZQ1pIWVBZMUVtSVJ1S3Y5bFZreTNtazZqU1NzbDg3Q29jX3RNLTZFZ2Viazl0dTdjYno4Qkw5WF9HLXdrQjNDc3JaNVVqYXJQQk5GODhMTnMwWDBJdV9ScjN1aVc0QlBTMDFQX2FuczFlell3VWM0eE9vcmdpYTZ5SWZlNVVhMnYyd3lGVm8?oc=5
 
 ### EU-Sanktionen gegen Russland: Deutschland will russischen Teamsportlern keine Visa mehr ausstellen - SZ.de
 *GN EU-Verordnung - 18.12. 15:46*
@@ -1105,6 +1161,30 @@ https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU1EYWVkZWhCZUVaX29mbzlZQ1p
 EU-Sanktionen gegen Russland: Deutschland will russischen Teamsportlern keine Visa mehr ausstellen SZ.de
 
 https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3h1c2h5WTY3SVJma1pTSUh6TS1HcGhKOFV6OGVweE1GekFoTVl6Yng2dF9pV2lORGZMZ0V1dHZTSTByMHk4LUluQnpiNkl2V3ZwbFU0YmhrMEZYUHJ3OGNMRXE4NVh1WURVMFJyWmxsNE5KSENjN0J0ZnRJQTg2T0ZOZFYtZTF1NEhhSTVINGVYYzdn?oc=5
+
+### Rechtsprechungsreport: Datenschutz Compliance - Legal Tribune Online
+*GN Recht Fachpresse - 17.12. 23:00*
+
+Rechtsprechungsreport: Datenschutz Compliance Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMingFBVV95cUxOSnBtVDh1WnNpTlNlY085WlR6bjRYMDdlM2l1QVpybktqQnE5c2VacXVqLXBwa2l0Y2YwVlAzMUZJajhqWER6bVZDdlpvUmxQcm05ZzYxR1MtWmJKS0lBSDJ0ajRPQ1lEdVZubk1QcTZ6cW0xN3plYWV1aDJoWE9jMXN6clpoS1NTMzBjeDFLX1FXcDBDN1VIbWdRQVBNdw?oc=5
+
+
+## Arbeit und Unternehmen
+
+### Münchener Anwaltshandbuch Arbeitsrecht - Beck-Online
+*GN Recht Fachpresse - 18.12. 07:56*
+
+Münchener Anwaltshandbuch Arbeitsrecht Beck-Online
+
+https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2kza3pFUXZTazBFTWVhbGhscWRydzVCcldIM0VDcS1DZ2Q5d0EwZFRoTWYxTlJzX3NlX3FacFBCTEZydEVLbVFuRlZtVHNHcEZyOHBWbE1CYmZGZVdhU2ZqWkNtMzFHZ2VnN3VqR25FdkVGMFJqS3I1Mm5mNU92QnZxNXZkVEJNUGR0MVF4X0ZRS3AyTXRjMjd3RWtGd0tnQ0dtdUxpRXVfUE1nSlZUcTM4ZFQ1T0NfdjdZSTZn?oc=5
+
+### Rechtsanwalt (m/w/d) im Arbeitsrecht - Legal Tribune Online
+*GN Recht Fachpresse - 17.12. 14:31*
+
+Rechtsanwalt (m/w/d) im Arbeitsrecht Legal Tribune Online
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxPamxtTHB3S0diSFRqRERmZHNfSzdjWDZKY1MzM0E1Q3oxMnhTeGlsdjRxeHhPOHplSVpOaWFKZ1NRZEloZmRyZFBxb2VTak9TelVZaU9GaS1RX2lzMTF0NGt3ME1sWVl3TTNqbWxlbXpFZUFVXzFKWU5feW13OEhFRG8xUkZuZGZYQnNtdXlCNUpDanZXa1hEQnVIcFBiblVEMTFZTmFBSFVmaVgxTGdxNw?oc=5
 
 
 ## Foerderung
@@ -1123,9 +1203,3 @@ Bundesdigitalminister Dr. Karsten Wildberger und Kulturstaatsminister Dr. Wolfra
 
 https://www.bundesregierung.de/breg-de/aktuelles/zukunftsprojekt-ddbnext-bund-investiert-vier-millionen-euro-in-ki-fuer-die-deutsche-digitale-bibliothek-bundesminister-wildberger-und-kulturstaatsminister-weimer-staerken-die-digitale-souveraenitaet-2467188
 
-
----
-
-## Quellen ohne Antwort
-
-- GN Bundesgesetzblatt: HTTP 429
