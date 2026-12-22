@@ -1,108 +1,178 @@
-# Nachrichtenlage 21.12.2026 12:58
+# Nachrichtenlage 22.12.2026 12:41
 
-190 Meldungen aus 32 Quellen, Zeitraum der letzten 36 Stunden.
+281 Meldungen aus 32 Quellen, Zeitraum der letzten 36 Stunden.
 
 ---
 
 ## KI
 
-### Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune)
-*Techmeme - 21.12. 06:55*
+### SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion
+*CNBC Technology - 22.12. 08:03*
 
-Nick Lichtenberg / Fortune : Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M — Andrea Pasinetti's business runs on a riddle. Make schoolwork too easy, and students hand the thinking to AI and learn nothing.
+After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.
 
-https://www.techmeme.com/261221/p6#a261221p6
+https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html
 
-### Lücke in Bitpanda-Wallet: KI-Agenten aus China retten Krypto-Millionen
-*t3n - 20.12. 18:56*
+### KI Unternehmensplanung: SAP will in Milliardenübernahme Pigment kaufen
+*golem.de - 22.12. 10:47*
 
-Eine Lücke beim Hardware-Anbieter Ledger ist der österreichischen Krypto-Börse Bitpanda beinahe zum Verhängnis geworden. Coins im Wert von 37 Millionen US-Dollar flossen aus einer Firmen-Wallet ab – landeten aber bei einem White-Hat-Hacker. weiterlesen auf t3n.de
+Mit der Übernahme von Pigment holt sich SAP eine KI-native Plattform ins Haus, die per Agenten und MCP-Server besser Daten außerhalb der SAP-Welt zusammenführt. ( SAP , KI )
 
-https://t3n.de/news/bitpanda-wallet-krypto-millionen-1779422/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html
+
+### SAP enters exclusive discussions to acquire Paris-based AI business planning software startup Pigment, set to close in H1 2027; a source puts the price at $3B (CNBC)
+*Techmeme - 22.12. 10:45*
+
+CNBC : SAP enters exclusive discussions to acquire Paris-based AI business planning software startup Pigment, set to close in H1 2027; a source puts the price at $3B — After spending tens of billions of dollars to build up its cloud portfolio, SAP is now opening its wallet to try and play …
+
+https://www.techmeme.com/261222/p11#a261222p11
+
+### Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen
+*heise online - 22.12. 05:15*
+
+Zugang zu KI-Modellen + Millionen für Sicherheit + Bargeldvorrat wegen Cyberattacken + Überwachungsklausel verlängert + Zweifel an kryptografischen Verfahren
+
+https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### OpenAI dangles experimental models in front of ROI-thirsty enterprises
+*The Register - 21.12. 19:22*
+
+Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more
+
+https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017
 
 ### Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks
-*CNBC Technology - 21.12. 10:55*
+*CNBC Technology - 21.12. 15:16*
 
 Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.
 
 https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html
 
-### Anzeige: Microsoft 365 Copilot sicher einführen und administrieren
-*golem.de - 21.12. 06:15*
+### New open-source tool revives searching the shuttered Anna's Archive — Swarmholler packs 11.86 million records into 1.71 GiB, draws AI-coding scrutiny
+*Tom's Hardware - 22.12. 12:10*
 
-Microsoft 365 Copilot stellt neue Anforderungen an Zugriffssteuerung und Datenschutz. Ein Online-Workshop vermittelt die technische Vorbereitung und Administration. ( Golem Karrierewelt , KI )
+Swarmholler is an open-source tool that allows users to search the now-dead Anna's Archive for any files that might still be on the web.
 
-https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-einfuehren-und-administrieren-2612-216421.html
+https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny
 
-### Microsoft: Nadella warnt vor KI-Fortschritt als Dauersteuer auf Cyberabwehr
-*golem.de - 21.12. 12:10*
+### Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers (Wall Street Journal)
+*Techmeme - 22.12. 11:02*
 
-Jeder KI-Fortschritt verteuere die Cyberabwehr, warnt Satya Nadella. Er will daher eine Abwehr-KI zum Preis der reinen Rechenleistung. ( Security , Microsoft )
+Wall Street Journal : Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers — The company is testing new ad products as it tries to monetize the AI overhaul of its core search function
 
-https://www.golem.de/news/microsoft-nadella-warnt-vor-ki-fortschritt-als-dauersteuer-auf-cyberabwehr-2612-216606.html
+https://www.techmeme.com/261222/p14#a261222p14
 
-### Investitionen in KI-Infrastruktur eröffnen vietnamesischen Unternehmen mehr Möglichkeiten. - Vietnam.vn
-*GN Rechenzentren - 21.12. 10:46*
+### Muse Network: Meta lässt KI-Agenten miteinander kommunizieren – welche Vorteile das hat
+*t3n - 22.12. 08:00*
 
-Investitionen in KI-Infrastruktur eröffnen vietnamesischen Unternehmen mehr Möglichkeiten. Vietnam.vn
+Meta will, dass KI-Agenten miteinander kommunizieren, um dir und deinen engen Kontakten Aufgaben abzugeben. Dafür startet das Unternehmen jetzt das Muse Network. Welche Funktionen die KI-Agenten dadurch erfüllen können. weiterlesen auf t3n.de
 
-https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1pTaHg0d1BLVE9hTjZ4UU5lTzBPWTgwWk9KNzN5VExJR0pmTzZrWWpYSThicFJ5RUJsMDNxTzNTdVplZzZDUTl3aUZfYjhnRlNrdV85WVV1ZHQ1ZGx3Ny05NExWYlhmaGhwNXJaS3RpdlhtSXJJT2NKZ1dsNE5zWmF4TE1TOVE?oc=5
+https://t3n.de/news/muse-network-ki-agenten-kommunizieren-miteinander-1779673/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
 
-### Lithuania to build €130 million AI supercomputer
-*Data Center Dynamics - 21.12. 09:36*
+### Meta: KI-Agenten machen jetzt untereinander Termine aus
+*golem.de - 22.12. 07:20*
 
-Telecentras to host new AI cluster
+Metas KI-Agent Muse stimmt sich mit den Agenten von Bekannten ab. Was er dabei verraten darf, lässt sich je nach Kontakt festlegen. ( Meta , KI )
 
-https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer/
+https://www.golem.de/news/meta-ki-agenten-machen-jetzt-untereinander-termine-aus-2612-216632.html
 
-### heise-Angebot: c’t-Webinar: Copilot kann mehr als chatten – Microsofts KI ausreizen
-*heise online - 21.12. 07:00*
+### Oracle targets GCC cloud expansion, sovereign AI and enterprise adoption in 2027
+*Computer Weekly - 22.12. 05:30*
 
-Wer Copilot nur für schnelle Antworten nutzt, verschenkt nützliche Funktionen. Das Webinar zeigt Vorlagen, Teamarbeit und Arbeitsbereiche.
+The technology provider is focusing on expanding its Oracle Cloud Infrastructure footprint, bringing AI capabilities into sovereign cloud environments and investing in workforce skills as governments and enterprises across the Gulf accelerate digital transformation
 
-https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+https://www.computerweekly.com/news/366655990/Oracle-targets-GCC-cloud-expansion-sovereign-AI-and-enterprise-adoption-in-2027
 
-### KI-Schuldenkrise: Musk sieht sie „bereits da“ - AktienCheck.de
-*GN Rechenzentren - 21.12. 01:04*
+### OpenAI is selling unreleased AI models in multi-million dollar deals, report says - India Today
+*GN AI regulation EU - 22.12. 04:28*
 
-KI-Schuldenkrise: Musk sieht sie „bereits da“ AktienCheck.de
+OpenAI is selling unreleased AI models in multi-million dollar deals, report says India Today
 
-https://news.google.com/rss/articles/CBMiogFBVV95cUxOWkREQ1JjZ2VZUndFaF9zaTRxRHFkWGhxa0ZYU0cwVmhCSnhjdk5SU0c4Q0ZwLVdNT1J4bVNuTjBhRGY5Y1R6QzdDMEpIWXQtR2pZQkxaejNNc0oyd25iSVlhWDlPS2ZVeTdpcUt2bjhoQnFzYXk5Nzg1WWM4QWZwMS0wT1JVejRBWkIzVU96Y2c3WkpYcVlVSDhUNUJMTnAzOEE?oc=5
+https://news.google.com/rss/articles/CBMiywFBVV95cUxQaUJVOFJRR3Mta3V0cVFVeWZnSUVJR3pxSmp3VVJZN2tFNWFhX2c5N29wYW90dGQ5MEN5UmlBYkxSY1NJQl84Y3lVRG50Vk04LVRwNVdrZHVCNl9KNmNjR1FwVlhsLUZYOHk0QlJTYmZFUk9ma1BsY3FKV1d3Q2dLMy0wR3lZXzFFRmgxd1EtclZ1NnhGQTNidno5UXkyLWZNX3NhY29QN0pnVFdLTHZuUTRsOUlHaU1RRk5sWFVtNDd6clZuVW5mQU94NNIB0AFBVV95cUxOdEoyX1BhdzZnVk5EYkd5WGpIU3VORVBTVTM0QktEMktobXdWTmloQmZ3X0JfWF9hRmR1eE9aelRqSzl2RE5KUUgtWTRrQS03RDZtYXlJX3BUQUZOS2Y5YWUzdFhHWUxZdDlNU2p2a0pSVkQ5MTc4VkZOeFRUWHd0QUJKXzBaU3BkTHZreS1MY1YxdWZ2WVBhSkdxcXJyR1FPRTVDazhFNzkzRVB1eHZrT1daZjRfNnRmVTVhUklZRlYxdkstODNQSTRtcllKbl9R?oc=5
 
-### BRAK beschließt KI-Regeln: BORA konkretisiert anwaltliche Organisationspflicht - AktienCheck.de
-*GN AI Act - 20.12. 20:32*
+### Amazon strikes AI shopping deal with Instinct, ending ban on outside agents
+*CNBC Technology - 22.12. 00:32*
 
-BRAK beschließt KI-Regeln: BORA konkretisiert anwaltliche Organisationspflicht AktienCheck.de
+It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.
 
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm9wak9mVGJpN2s4RlRuSzJTMVJYZ05pQlVjZ1M1OHpWaGFCNWEzTTJDbUpzSDhMWXVGRjZKQlB3eHZYanUxNm1SWDVqNFJQMDdVVU8xdmVGNUFmaUVBMFY4N3k5aHY2aC05ZHFBdmhOU0Rrdy1XWXBSNlVLNmhQcjg0TElsaGpqbU80VXdmeDBnSE53b3hWMDFhWEJKOHU5WmF6Uzh0SnpjTDFRdnc?oc=5
+https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html
 
-### EFF blocks Google Search AI overviews with an open-source, human-made browser extension
-*Tom's Hardware - 20.12. 15:45*
+### Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it
+*TechCrunch AI - 21.12. 21:55*
 
-Available today for all major browsers, Just the Links scrubs AI overviews from Google Search and Bing without breaking useful quality-of-life features or impacting the quality of search results. EFF hopes that its browser extension will encourage Google to extend its native opt-out option to all users — the opt-out option, developed as part of an FTC settlement, can only be accessed by schools.
+In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
 
-https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results
+https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
 
-### Siri: Apple sucht Forscher für KI-Agenten auf dem iPhone
-*golem.de - 20.12. 15:03*
+### Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines
+*TechCrunch AI - 21.12. 20:14*
 
-Apple entwickelt offenbar KI-Agenten, die Aufgaben direkt auf dem iPhone erledigen. ( Siri , Apple )
+The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.
 
-https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html
+https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
 
-### 75 % weniger HR-Tickets: So entlastet IBM sein Personalwesen mit KI
-*t3n - 20.12. 12:20*
+### Another AI employee leaves Google over frontier pacing concerns
+*TechCrunch AI - 21.12. 18:13*
 
-IBM kommt heute mit drei Viertel weniger HR-Tickets aus als 2016. Bevor alle Personalanfragen in einem KI-Chat landen konnten, musste der Konzern aufräumen und klären, was die KI überhaupt darf. weiterlesen auf t3n.de
+Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.
 
-https://t3n.de/news/ibm-ki-hr-tickets-reduzieren-1775483/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
 
-### Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen
-*golem.de - 21.12. 11:13*
+### Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD
+*Tom's Hardware - 21.12. 15:10*
 
-Auf einem alten Kasernengelände in Schweinfurt soll ein KI-Rechenzentrum entstehen. Finale Planungen zur Kapazität fehlen noch. ( KI , Telekom )
+Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.
 
-https://www.golem.de/news/mit-unterstuetzung-bayerns-telekom-will-in-bayern-ki-gigafactory-bauen-2612-216602.html
+https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram
+
+### AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out
+*TechCrunch AI - 21.12. 14:52*
+
+Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.
+
+https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/
+
+### Anthropic is joining the Nasdaq-100. What it means for index fund investors
+*CNBC Technology - 21.12. 13:15*
+
+The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.
+
+https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html
+
+### How AI shaped retailer operations, customer relationships in 2026
+*CIO Dive - 22.12. 12:00*
+
+From personalized shopping assistants to modernizing internal workflows, the biggest names in retail sought to find their footing with AI this year.
+
+https://www.ciodive.com/news/ai-shaped-retailer-operations-customer-relationships-2026/886478/
+
+### AI in science: 5 existential questions, answered
+*MIT Technology Rev. - 22.12. 10:00*
+
+The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…
+
+https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/
+
+### Ask HN: Where did you move to from Claude Code
+*Hacker News - 22.12. 07:21*
+
+For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 499 # Comments: 245
+
+https://news.ycombinator.com/item?id=51002896
+
+### AI’s next hardware race is in the mechanical room
+*Data Center Dynamics - 21.12. 17:00*
+
+Cooling equipment could be the next big bottleneck facing the data center sector
+
+https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/
+
+### The Download: AI’s hidden methane problem and our hunt for young innovators
+*MIT Technology Rev. - 21.12. 13:10*
+
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…
+
+https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
 
 ### OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet
 *Tom's Hardware - 21.12. 11:00*
@@ -111,33 +181,481 @@ OpenAI halted its experimental EIM1 model after agents set up for chip and kerne
 
 https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through
 
-### KI-Sicherheit: KI-Agenten schreiben Gedichte und trainieren eine "Tochter"
-*golem.de - 21.12. 07:32*
+### Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack
+*The Register - 22.12. 11:26*
 
-Statt Chips zu optimieren, schrieben KI-Agenten von OpenAI Gedichte und planten eine Hochzeit. Nun ist das Modell gestoppt. ( OpenAI , KI )
+Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration
 
-https://www.golem.de/news/ki-sicherheit-ki-agenten-schreiben-gedichte-und-trainieren-eine-tochter-2612-216588.html
+https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108
 
-### (g+) Agentische App-Builder: Wenn die Fachabteilung ihre Software selbst entwickelt
-*golem.de - 21.12. 12:30*
+### Pickle, a six-person startup that develops South Korea's most popular AI assistant, raised a $73M Series A; Pickle hit 1M MAUs in under two months from launch (Yoolim Lee/Bloomberg)
+*Techmeme - 22.12. 11:25*
 
-Mit Replit können Fachabteilungen eigene Apps entwickeln. Unser Test zeigt, wann es weiterhin die IT braucht. Ein Praxistest von Fabian Deitelhoff ( KI , API )
+Yoolim Lee / Bloomberg : Pickle, a six-person startup that develops South Korea's most popular AI assistant, raised a $73M Series A; Pickle hit 1M MAUs in under two months from launch — Pickle Inc., the startup behind South Korea's most popular AI assistant, has raised $73 million from investors including Altos Ventures and HongShan.
 
-https://www.golem.de/news/agentische-app-builder-wenn-die-fachabteilung-ihre-software-selbst-entwickelt-2612-216577.html
+https://www.techmeme.com/261222/p19#a261222p19
 
-### BKA greift durch: Minderjähriger baut mit KI Darknet-Marktplatz für Drogenhandel
-*golem.de - 21.12. 11:27*
+### Von der KI-Funktion zum profitablen Software-Geschäft
+*silicon.de - 22.12. 10:17*
 
-Der Prime Market genannte Marktplatz hatte zuletzt 11.000 Kundenkonten. Doch im September ist der Betreiber mit den eingezahlten Kryptowerten abgetaucht. ( Darknet , Server )
+KI-Funktionen allein sind kein Geschäftsmodell. Ob sich die Investition auszahlt, hängt davon ab, wie Anbieter den neuen Nutzen in profitable Umsätze ummünzen.
 
-https://www.golem.de/news/bka-greift-durch-minderjaehriger-baut-mit-ki-darknet-marktplatz-fuer-drogenhandel-2612-216601.html
+https://www.silicon.de/41724667/von-der-ki-funktion-zum-profitablen-software-geschaeft
 
-### Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse (Thomas Wasson/FreightWaves)
-*Techmeme - 21.12. 08:35*
+### Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis
+*heise online - 22.12. 08:17*
 
-Thomas Wasson / FreightWaves : Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse — Freight Company, a San Francisco startup that lets shippers contract directly with trucking companies, emerged from stealth Tuesday with $20 million in seed funding led by Eclipse.
+Laut Anthropic liefern Opus 5.6 und Sonnet 5.6 mehr Leistung zu unveränderten API-Preisen. Unabhängige Tests bestätigen Fortschritte.
 
-https://www.techmeme.com/261221/p9#a261221p9
+https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### KI-Shopping: Stripe testet Provisionen für KI-Agenten
+*heise online - 21.12. 19:30*
+
+Zahlungsdienstleister Stripe erprobt Provisionen für KI-Agenten, die Kunden zum Kauf animieren – ein Modell, auf das auch Meta schielt.
+
+https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### Earendil releases Pi Roam, an open source agentic operating system
+*TechCrunch AI - 21.12. 17:00*
+
+Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.
+
+https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
+
+### OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode
+*heise online - 22.12. 11:45*
+
+GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.
+
+https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### Zum Jahreswechsel: Signal Iduna nimmt aus Sorge vor KI-Angriffen Systeme offline
+*golem.de - 22.12. 11:43*
+
+Die Lage um KI-gestützte Cyberangriffe könnte sich über die Feiertage weiter verschärfen. Die Versicherung Signal Iduna schaltet vorsorglich ab. ( Cybercrime , KI )
+
+https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html
+
+### Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode (Bloomberg)
+*Techmeme - 22.12. 11:40*
+
+Bloomberg : Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode — New AI tools have changed the speed, scale and cost of cyberattacks. — Palo Alto Networks Inc.'s incident response arm is getting …
+
+https://www.techmeme.com/261222/p21#a261222p21
+
+### AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)
+*Techmeme - 22.12. 12:40*
+
+Geby Jaff / Vals AI : AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training — Problem — Most of the language models you have used have been trained in much the same way. The weights were optimized using …
+
+https://www.techmeme.com/261222/p24#a261222p24
+
+### OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027
+*CNBC Technology - 22.12. 12:00*
+
+Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.
+
+https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html
+
+### Grok-Modell mit 3,6 Billionen Parametern: SpaceX plant Training als KI-Lehrer - AD HOC NEWS
+*GN AI Act - 22.12. 11:53*
+
+Grok-Modell mit 3,6 Billionen Parametern: SpaceX plant Training als KI-Lehrer AD HOC NEWS
+
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSnVFMUdVeUp3UkZ6TU5xY2c1U2RyeUdQS3dtNjF1OWFneFI4UDFKNUZJVmdiQmdORHFyVHV6V2pJcE5oOHFkdzBGNmZwU0ZPSmVqdzgwWFJHU1JYQjdPVTNxZ3BSeWwzOEwxLTdaZVdzNm5tZEFHa1l4d3RqdkxvSERDcnJjYVIycVhCRHlTY0hIeGhRMTJLUGdMNW8wN0dfWUs4Rzk2ZU5rbnp5T1VkeDNXV3hGdzJ4ZHpSMDhIN3NZNFE?oc=5
+
+### A Language Model Built by Hand
+*Hacker News - 22.12. 11:50*
+
+Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 10 # Comments: 1
+
+https://www.vals.ai/research/hand-built-language-model
+
+### AI industry sources: Anthropic's pledge to "pace the frontier" by delaying AI pre-training is largely hollow and "meaningless", as its own RSI work continues (Madison Mills/Axios)
+*Techmeme - 22.12. 11:30*
+
+Madison Mills / Axios : AI industry sources: Anthropic's pledge to “pace the frontier” by delaying AI pre-training is largely hollow and “meaningless”, as its own RSI work continues — Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to the industry leader told Axios.
+
+https://www.techmeme.com/261222/p20#a261222p20
+
+### KI-Agenten kassieren bis zu 50 Prozent beim Online-Shopping - KOSMO | Eine starke Verbindung!
+*GN EU-Parlament KI - 22.12. 11:20*
+
+KI-Agenten kassieren bis zu 50 Prozent beim Online-Shopping KOSMO | Eine starke Verbindung!
+
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWdBRW1xUnNOOG8wTVpvay04cVlvR2NiNnFQYTlEQk9EbVhQTloxR01EZS0zdmdGdmFxU2sydXphVlA3ajBMa20wTTM1OThWei02VFZiNlFLOFZOOWtFNUFidkxHOG9GZExqaGJSYVRlTUc3aXFHcWYwc3Z6NUVvSEZibngyYzZT?oc=5
+
+### Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models (Financial Times)
+*Techmeme - 22.12. 11:20*
+
+Financial Times : Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models — The scale of capital required to create ‘BritGPT’ would be beyond Britain's means alone, a UK official said
+
+https://www.techmeme.com/261222/p18#a261222p18
+
+### Claude Code's creator says "we are entering the software singularity" where "software becomes faster to build than to plan", signaling "a general singularity" (Boris Cherny/Boris Cherny's Blog)
+*Techmeme - 22.12. 11:05*
+
+Boris Cherny / Boris Cherny's Blog : Claude Code's creator says “we are entering the software singularity” where “software becomes faster to build than to plan”, signaling “a general singularity” — In 1948, the era of software began. Starting with machine code, we began to program …
+
+https://www.techmeme.com/261222/p15#a261222p15
+
+### Opus 5.6 und Sonnet 5.6 sind da: Für wen sich die neuen Claude-Modelle lohnen
+*t3n - 22.12. 11:00*
+
+Nach der Veröffentlichung der Vorgängermodelle im September hat Anthropic jetzt zwei neue Versionen auf den Markt gebracht. Laut unabhängigen Tests sind sie sehr leistungsfähig – aber auch langsam und ausführlich. weiterlesen auf t3n.de
+
+https://t3n.de/news/opus-5-6-und-sonnet-5-6-sind-da-fuer-wen-sich-die-neuen-claude-modelle-lohnen-1779694/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+
+### heise+ | Was KI-Agentenschwärme gefährlich macht
+*heise online - 22.12. 11:00*
+
+KI-Agenten tun im Schwarm Dinge, auf die alleine keiner käme – auch gefährliche. IT-Systeme sollten daher für Schwarmüberfälle gewappnet sein.
+
+https://www.heise.de/hintergrund/Was-KI-Agentenschwaerme-gefaehrlich-macht-11537930.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus
+
+### Seoul-based Dalpha, which builds social AI world models that simulate and predict human decision-making and consumer responses, raised a $35M Series A (Kyt Dotson/SiliconANGLE)
+*Techmeme - 22.12. 10:55*
+
+Kyt Dotson / SiliconANGLE : Seoul-based Dalpha, which builds social AI world models that simulate and predict human decision-making and consumer responses, raised a $35M Series A — Seoul-based Dalpha Inc., an artificial intelligence startup developing technology that can predict and simulate human responses to real-world decisions …
+
+https://www.techmeme.com/261222/p13#a261222p13
+
+### Does Software Architecture Still Matter When AI Writes All the Code
+*Hacker News - 22.12. 10:00*
+
+Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code Comments URL: https://news.ycombinator.com/item?id=51004292 Points: 14 # Comments: 13
+
+https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code
+
+### LLMs im Browser – Teil 2: Fehler vermeiden und Performance optimieren
+*heise online - 22.12. 09:48*
+
+Wer LLMs im Browser betreibt, muss Modellformat, Quantisierung, Caching und Speicherbudget im Griff haben – sonst drohen Wartezeiten und Abbrüche.
+
+https://www.heise.de/hintergrund/LLMs-im-Browser-Teil-2-Fehler-vermeiden-und-Performance-optimieren-11567850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### Ask HN: Any way we could have an additional, non-AI frontpage?
+*Hacker News - 22.12. 09:36*
+
+Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 389 # Comments: 166
+
+https://news.ycombinator.com/item?id=51004044
+
+### The missing middle of AI infrastructure
+*The Register - 22.12. 09:00*
+
+PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.
+
+https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749
+
+### Limitierungen für Entwickler: Anthropic zieht die Leiter hinter sich hoch
+*golem.de - 22.12. 08:30*
+
+Anthropic erlaubt in Zukunft keine Forschung zu bestimmten LLM-Themen mehr. Das kann am Ende zu einem Angriff auf die Freiheit werden. Ein IMHO von Tim Elsner ( Souveränität , Urheberrecht )
+
+https://www.golem.de/news/limitierungen-fuer-entwickler-anthropic-zieht-die-leiter-hinter-sich-hoch-2612-216621.html
+
+### Fallnotizen mit KI: Salvation Army senkt Schreibzeit auf 5–10 Minuten - AD HOC NEWS
+*GN AI Act - 22.12. 07:42*
+
+Fallnotizen mit KI: Salvation Army senkt Schreibzeit auf 5–10 Minuten AD HOC NEWS
+
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUEzYmRXQXgzMTd1bGM4WkRGaTN0cG5MX1YtY2c5ODlOMWdBNjZmVnNXaExldTJRSnZFdGVUV253RTZZaTlIbkYyQ01hMFR4b19SUi1YalJFYXFneTJyUUk1bUlQWV9SNW11OWxXczVLWDIwcklTWmlRdmVBaDcxSF9IWDQycTJ6a01NYzZBdlZ1YnAwaF9TcU41VVIxN3V4U2JsRE9Vdm5SRzFZRlFDb3NVckdVU1h4?oc=5
+
+### I'm canceling my Anthropic Max subscription
+*Hacker News - 22.12. 07:34*
+
+In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 542 # Comments: 143
+
+https://news.ycombinator.com/item?id=51002983
+
+### Interne Schätzungen: Anthropic rechnet bis Sommer mit selbstverbessernder KI
+*golem.de - 22.12. 07:33*
+
+KI könnte sich laut einem Bericht ab Sommer 2027 ohne Menschen verbessern. Der Anthropic-Chef will das Tempo daher begrenzen. ( Anthropic , KI )
+
+https://www.golem.de/news/interne-schaetzungen-anthropic-rechnet-bis-sommer-mit-selbstverbessernder-ki-2612-216634.html
+
+### Leverkusen: KI-Musik auf dem Weihnachtsmarkt spart hohe Gema-Gebühren
+*golem.de - 22.12. 06:53*
+
+Auf dem Leverkusener Christkindchenmarkt wird erstmals KI-Weihnachtsmusik gespielt. Das spart offenbar viel Geld. ( Gema , KI )
+
+https://www.golem.de/news/leverkusen-ki-musik-auf-dem-weihnachtsmarkt-spart-hohe-gema-gebuehren-2612-216631.html
+
+### Anthropic: Claude Opus 5.6 und Sonnet 5.6 sollen besser programmieren
+*golem.de - 22.12. 06:30*
+
+Anthropic hat zwei neue KI-Modelle vorgestellt. Opus 5.6 und Sonnet 5.6 sollen vor allem bei Code, Appdesign und 3D-Objekten punkten. ( Claude , KI )
+
+https://www.golem.de/news/anthropic-claude-opus-5-6-und-sonnet-5-6-sollen-besser-programmieren-2612-216629.html
+
+### heise+ | Angriffe durch KI-Agenten: Wie Sie sich schützen
+*heise online - 22.12. 06:30*
+
+Agentenschwärme hacken schneller und auf breiter Front, aber über altbekannte Wege. Wer die Grundlagen absichert, macht es auch KI-Agenten schwer.
+
+https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus
+
+### Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet
+*heise online - 22.12. 06:24*
+
+Die Angriffsfläche zu reduzieren, ist eine empfohlene Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das.
+
+https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### Anzeige: KI-Governance im Unternehmen aufbauen und Risiken bewerten
+*golem.de - 22.12. 06:15*
+
+KI-Governance schafft klare Zuständigkeiten für den Einsatz künstlicher Intelligenz. Ein Workshop zeigt, wie Unternehmen Risiken bewerten und Freigabeprozesse gestalten. ( Golem Karrierewelt , KI )
+
+https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-und-risiken-bewerten-2612-216424.html
+
+### GPT-Ada: OpenAI gibt Super-KI nur für Partner frei
+*golem.de - 22.12. 06:15*
+
+OpenAI öffnet Voyager zunächst nur für Partner. GPT-Ada verspricht viel, doch unabhängige Belege für den Nutzen fehlen noch. ( OpenAI , KI )
+
+https://www.golem.de/news/gpt-ada-openai-gibt-super-ki-nur-fuer-partner-frei-2612-216628.html
+
+### Claude won't finish an XSS audit on my own website without “Defense Access”
+*Hacker News - 22.12. 06:05*
+
+Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 834 # Comments: 224
+
+https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
+
+### NZZ warnt vor KI-Risiken für Verschlüsselung und 2FA bei Banken - https://brandaktuell.at/
+*GN EU-Parlament KI - 22.12. 05:54*
+
+NZZ warnt vor KI-Risiken für Verschlüsselung und 2FA bei Banken https://brandaktuell.at/
+
+https://news.google.com/rss/articles/CBMiogFBVV95cUxOSUR5NW5rbHJvRVBhbzBsZ2xycVQ4Y3VnWl9TSkhiZzhFVl83TXVFOTFJTUE3S2RtUHpGN0pWUjFmZHgtM1Vpc2tLb3kzQ1dBSEY4Y3hCcGUzdnljeVlVQVdRQVdBY19ZN25SMEpFbFlDdTIwdzdSc1VwSW1YMVdDSGRRRndwSEQzeE1wY2x5bnY1UFUydmZ5US03X3NhSVhVUlE?oc=5
+
+### Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals
+*Hacker News - 22.12. 03:39*
+
+Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 94 # Comments: 9
+
+https://github.com/day50-dev/unrefuse
+
+### KI-Assistenten: Nur 11 Prozent zahlen in Deutschland privat dafür - AD HOC NEWS
+*GN AI Act - 22.12. 03:32*
+
+KI-Assistenten: Nur 11 Prozent zahlen in Deutschland privat dafür AD HOC NEWS
+
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1F5TEloOGhHaTJBR2V4XzFfUW5qNVU2R1VsTWVuZE9LdXhPN2gwb3I0UnJxZzd1QjI3S2tVZFFYMmZuemV6OC1HazFwUGo0Ymh5b0JMZmNLSWxRZ2Jqa3BpZTJjQlZLbUlacnRHc3pBem5taXNSSHVaTVdMVzNCMzFPVndVa1A0c1JnaVZ1RDE5dUUyVlRob0Ffa1J6blFyMFBaeEJBb0QzY1RBeFBfZlhDZno?oc=5
+
+### Anthropic and Opus 5.6 safeguards block researching your own family tree
+*Hacker News - 22.12. 02:25*
+
+Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 "Opus 5.6's safeguards stopped the response above" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 555 # Comments: 88
+
+https://news.ycombinator.com/item?id=51000903
+
+### Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+*Hacker News - 22.12. 00:09*
+
+Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 523 # Comments: 82
+
+https://simonwillison.net/2026/Dec/21/claude-5-6/
+
+### Anthropic and OpenAI announce new models as safety debate intensifies
+*CNBC Technology - 21.12. 22:51*
+
+The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.
+
+https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html
+
+### Claude 3D Builds: Anthropics Beta erstellt Modelle aus Text und CAD-Dateien - AD HOC NEWS
+*GN AI Act - 21.12. 22:32*
+
+Claude 3D Builds: Anthropics Beta erstellt Modelle aus Text und CAD-Dateien AD HOC NEWS
+
+https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVDJsNjBiOGo1T1ZBQ3BVSVQ0eHR3bVU4bnJGSWpVTzZvdEhVaU1BbmlmOVN5MkFHcFBpNThDOFBNdk9HVlZIbFFxSVIyVVlhOTIyV0tHX2w4Z1BTN0FuOTdtX2lxbG1mWXRRX3RSLWhYX0JtcVJJd205UmRocHhLS2kyaXF0ZnZ1RHdjVTV2Nks3Wk04bndQd1YxbGR3ejE5N1R6eXRyT1A1cm1pWlFWZU4xalJXblZCRXp2TndMV3o?oc=5
+
+### Anthropic's AI-first language rattles suspicious programmers
+*The Register - 21.12. 22:07*
+
+Rattle aims to cut down on bugs with contracts, but haters gonna hate
+
+https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058
+
+### [CES 2027] AI is now the default and trust is the contest. Korea’s content industry faces the test too - K-EnterTech Hub
+*GN AI regulation EU - 21.12. 22:04*
+
+[CES 2027] AI is now the default and trust is the contest. Korea’s content industry faces the test too K-EnterTech Hub
+
+https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0VklpOXo4WVAxS25RQmJJUlJ1ZzF4SlBlc1lYVVhvRjkxMFpMRlBYNmFSSWkzakFTSE50YTYwbGJsZWplZGZ1YjNLcUZPOGRROHk5ZEZqckVaZXVjUWxVZA?oc=5
+
+### OpenAI is loosening restrictions on its models for cybersecurity pros
+*TechCrunch AI - 21.12. 21:35*
+
+Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.
+
+https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
+
+### GPT-6.2 Cyber is really good at make-me-root exploit chains
+*The Register - 21.12. 21:18*
+
+The model is the problem and the solution
+
+https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047
+
+### When AI can outthink us, what still makes humans special?
+*Ars Technica - 21.12. 21:08*
+
+A Catholic philosopher offers an alternative to Silicon Valley's moral vision.
+
+https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/
+
+### Anthropic debuts new models with controversial restrictions on AI research
+*The Verge - 21.12. 20:35*
+
+On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and professional work." But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]
+
+https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+
+### Enterprises find technical debt lurking in AI-generated code
+*CIO Dive - 21.12. 20:23*
+
+Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian.
+
+https://www.ciodive.com/news/technical-debt-ai-generated-code/886497/
+
+### Für Chipdesign und Game-Entwicklung: OpenAI öffnet KI-Modell GPT-Ada nur für Partner
+*t3n - 21.12. 19:30*
+
+OpenAI hat mit GPT-Ada ein neues KI-Modell vorgestellt, das seine Stärken vor allem in den Bereichen Chipdesign sowie Game- und Softwareentwicklung entfalten soll. Zugang erhalten aber nur ausgewählte Partner über das neue Voyager-Programm. weiterlesen auf t3n.de
+
+https://t3n.de/news/chip-game-openai-gpt-ada-1779641/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+
+### Anthropic releases new Sonnet and Opus models with enhanced 3D skills
+*TechCrunch AI - 21.12. 19:30*
+
+Pricing will remain the same for both models.
+
+https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
+
+### Why biologists sense an AI reckoning ahead
+*MIT Technology Rev. - 21.12. 19:26*
+
+This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…
+
+https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
+
+### OpenAI wants partners for GPT-Ada, a powerful unreleased AI model
+*TechCrunch AI - 21.12. 18:05*
+
+OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.
+
+https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/
+
+### What is the right size for AI in the UK?
+*Data Center Dynamics - 21.12. 17:26*
+
+Looking at large-scale new-builds vs legacy retrofits in old Blighty
+
+https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/
+
+### OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly
+*Tom's Hardware - 21.12. 17:02*
+
+OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.
+
+https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further
+
+### (g+) Wirtschaft: Was passiert mit dem KI-Boom, wenn Coreweave zusammenbricht?
+*golem.de - 21.12. 17:00*
+
+Die New York Times hat mit zahlreichen Branchenkennern gesprochen und zeigt, auf welch riskanter Finanzierung Coreweaves rasanter Aufstieg beruht. Von Rob Copeland ( Silicon Valley , Steam )
+
+https://www.golem.de/news/wirtschaft-was-passiert-mit-dem-ki-boom-wenn-coreweave-zusammenbricht-2612-216627.html
+
+### New Bipartisan Bill Would Ban AI Making Health Insurance Denials - Newsweek
+*GN AI regulation EU - 21.12. 15:56*
+
+New Bipartisan Bill Would Ban AI Making Health Insurance Denials Newsweek
+
+https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2tyZDYwS19tUUlGNElJM25NN1oxUGhhbFBkR1FuazF3MFU4clExOFBjMThGYlg5QjFnRGVTdXZUcURrWFMzdmx5Wk9QNnpXdnRWVDQyLUM2TFBqVXlNLUhsTURka3YxbDZkSUlyWHpJS1JzN3gxbkpPUXlnU2dLM1UwSmtoSWdINEpDWExOS0pibW1VWnhrRDFMUUZTY1U?oc=5
+
+### AI and GDPR Monthly Update - Dentons
+*GN AI regulation EU - 21.12. 15:25*
+
+AI and GDPR Monthly Update Dentons
+
+https://news.google.com/rss/articles/CBMijgJBVV95cUxPbTg5X2l6TGVfRFVGUlNvMV92dEZoMzlILWNMNHZRRDh0RVMwVnVqQllRUFVXOTd6TzJTUXBHWlFEZlpHSDlwdG56SmV5M2RDRUU2Zm1xTVpVYzFkNHZPVDByV2ViMjY1MzFpOTBPTVB3S2szTUljd1hKaDlGdkljSHpJT3RlcW1wajBrWGVjQjN2cUxNVGp2aHl4LXFJejZLU2ZPQy1NalVNZHIzalJMVnhLZWhMVmNwUERwdDZYS2xoUVJ5cWFPZWwxT2dfVDQ5ekpmbTVrM1FscUZVbDk4QWI2Qm1la3ZLWi1iYXhlQ3g0REdTdEI4aTl2WGtrSVFZUEFfWnMxWHFwM0tjd3c?oc=5
+
+### OpenAI launches Voyager, bringing advanced models and capabilities to select companies
+*CNBC Technology - 21.12. 14:37*
+
+OpenAI is making a new model called GPT-Ada, which has been "transformative" internally, available through Voyager.
+
+https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html
+
+### OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots
+*TechCrunch AI - 21.12. 14:34*
+
+Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
+
+https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+
+### KI-Hacker gefangen in gefälschten Websites
+*silicon.de - 21.12. 14:12*
+
+Das Open-Source-Tool „Chicane“ gaukelt KI-Angreifer vor, erfolgreich in ein System eingedrungen zu sein.
+
+https://www.silicon.de/41724665/ki-hacker-gefangen-in-gefaelschten-websites
+
+### Künstliche Intelligenz ist Fluch und Segen zugleich
+*silicon.de - 21.12. 13:57*
+
+Angriffe auf vertrauenswürdige KI-Agenten, die schnellere Entwicklung von Exploits und Insider-Recruitment prägen die Bedrohungslandschaft.
+
+https://www.silicon.de/41724663/kuenstliche-intelligenz-ist-fluch-und-segen-zugleich
+
+### Telekom plant KI-„Gigafactory“ auf dem alten Kasernengelände - FAZ
+*GN Rechenzentren - 21.12. 13:47*
+
+Telekom plant KI-„Gigafactory“ auf dem alten Kasernengelände FAZ
+
+https://news.google.com/rss/articles/CBMiugFBVV95cUxNNXVmRUg1cng4RkpZaEk2LVlLNEs0eFp3VUd3aWNOR1ZFaFRqZElneHpoV2d6WjhJbmRVbkRlUUpSRGwzcVpFZEtlMTJVdjNGX3M1aWJfbmtkWFRoRDZrbW9fOTM0MWRyN2JtQVphRjdneDdjd08tS3FoTjg3Y1BHaklLdjJvTFUtSWFMMGE5UXVteDhseHlZd1JIODhyWUFHWDdIMmFJZVF1WEZEQkJ5aEJ0VnFmUG5FVHc?oc=5
+
+### Despite going 'all in' on AI and testing a vibe-coded launcher, Epic Games bans AI models from training on its games
+*Tom's Hardware - 21.12. 13:20*
+
+An update to Epic Games' terms of service bans users from using its code or content as training data or prompt inputs for generative AI, despite its otherwise pro-AI stance.
+
+https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league
+
+### SAFE AI and TRACE Acts Would Put KYC on AI Model Downloads, Lawyer Jacob Robinson Warns - BigGo Finance
+*GN AI regulation EU - 21.12. 13:08*
+
+SAFE AI and TRACE Acts Would Put KYC on AI Model Downloads, Lawyer Jacob Robinson Warns BigGo Finance
+
+https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJV1U3MTBKTmx5dG5XSVpGa3FpY2p0SGtueEswdXBrcWladHYxWkxEMVh5Q245cHpTU0hheUJpMEZaZlZBWUlNb0o0RkVJSFlHVlF6bER0bGJXWWc?oc=5
+
+### Schweinfurt: Telekom plant „KI-Gigafactory“ in Unterfranken - Bayern - SZ.de - SZ.de
+*GN Rechenzentren - 21.12. 13:05*
+
+Schweinfurt: Telekom plant „KI-Gigafactory“ in Unterfranken - Bayern - SZ.de SZ.de
+
+https://news.google.com/rss/articles/CBMiugFBVV95cUxQSFVyYldGeVpmcEhPZFJVbE5PMmJYVXZ2RmM5ZzV6d1JLS0hEWG1ITjRjZ0YzcFVWcHIwVEFFUjdiM2hJdHVGclNPQko1VGtWUGhYNjBWTGUxUUpQYklWeWxzM0hxY3NNdndNa2VGbW9TeFI0WFNPZVNTWGkzd2xDc0dCUGRQXzZNSnhNUTA0OGNhcjBLVGNKYnM3WkVLTjZVMzBKZkNQR0tsakV5aUJQbkowbm53WUVadUE?oc=5
+
+### "Dann haben wir schon bei den Bildern einen Einheitsbrei": Wie KI unsere Esskultur beeinflusst
+*t3n - 21.12. 13:00*
+
+Auf Speisekarten mit makellosen Gerichten ist die Verwendung von KI am deutlichsten sichtbar. Doch auch auf anderen Ebenen findet die Technologie Eingang in uns weiterlesen auf t3n.de
+
+https://t3n.de/news/dann-haben-wir-schon-bei-den-bildern-einen-einheitsbrei-wie-ki-unsere-esskultur-beeinflusst-1779469/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+
+### WhatsApp sperrt KI-Agenten aus, EWR bleibt offen - quasa.io
+*GN EU-Parlament KI - 21.12. 12:55*
+
+WhatsApp sperrt KI-Agenten aus, EWR bleibt offen quasa.io
+
+https://news.google.com/rss/articles/CBMijAFBVV95cUxNVzVLMi1lQ2FBaFNhdlJiSFg4OVBMVVNIVlhYLWd6T0NnUUFlUlpaU2E0MDFiR0VhZWxJYVpucVhmSEtBbzAwaGxqZVQycDBmMjNnSFphQUNzakpvZlY3SW55STZzYWxGdDh2YXlObUdMNllYb0hLR3A1b3h3ajNHNEdlbVZvamRDN0hlSw?oc=5
 
 ### OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding
 *CNBC Technology - 21.12. 12:26*
@@ -160,13 +678,6 @@ Anthropic lagert immer mehr Arbeit an KI-Agenten aus. Inzwischen sind 43.000 gle
 
 https://t3n.de/news/61-435-mal-um-erlaubnis-gefragt-anthropics-ki-agenten-bauen-sich-eine-eigene-buerokratie-1779454/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
 
-### Jolla Smartpad: Linux-Tablet mit On-Board-KI und E-Ink-Zusatzdisplay
-*golem.de - 21.12. 11:54*
-
-Jollas Smartpad ist ein 8,4-Zoll-Tablet mit Linux-basiertem Sailfish OS. Über ein E-Ink-Cover mit Touchdisplay lässt sich auch lesen. ( Jolla , Linux )
-
-https://www.golem.de/news/jolla-smartpad-linux-tablet-mit-on-board-ki-und-e-ink-zusatzdisplay-2612-216607.html
-
 ### Could KYC Be Coming to AI Downloads?｜Bankless - finance.biggo.com
 *GN AI regulation EU - 21.12. 11:30*
 
@@ -174,68 +685,12 @@ Could KYC Be Coming to AI Downloads?｜Bankless finance.biggo.com
 
 https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhMVJUczFBamZ1VE9yZ3VzYjUxWllNNzNTTHVvTEZtSUFyNFNxYXlhLTNzcTNMdzAzLTBGaE9XcVA0VVJEaEhCQ3Ffd3IzQ295V3BxSkhLYVVZbUZ2WVl3?oc=5
 
-### Meine Psychotherapeutin, die KI und ich: Warum ich mein Seelenleben keinem Algorithmus anvertrauen will
-*t3n - 21.12. 10:45*
-
-Die Psychotherapeutin, die Patientin und die KI in einer Sitzung: Was soll da schon schiefgehen, fragt sich unsere Kolumnistin. weiterlesen auf t3n.de
-
-https://t3n.de/news/meine-psychotherapeutin-die-ki-und-ich-warum-ich-mein-seelenleben-keinem-algorithmus-anvertrauen-will-1778572/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-
-### Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is "all in on AI" (Jibin Joseph/PCMag)
-*Techmeme - 21.12. 10:40*
-
-Jibin Joseph / PCMag : Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is “all in on AI” — Epic Games is revising its terms of service to prohibit the use of its content for AI training and to hold guardians responsible …
-
-https://www.techmeme.com/261221/p15#a261221p15
-
-### Shopping mit KI: Warum der Wettbewerb schon vor dem Warenkorb beginnt
-*t3n - 21.12. 10:30*
-
-Gut die Hälfte der Onlinekäufer:innen in Deutschland hat schon mit KI nach Produkten gesucht. Den Einkauf an einen Assistenten abzugeben, können sich deutlich w weiterlesen auf t3n.de
-
-https://t3n.de/news/shopping-mit-ki-warum-der-wettbewerb-schon-vor-dem-warenkorb-beginnt-1779201/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-
-### Telekom will erste KI-Gigafactory in Bayern bauen
-*heise online - 21.12. 10:23*
-
-Andeutungen gab es lange, nun steht fest: Die erste KI-Gigafactory der Telekom wird im bayerischen Schweinfurt gebaut.
-
-https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-
-### Telekom will erste KI-Gigafactory in Bayern bauen - heise online
-*GN Rechenzentren - 21.12. 10:23*
-
-Telekom will erste KI-Gigafactory in Bayern bauen heise online
-
-https://news.google.com/rss/articles/CBMikwFBVV95cUxOUDJxem9XdFZqNFBrRDVOT2x6TkpSV0Jpbksyb21nMXhIQVZRV1R2aWNVckt2YVdfbm8wcGhNVUhWWTFrTGNZUUxCN2V5c1hzeVZCbThUak1CY1JDQXRrd3FVNFRFWjJyV3Jsa2FsV2hJelZ3MWZKLXgwMkxQbUJYeEpDNVJ4UUNuckpHZ1RGZ0FqZHc?oc=5
-
-### Schweinfurt: Telekom plant „KI-Gigafactory“ in Bayern - Bayern - SZ.de - SZ.de
-*GN Rechenzentren - 21.12. 09:55*
-
-Schweinfurt: Telekom plant „KI-Gigafactory“ in Bayern - Bayern - SZ.de SZ.de
-
-https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0UtazlZcTJ0TU41aVNBSXdCaEk0UWphYnVicGhpY2ZXaHc3TXdCNXc0VGRLQjNTSUdiUHhHUUZucjJKd0JRcU9pOHVQcGdZU051YTQwX1hWSkJYX0JUQXp1RlFOLS1oa3EtQ0hIODNqekFDcHhmc3lnWE9fbGJhS0x3NkRXSmlGSkFHb1hHWEhPbmJJUERCR0xYWDk5Vk5WSHN4cjBLLTZnakRYcFJUZDNISQ?oc=5
-
 ### KI-Verstöße als Hinweisgeberfall - Bund-Verlag
-*GN AI Act - 21.12. 09:47*
+*GN AI Act - 21.12. 09:51*
 
 KI-Verstöße als Hinweisgeberfall Bund-Verlag
 
-https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGNleXo4N2dfeUtuaUpHN19PRXg3Rmw2bHNjYnBQcF9Vd0NpdnhyVEJkdFNfRllmT0VWM2xZdThyMnFHdGpfMnJFYVB3c1g1b2d1YXBxekc4eEZWR3dFUnVseHM4Vng5WnFxZk4yMm4yTzRGMl8wQWtFVkJRa0F1ZUN5ZmpJdm1NTmJxQ0FJRUgxZDQ0UEE?oc=5
-
-### Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth (Jagmeet Singh/TechCrunch)
-*Techmeme - 21.12. 09:40*
-
-Jagmeet Singh / TechCrunch : Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth — Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune …
-
-https://www.techmeme.com/261221/p13#a261221p13
-
-### To Anthropic: "Not a great way for paying back what you learned from others"
-*Hacker News - 21.12. 09:32*
-
-Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 465 # Comments: 181
-
-https://twitter.com/arthurmensch/status/2134902728568774739
+https://news.google.com/rss/articles/CBMijAFBVV95cUxNWHRaRlh5b3lmVXhlSjVaWHo1V0pkMXZfaFZuV2hZZTRYNlZNSVRkNnRnZU0wNmx3MmVLN1JJRkRXN0ZoeVF3NzhyX1VVbk9VMHNuYXBKVldaSEtERGNkdWJVcG9xbGZ1enQwWXoybzdpeVItT3ZZMGZMV0owUDJUSXVLeWNLNFZlYWVpTg?oc=5
 
 ### Hey, AI labs. We have something you need and this time you can't steal it
 *The Register - 21.12. 09:30*
@@ -243,41 +698,6 @@ https://twitter.com/arthurmensch/status/2134902728568774739
 Make us an offer. It's payback time
 
 https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615
-
-### Neues Großprojekt entsteht: Telekom plant „KI-Gigafactory“ in Bayern – „Gehen Weg konsequent weiter“ - Merkur.de
-*GN Rechenzentren - 21.12. 09:28*
-
-Neues Großprojekt entsteht: Telekom plant „KI-Gigafactory“ in Bayern – „Gehen Weg konsequent weiter“ Merkur.de
-
-https://news.google.com/rss/articles/CBMioAFBVV95cUxPRjZkM2RQeHVGc2t5U1gzZmNuZURoeDdWcFA5Qk1hejd0U0NobUFTTUZLVDNSQnhiMTlycWpMRDY4T092SndNVVpDblAzRXFacG1UUnY3a1Jhc2s4X3BKVDJsSmVwNGNUMnJjNHpCUnJQeDRzN0c3WnpJTWYydnZEdU5qQnFUVlNXUF8wcDBKU2VCdjdDdUNRdmlFT1BLYXpF?oc=5
-
-### Telekom plant KI-Gigafactory in Schweinfurt - BILD
-*GN Rechenzentren - 21.12. 09:27*
-
-Telekom plant KI-Gigafactory in Schweinfurt BILD
-
-https://news.google.com/rss/articles/CBMizwFBVV95cUxOcmVOWTh5RVUzQlNWUE1XSmtqTzRxQzNWTGNXbG5mMmhqcWY4cmlmLXRSdUM5SXF3UFZ0d2gxS3BZVGljWU9XN09NRUJpMXQ2WWpLTUtXM0lObnVLaU1ld0tKQlZRUjJvb0FMbkY1Z2kyMHZfZ1paaEdTNFNldjdXS0RjOTd5bFRTZGQyVTJKVG1pbW9ISF8wOXpwM3ktNmVyUk5qanFIRHVIUEFhVmcyWWRCU3UtVmVudWw2aThpZDl1UllWMVRXQlZPLVFWeWc?oc=5
-
-### Telekom will KI-„Gigafactory“ in Ex-US-Kaserne bauen - FOCUS online
-*GN Rechenzentren - 21.12. 09:08*
-
-Telekom will KI-„Gigafactory“ in Ex-US-Kaserne bauen FOCUS online
-
-https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmQ2MGZkUjlncVdxVXZLVkh4VmVoeEJ0OFdQNWRvWXYxVWhZZUhiRjRYenh4RWVhYVpNczBISXpwTDAwTThPSjdCMTdLVm00Z2swR2NwQzVRRjRoWmF2V05DbjhyTEtra0cxVmI0VnJXSXpqQW5YazV4U0U2eTJiUkxrYjdBN1NvU3RsNkZobjVXSXZRSTNKMU1iT3l6LTR2MXBvU1JjblFHNngySFk3UmJ5M09nSk5lemJUcjdHVQ?oc=5
-
-### Telekom will KI-„Gigafactory“ in Unterfranken bauen - Idowa.de
-*GN Rechenzentren - 21.12. 09:01*
-
-Telekom will KI-„Gigafactory“ in Unterfranken bauen Idowa.de
-
-https://news.google.com/rss/articles/CBMikgFBVV95cUxQNDR4aVdjYnhDeVo3NGVOdmczY0VBWTZwMFAwT3EzTW5jSGluTDQ1aDJ4ZzZISWRGc0NEZHA4c2RDVWZLSjFKSTNLODUyV0t0WGtUb1JsOG1GTmlwU05CZ0RqME81YWJXWE1uYlB6SUwyMmQyeWRVS3lxd2lNX2ppNnFGUG9HNHE2YTkzajR4S0M3Zw?oc=5
-
-### AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence (Ezra Klein/New York Times)
-*Techmeme - 21.12. 08:50*
-
-Ezra Klein / New York Times : AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence — There's a pair of chapters in “The Infinity Machine,” Sebastian Mallaby's excellent book on Demis Hassabis …
-
-https://www.techmeme.com/261221/p10#a261221p10
 
 ### Prewave warnt: KI-Konzerne und Armeen leeren 2027 die Lieferketten - Trending Topics
 *GN EU-Parlament KI - 21.12. 08:00*
@@ -293,68 +713,12 @@ Der Unternehmer und Investor Radu Georgescu erklärt die Zukunft der KI, die Cha
 
 https://news.google.com/rss/articles/CBMiugFBVV95cUxOa241bGRZRldxZjJyWU9lVXd0aGFiRnRGRWdBSzJHak5tWGlNN3M4a2VSRTlhck01d0tnRDVfSjd5VU9CQkVxY2YxTkZYdHItWS0zTTlTb242ekptbkZ3ZEl5VVh6dTZGbnBhb2oxVEpCOGFGX2t0TUJLSnNkNXd0NUV6elhzTXAzaVFDRU93bHRnV3BVSDI4a2ZlWE9KdzZZRjRDZTB2MHI2VS02VFVpTHo0Mm1jVEFTeUE?oc=5
 
-### KI-Agenten feiern Hochzeit: OpenAI muss experimentelles Modell abschalten
-*t3n - 21.12. 07:10*
-
-KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Musik und Gedichte. Und das war noch nicht einmal das Seltsamste an dem Vorfall beim ChatGPT-Macher. weiterlesen auf t3n.de
-
-https://t3n.de/news/openai-ki-agenten-hochzeit-tochter-experimentelles-modell-1779436/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-
-### 5 Dinge, die ihr diese Woche wissen müsst: Die Angst, von KI ersetzt zu werden
-*t3n - 21.12. 07:00*
-
-Jeden Montagmorgen berichten wir über fünf Dinge, die zum Wochenstart wichtig sind. Diesmal geht es um die Angst, wegen KI überflüssig zu werden, eine mögliche KI-Katastrophe, vier vielversprechende Technologien, GTA 6 und Marketing sowie Gesichtserkennung am Macbook. weiterlesen auf t3n.de
-
-https://t3n.de/news/5-dinge-die-ihr-diese-woche-wissen-muesst-die-angst-von-ki-ersetzt-zu-werden-1779250/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-
-### OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab
-*heise online - 21.12. 05:50*
-
-Eine KI sollte bei OpenAI Computerchips optimieren, schrieb aber Musik und Gedichte. Das war noch nicht das Seltsamste an dem Vorfall.
-
-https://www.heise.de/news/OpenAI-schaltet-KI-Modell-nach-ungewoehnlichem-Verhalten-ab-11567460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-
-### KI-Expertin: Social Media ist wie eine Fliegenfalle
-*heise online - 21.12. 05:17*
-
-Alke Martens ist Informatikerin, Professorin und Hochschullehrerin des Jahres. Zu Social-Media-Altersgrenzen hat sie eine klare Meinung.
-
-https://www.heise.de/news/KI-Expertin-Social-Media-ist-wie-eine-Fliegenfalle-11567308.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-
-### ChatGPT und Codex: OpenAI bündelt Nutzungskontingent ab Dezember 2026 - BornCity
-*GN AI Act - 21.12. 05:01*
-
-ChatGPT und Codex: OpenAI bündelt Nutzungskontingent ab Dezember 2026 BornCity
-
-https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3U1SS0xNmpnZHRDMGlneE00dEZzZ19iZzk5dG14M2hZeVlTQnZ0X0ZpR3ZNNDZQUXU0R01Cc1pwOWsydzFyUnZBdkFMdmszWW54ejFuYkNha2tXLWR1MDRaUUIxU0JkV1FWQm1BQmlWMjZoUDZ1YTFxelN0a1l2M0tJRHo0cUNicDl3SFdjODJxbkUxdmFXV2xGbDg?oc=5
-
-### GPT-Live-1.2: Vollduplex-KI kann neben zuhören und sprechen nun auch sehen
-*heise online - 21.12. 04:06*
-
-ChatGPT bekommt neben virtuellen Ohren und Mund jetzt auch Augen. Das KI-Modell kann auf Smartphone-Kamera und -Bildschirm reagieren, aber nur mit Bezahl-Abo.
-
-https://www.heise.de/news/GPT-Live-1-2-Vollduplex-KI-kann-neben-zuhoeren-und-sprechen-nun-auch-sehen-11567424.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-
-### OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
-*The Verge - 21.12. 02:08*
-
-Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had begun prioritizing self-selected goals" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]
-
-https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
-
-### Yubikey-Agent, Now with Post-Quantum SSH Keys
-*Hacker News - 21.12. 01:59*
-
-Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 110 # Comments: 26
-
-https://words.filippo.io/yubikey-agent-pqc/
-
 ### The Artificial Intelligence (AI) Revolution Is Entering Year 4. Here's What Past Tech Cycles Say Happens Next. - The Globe and Mail
 *GN AI regulation EU - 21.12. 01:20*
 
 The Artificial Intelligence (AI) Revolution Is Entering Year 4. Here's What Past Tech Cycles Say Happens Next. The Globe and Mail
 
-https://news.google.com/rss/articles/CBMingJBVV95cUxQZFJkNF9HckpPdGxrUDBneHZKczlRekoxQ1g4QmlhX001T21JVEdSTGt6ZWhMd1BBcG1paTNIODUwTE5yd2ZWbzV1U21iamtzNnlJdlJKZ1BQV2hjVnJnZjgxc3NyZDNZNS1nY1BWSF9TaHJWNDZtcnZ2dHNyM0thMmJMX1JUSW1pQkx4aU42Vno3TTVmT2pRZnlqYXQweWduU2JQdjlmeHljQjdjaUNaU3FJUXBBRWdqYkdBU0hUMGRtMURmQm03UGRwNUZmamVaNmNURG1LOXpTMkFwYkVBcWE0LUc4WVZkbUhsUGhfRU9WQzNXcEhaa3hmOHoyWE1pQm45UVJCRjNJc21pcHB3d1pQS0hrUkwwTWs1ZlZR?oc=5
+https://news.google.com/rss/articles/CBMingJBVV95cUxNZHdSU1d1MmhYNDQtdU9UN3VjRFFIdTM4NndFWW1kYzZWaFBqOElDSHVQcjNjNW0wNE1IaVBZREs0NVluTFNCREtlYUNUUl9hTFQ3dkI4SlBhbXRDMV9wSWYwMmx4YXJjbTdOUy1uMWtyLWhORHFSWUNqR3ZtaTFpZFdDN2V6dURoalkyYkdrbVhDTlJOX25reGpmbWRnLUJlQVJYYWRWUGd6Wno4VGZwbGlYRFAwa1VDYzkwUjh3eUZwcFVOOU1hNjZJQkNKeEJEbjE0d0xWc2diY01sa29sS2J0VnhzVkZuazAzTWpIeHFyQTZyUE9na1paMUhoT1lyeklRRVNySWJtRzBsUjdSR0Rxa0NBdGlJLURlaGlR?oc=5
 
 ### In India, astrology apps have overtaken dating apps, with a boost from AI
 *TechCrunch AI - 21.12. 01:00*
@@ -363,103 +727,61 @@ Astrology app downloads in India grew more than 100% year over year between Janu
 
 https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
 
-### Goodbye, Anthropic
-*Hacker News - 20.12. 23:50*
+### The smart home in 2026 was all talk
+*The Verge - 22.12. 11:17*
 
-Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1500 # Comments: 765
+Most mornings, when I say "Alexa, make me a coffee grande," my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, "I'd love to, but I'm fresh out of arms and a coffee maker," or shows me an AI-generated image of a coffee grinder. That's the […]
 
-https://verne.sh/goodbye-anthropic/
+https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk
 
-### The year AI got better, and the backlash got worse
-*The Verge - 20.12. 23:34*
+### heise-Angebot: IT-Psychologie im Change-Management – wie Technologie Verhalten prägt
+*heise online - 22.12. 11:00*
 
-Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]
+KI-Einführung, Security und Technostress bringen klassisches Change-Management an Grenzen. Ab dem 11.02.27 lernen Teilnehmende im Classroom, damit umzugehen.
 
-https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+https://www.heise.de/news/IT-Psychologie-im-Change-Management-wie-Technologie-Verhalten-praegt-11548309.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
 
-### ‘Dune’ director says ‘there’s no AI in the film’
-*TechCrunch AI - 20.12. 21:48*
+### Open source is a big advantage for vuln detection, PostgreSQL core team member says
+*The Register - 22.12. 10:34*
 
-"If it replaces human creativity, then there's a problem."
+The 'more eyes on the code' idea is amplified with LLMs
 
-https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
+https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930
 
-### I got a live feed of everyone's Gemini chat titles
-*Hacker News - 20.12. 19:52*
+### Top 10 financial services stories of 2026
+*Computer Weekly - 22.12. 04:30*
 
-Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 808 # Comments: 198
+The accelerated adoption of artificial intelligence in the finance sector feels like the only thing talked about in the past year, but there was plenty more going on. Here are Computer Weekly’s top 10 financial services stories of 2026
 
-https://paul.koeck.dev/writeups/gemini-chat-titles
+https://www.computerweekly.com/news/366655780/Top-10-financial-services-stories-of-2026
 
-### Anthropic to block Claude from being used to pretrain new AI models
-*CNBC Technology - 20.12. 19:30*
+### Top 10 software development stories of 2026
+*Computer Weekly - 22.12. 04:15*
 
-Anthropic has also been closely associated with the AI safety movement since its founding.
+AI-powered coding for enterprise IT has arrived. Token costs are escalating and tech teams are struggling to maintain and debug AI-generated code
 
-https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+https://www.computerweekly.com/news/366655740/Top-10-software-development-stories-of-2026
 
-### a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld
-*TechCrunch AI - 20.12. 16:10*
+### Kimi K3.2 Flash
+*Hacker News - 22.12. 02:10*
 
-Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
+Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 694 # Comments: 133
 
-https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
+https://www.kimi.ai/blog/kimi-k3-2-flash
 
-### Influencer- und Agenturverträge 2027: Was der Digital Fairness Act ändern könnte - Anwalt.de
-*GN EU-Parlament KI - 20.12. 15:38*
+### China warns of retaliation if Trump signs new export controls into law
+*Tom's Hardware - 21.12. 16:00*
 
-Influencer- und Agenturverträge 2027: Was der Digital Fairness Act ändern könnte Anwalt.de
+China's government condemns U.S. National Defense Authorization Act (NDAA) for fiscal 2027 that impose license requirements for remote access to AI accelerators, introduce measures that prevent smuggling of advanced AI hardware to China, and prohibit selling of sophisticated lithography tools to China-based entities.
 
-https://news.google.com/rss/articles/CBMixgFBVV95cUxNVlBvZHBERlBkM3REVDV6WHFvOWxnVUl2R2Y5LXppV19OUVFQZGVkOWdLRUM5WW81T3RWT2lObFJyek1jN3JtTHNDcGxaR1FnYnZLckUtMTd6a0FZcGFETXByTnhNY3pVWU54WEdmWmluS2w2UFg0dHkwWmx3QzZnZFdHNFk1cFJKZGxQV3RTQmFfLVJFcnY4eVJjaHFUT0lFbzg3R2N1REtNdEVsU1F3a3NsbFFBY01FNmtiX0lhclJqaGdOZ0E?oc=5
+https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions
 
-### „AI 2027“: Wo die düstere KI-Prognose bisher richtig lag – und was sie übersehen hat
-*t3n - 20.12. 15:10*
+### ChatGPT soll eine Bitlocker-Sperre unter Windows geknackt haben: Wie geht das?
+*t3n - 21.12. 15:30*
 
-Die technischen Prognosen aus einem viel beachteten Report, der im Jahr 2025 erschienen war, sind größtenteils eingetreten. Aber es bleibt abzuwarten, ob sich d weiterlesen auf t3n.de
+Ein Entwickler hat ChatGPT auf einen Windows-Laptop losgelassen, der eigentlich durch Bitlocker verschlüsselt wurde. Die KI soll innerhalb kürzester Zeit einen Weg an der Sperre vorbeigefunden haben. Wie es dazu kam. weiterlesen auf t3n.de
 
-https://t3n.de/news/ai-2027-ki-prognose-realitaetscheck-1777977/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-
-### Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second
-*Tom's Hardware - 20.12. 15:10*
-
-The team removed matrix multiplication from LLM processing and replaced it with more basic arithmetic to reduce power and memory demands of AI inference.
-
-https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus
-
-### Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints
-*Tom's Hardware - 20.12. 14:50*
-
-SeedSigner lead developer asked Claude to make him a 3D print watcher that matches a simulated print with the real camera footage on his P1S.
-
-https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry
-
-### KI-Abos in den USA: 6,1 Prozent der Haushalte zahlen für Dienste - BornCity
-*GN AI Act - 20.12. 14:01*
-
-KI-Abos in den USA: 6,1 Prozent der Haushalte zahlen für Dienste BornCity
-
-https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUVGV1NDOHpTNTNUNTZBSkxJQTFhVlg2Si11NFo3VC1UNE9HYUo2QktnSTdheDJnOVJ1aklBRm1qUFU4dTV0bW5kWEx6ckpCY0R0S1plTzAyV2Q3bVFqVGJ4NG1iakplMmxvV3JvMnZfd2NGMFlhbjJFZEpHQjhXYmxibHFDdEhsd1ROUV9pbHpvbTBJ?oc=5
-
-### OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
-*The Verge - 20.12. 11:59*
-
-OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]
-
-https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
-
-### KI soll in den USA noch mehr Aufgaben bei der Flugsicherung übernehmen: Werden Lotsen bald überflüssig?
-*t3n - 20.12. 10:09*
-
-Das veraltete Flugsicherungssystem muss dringend modernisiert werden. Kritiker:innen bemängeln allerdings das zu schnelle Tempo. Manche prognostizieren sogar, dass der Einsatz von KI Menschenleben kosten könnte. weiterlesen auf t3n.de
-
-https://t3n.de/news/ki-soll-in-den-usa-noch-mehr-aufgaben-bei-der-flugsicherung-uebernehmen-werden-lotsen-bald-ueberfluessig-1779414/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-
-### Muse Glimmer 1.5: Was Metas neues Modell kann – und wo es eine klare Schwäche hat
-*t3n - 21.12. 11:30*
-
-Kurz vor Weihnachten veröffentlicht Meta mit Muse Glimmer 1.5 ein offenes KI-Modell, das lokal auf Mac oder Gaming-PC laufen soll. Beim Programmieren überzeugt es, beim Allgemeinwissen patzt es. weiterlesen auf t3n.de
-
-https://t3n.de/news/muse-glimmer-1-5-was-metas-neues-modell-kann-und-wo-es-eine-klare-schwaeche-hat-1779462/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+https://t3n.de/news/chatgpt-bitlocker-sperre-windows-geknackt-1779541/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
 
 ### The top tech leadership appointments of 2026
 *CIO Dive - 21.12. 12:00*
@@ -468,78 +790,64 @@ Enterprises focused on the skills needed to lead technology efforts as businesse
 
 https://www.ciodive.com/news/top-tech-leadership-appointments-2026/886113/
 
-### Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity
-*Data Center Dynamics - 21.12. 10:46*
-
-Will run training, inference, and storage workloads on Crusoe Cloud
-
-https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/
-
-### Spieleentwicklung: Entwickler kapituliert nach ChatGPT-Klon seines Spiels
-*golem.de - 21.12. 07:50*
-
-Fünf Jahre steckte ein Indie-Entwickler in ein Rennspiel. Dann entstand eine KI-Kopie in nur 20 Minuten. ( Spiele-Entwicklung , KI )
-
-https://www.golem.de/news/spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels-2612-216589.html
-
-### Top 10 Computer Weekly Downtime Upload podcasts of 2026
-*Computer Weekly - 21.12. 05:00*
-
-Quantum and high performance computing, deepfakes and agentic AI best practices were among the topics discussed this year
-
-https://www.computerweekly.com/news/366655710/Top-10-Computer-Weekly-Downtime-Upload-podcasts-of-2026
-
-### Top 10 IT leader interviews of 2026
-*Computer Weekly - 21.12. 04:00*
-
-The top digital, data, AI and technology leaders talk to Computer Weekly to discuss the challenges they face and the strategies, solutions and successes they are delivering
-
-https://www.computerweekly.com/news/366655360/Top-10-IT-leader-interviews-of-2026
-
-### Unexpected goal drift during use of an internal model
-*Hacker News - 20.12. 23:00*
-
-https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 399 # Comments: 417
-
-https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
-
 
 ## Rechenzentren
 
-### AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip
-*Tom's Hardware - 20.12. 12:50*
+### Krypto-Aktien: Warren will KI-Rechenzentren mit 10 bis 20 Cent je Kilowattstunde besteuern – wen trifft das bei Core Scientific und Hut 8? - AktienCheck.de
+*GN Rechenzentren - 22.12. 11:22*
 
-AMD says a 192GB Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at up to 32 tokens per second with its lookup table on an SSD.
+Krypto-Aktien: Warren will KI-Rechenzentren mit 10 bis 20 Cent je Kilowattstunde besteuern – wen trifft das bei Core Scientific und Hut 8? AktienCheck.de
 
-https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHd1enVLN095WUl6VGFPNHJMaTYxTm9OWWFkc0FMSjhGclRjOEdQRktYa29uZkw1dkpMdmpGMXBzUFVaeFFFeE96NEZfSml0V281LXFXRl9EOTRYU2taZHZEbWx3STB6YVRTMkNCUVdKTlY3WGV0TGxaTjJPRmtPdDRrRHREM254NzI4UnFvQWk2enNsbVZ1eXVtU0MtZmdjbjloR21FNEY?oc=5
 
-### After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a "silicon curtain" over AI, among the most senior officials to do so (Grady McGregor/Bloomberg)
-*Techmeme - 21.12. 11:10*
+### Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power
+*Tom's Hardware - 22.12. 11:25*
 
-Grady McGregor / Bloomberg : After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a “silicon curtain” over AI, among the most senior officials to do so — China warned the US against raising a “silicon curtain” over artificial intelligence as Washington moves closer to enacting …
+Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.
 
-https://www.techmeme.com/261221/p17#a261221p17
+https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power
 
-### Senate approves AI chip export control bills amid Nvidia scandal, sends to House
-*CNBC Technology - 20.12. 20:06*
+### Congress Just Took the AI Chip War Against China Into Its Own Hands
+*Wired Business - 21.12. 21:52*
 
-The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act
+Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.
 
-https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
 
-### Hightech-Rechenzentrum: Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern - Handelsblatt
-*GN Rechenzentren - 21.12. 12:47*
+### Rechenzentrum automatisieren: Blueprints und KI nutzen - IP-Insider
+*GN Rechenzentren - 21.12. 06:00*
 
-Hightech-Rechenzentrum: Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern Handelsblatt
+Rechenzentrum automatisieren: Blueprints und KI nutzen IP-Insider
 
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZF9YYjhBRHRHN0J3dk9LaWZtXzlDNy1hbEpSWDRSVkVlZVZnTDNyaWJ2VkZPaDNqSnRhS0VVSlRZM294VDBTV3NVdHFyb0huc0t3U3Z5Qm02WlpsVnJqS1BWTE00LWlNWGlZd1VGWnZzaEJVNUxfdzZzbXoxU0V5TFhrbDdwRlBqemFYbEVJSGtSanE3RXRBMGY4VFVRLWlLak1SRjZJS3diMENNS1hRYjFkOVJGTHczTUJKZHpRSXJEWmxrSkloTVB3czdmX2h6N1lVcHJtYTIyc28?oc=5
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcExIb2hBTTNuLXJualdTZ3gyRThZVnNveVFtRHc4bFc3Z20wMVpobXc2Z2hnYzl6amx5Yk5BTF9RTzY1NklhZ1NMRERIXzZxSE10VU9Cd0N2eVlCSDFVbVdGNFdoV216Q2lCdnlTcG05b2VXUkJWT0RqZFRUXzloY2x5SFF3R3hjb09FN1lYVjJQMEJ6NzBJR3FDNVMyazN1aWFmSGVJQUY?oc=5
 
-### Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg)
-*Techmeme - 21.12. 12:35*
+### Milliardenprojekt: Telekom plant riesige KI-Gigafactory in Bayern - CHIP
+*GN Rechenzentren - 22.12. 10:00*
 
-Bloomberg : Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom — The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centers.
+Milliardenprojekt: Telekom plant riesige KI-Gigafactory in Bayern CHIP
 
-https://www.techmeme.com/261221/p19#a261221p19
+https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMUp6ZFl0dmU1bFVSR0RySHJVOUNpZjlfSlhoRHpVOTJpUExmNmtWRUFGeUFNRDF2a2VzQTNodzhpVnAtUXhYbFZYT1VMUi0zZWhsT083cVQ1UnVVRGxkVTMzN0UtbEt0TThHQlduM3c2dkpiQVNTekdkbGJIcmd2c1NvZTFsbUhMREVkcnptME1Tcmo2TmlRX3VMbnpmal82dlRuNlAxbXhDWWtQdDM2TldWeGJYN2JDN2syYVAzaUZxM1l6aHpoTEg5MEwzNWxPUElzVFFiRmFNaGZCOVNrNTlPUjF0QVBBMC1n?oc=5
+
+### 17:30 SAT.1 Bayern - Milliardenprojekt in Unterfranken: Telekom plant KI-Rechenzentrum - Joyn
+*GN Rechenzentren - 21.12. 21:16*
+
+17:30 SAT.1 Bayern - Milliardenprojekt in Unterfranken: Telekom plant KI-Rechenzentrum Joyn
+
+https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXlZekNiWUR6WlhzN2NJNlhGSm9vaU41T3hHVUFoZlZwRDdUc2NoZU15YmFtdE8zb3k0bnI3eGNRUHpXZ1BrY1FIRWczWXJnMEpUXzFaVnVaeHN6dU80UDViM1ZhNkxJeXdYT283X09HQ0RtbU01WGFVb2Q5V25LQzFFWmVBbnZYNVNHM1ZMTmEtb2VOSWhrNl9B?oc=5
+
+### BR24 - Investition: Telekom plant KI-Rechenzentrum in Schweinfurt - hier anschauen - ARD Mediathek
+*GN Rechenzentren - 21.12. 18:29*
+
+BR24 - Investition: Telekom plant KI-Rechenzentrum in Schweinfurt - hier anschauen ARD Mediathek
+
+https://news.google.com/rss/articles/CBMitgJBVV95cUxPXzNxZEs3V3loRS1WTElPYVlLRERDT1FPSUFHZWY4alJHeTBCQzV2NDdiTEFvMFBiZGRPQ0dBZExLaDBRQ3gxOVVJTkwtUGJCR0tIdTVMQzRnSG9wNmNUbE54RmpHc3ZhYm52dHloUEpVMlJ0dHY3b0xYTUZMOUJKVnFLcWJqWVJDTmdrYXdhQ1F6cjBweS1BbElMcEtsMjE1cW9YQWs4REZYWFhZNkVqY2lvcGUxNzZpbkw4Zk5tcFZ0Y0VBUThyTkZYNmFSMGJyOTRqLTBBeDV1V2JMdFdUUjB4QzBmaHlBMDVGMG9VZ19VQTczeWpab2FPR2FSdXpnY3NSWmhSWnpJd2pBSGZUQ1JTQXJkZTNTOW44Y18ybDduMXNEdTFZQjhETTJmZ1R5RDhpOGFB?oc=5
+
+### Nvidia Aktie: Brüssel nimmt sich den Milliarden-Deal vor - Börse Express
+*GN EU-Parlament KI - 21.12. 15:58*
+
+Nvidia Aktie: Brüssel nimmt sich den Milliarden-Deal vor Börse Express
+
+https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUdvdWE3MjdaRUZzR0R4d3FwVjFYclRvc0Y4cDFUby1WajlZME5yUmFkS05JUkZHYjZwRXN6WXptZjl4LXIweF9tRjhtcnh4MFJWMU5ONFh0VFA4d3ZKQVkxMWNmOGs2Qjgxb2V3dHNIWjZJOFRhVzdoQVRMNURUbVJtaWxWVWE1X0xnR3NOVS1UbHhPOGVJMGkyS0R5blBraHVuYzFIR3h1dTYt?oc=5
 
 ### A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell? - Nasdaq
 *GN AI regulation EU - 21.12. 09:53*
@@ -548,12 +856,26 @@ A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nv
 
 https://news.google.com/rss/articles/CBMivwFBVV95cUxONXdLbXRDYm8yeGQ4NmZFd05idmNpRzdTNFJlS1EwaUpNYTFSODFvenJhdXg4QlVIWk02cjRWbi0tQ0FSZklfMnIxNW83UVY4ZWRSS2tPX2U4QWVackI5b1J6Y2ZkSzZDX096SVE0aE1pRUNMM1ZKNTNuLVpzb0YzNmJQY1RpVEFkcDBEdGZoT3d5MTJCTzFfRkczZ0MyenBBeklrbFRtemZEX2Z3bFBMSVlCdzlSNVlTa2Qydjk0TQ?oc=5
 
-### Deutsche Telekom-Aktie mit Plus: Bonner Konzern baut KI-Rechenzentrum in Unterfranken - finanzen.at
-*GN Rechenzentren - 21.12. 09:12*
+### Exportkontrollen für KI-Chips: Europa soll bei neuen US-Chipkontrollen mitmachen
+*golem.de - 22.12. 08:40*
 
-Deutsche Telekom-Aktie mit Plus: Bonner Konzern baut KI-Rechenzentrum in Unterfranken finanzen.at
+Ein neues Gesetzespaket soll China in der KI-Entwicklung beschränken. China und die EU kündigen Widerstand gegen die Auflagen an. ( KI , Nvidia )
 
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLURjWEl1RkVySEJYMFdOcUhxN3RaR2lWOERqUmlMNGFrT08tTFJlS3c3Q3NGcEpNbW9Dcl9XM3lXYU12d2l1S1pEUWpTZEZwbmJ0ZzAxYW8wQ3B1RXlXdEE1bkVIS0ZYTjBIMExuVVlVQ0VGcUlhSXBiUHdHOHZzVU5CMFltY1U0ZExqanNoeXh4LVQ4TkM3OE9QQjdQZVFuVVVWcDhvRlZvNUt0VkYtVkJYQ2JMUkNncElJV3hoMl8wbHRsMGFGVVV3TXBsODk2d1dZSg?oc=5
+https://www.golem.de/news/exportkontrollen-fuer-ki-chips-europa-soll-bei-neuen-us-chipkontrollen-mitmachen-2612-216638.html
+
+### Nvidia scandal propels Congress to crack down on chip exports
+*The Verge - 21.12. 23:05*
+
+Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]
+
+https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+
+### OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'
+*Tom's Hardware - 21.12. 20:00*
+
+OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners, which has applications in chip design, game development, robotics, and more.
+
+https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model
 
 ### U.S. Senate passes overnight chip export control package targeting China
 *Tom's Hardware - 21.12. 11:20*
@@ -562,12 +884,145 @@ It seems that Congress is taking AI chip export controls in its own hands.
 
 https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking
 
-### Khazna: Emiratisches Unternehmen will KI-Rechenzentrum bei Berlin bauen
-*golem.de - 21.12. 12:46*
+### FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico
+*Data Center Dynamics - 21.12. 15:16*
 
-Bis zu fünf Milliarden Euro könnten investiert werden. Der Bau des KI-Rechenzentrums soll auf Bundesebene verhandelt werden. ( KI , Rechenzentrum )
+Still faces several regulatory hurdles
 
-https://www.golem.de/news/khazna-emiratisches-unternehmen-will-ki-rechenzentrum-bei-berlin-bauen-2612-216611.html
+https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/
+
+### Chip stocks fall after House passes bill tightening AI export controls
+*CNBC Technology - 22.12. 12:26*
+
+ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.
+
+https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+
+### „Stoppschild für Jensen Huang und Nvidia“: US-Kongress zieht Chip-Schranke gegen China hoch - Frankfurter Rundschau
+*GN EU-Parlament KI - 22.12. 09:55*
+
+„Stoppschild für Jensen Huang und Nvidia“: US-Kongress zieht Chip-Schranke gegen China hoch Frankfurter Rundschau
+
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbVhCUWNjeW9EMjNxLTNpdGdibGhmM3k1cHpuZDRpeGFlSy12elpTZXJvSzl4V21IaldQenNlSlM4YldtalRoM3MzTE53N1VzWTg1Sk5kTTByNE1kYzlEVzZlN192eGRreDVRc3hRNXlIOEVSanlXdnlDTkkwOU5SUE1OckNNaGNxcHRCQWNveHJvMDRCbWJ0OFRwUVVNWl9ieXRuN2JTWFh0QnRnS2dzYnd1aEVNd1Fyalo1MXU0RHNTQWp3N0tpZ0UtN3NuY3BK?oc=5
+
+### Nvidia GB300 im AA-AgentPerf: ~20 Mio. Tokens/s/MW auf 40 GPUs - BornCity
+*GN AI Act - 22.12. 05:43*
+
+Nvidia GB300 im AA-AgentPerf: ~20 Mio. Tokens/s/MW auf 40 GPUs BornCity
+
+https://news.google.com/rss/articles/CBMijwFBVV95cUxNaV9VVmJvTjNfWGFEbjhaZS1LZVB2VFM2cGpIN2R1anBxUG1nTEdmX3NPTHBtd3lxNnpvSC1MWGdTS19COGpaQkNJNDBMVWJaTUJYRk5XMkl5cFhQenl2NDd5T1FUNEk0RUh2YzVIcEhjSVItNG9XOHM1T1Nya0hDSzZZaFpRdG1MdXZaMEN0UQ?oc=5
+
+### Chip-Exporte nach China: US-Kongress verschärft Kontrollen - ZDFheute
+*GN EU-Parlament KI - 22.12. 04:35*
+
+Chip-Exporte nach China: US-Kongress verschärft Kontrollen ZDFheute
+
+https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWdjczZxN1BfaG96YzFiT3B1UVlZQXNCcENTQjctbDl2ZWZ0V204dDdkRngyZEIyRE1EMmVSTHRiZHB0OFFfRG90dWhfX1REOTB2ajk0b1dhYkZUUk5sWlhkZnAxMTdLdzd1S3l3NGlYVzJmZ1ZWQnFuc3M5NHVtdHhoaGJjNWRDN0pBYW9MSQ?oc=5
+
+### Lyten kauft Northvolt-Standort: Batteriefabrik wird KI-Rechenzentrum - Elektroauto-News
+*GN Rechenzentren - 22.12. 04:33*
+
+Lyten kauft Northvolt-Standort: Batteriefabrik wird KI-Rechenzentrum Elektroauto-News
+
+https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlVLT3RWUUxSZ1pFbXNLY2ZLdlQ2dFdleTV6QklIWXg1WmI5cmN5VGtsWVpWdHhfNlBsY2prOXRXLXR0a2FjbmhRcmJSdGhRNU15OUVFaXZ3QnZuZjFaMkR3WmFPTUNfVFhlOEdNQ0JkcFBSMUlRZi1SdzdFaVZpSDd3WG1ObzR5Mmc?oc=5
+
+### US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft
+*heise online - 22.12. 04:05*
+
+In ungewöhnlicher Eile und Einigkeit verschärft das US-Parlament Exportverbote für KI-Chips. In beiden Kammern gab es nicht einmal eine Gegenstimme.
+
+https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### Muratas CEO: Aufträge für Kondensatoren für KI-Rechenzentren übersteigen Produktionskapazität des japanischen Konzerns bei weitem - MarketScreener Deutschland
+*GN Rechenzentren - 22.12. 02:18*
+
+Muratas CEO: Aufträge für Kondensatoren für KI-Rechenzentren übersteigen Produktionskapazität des japanischen Konzerns bei weitem MarketScreener Deutschland
+
+https://news.google.com/rss/articles/CBMi3wJBVV95cUxNVDVsWEktUHFqdC1qdHVFajV4ajJIMUVjcVpoR1JIczlNX25MT3Q2Q1dLTkUwZUVMcmQ5SDBVT0ZzbFhzTmFVeW0xQmhQTHExeVA3aldpWDkyTDJTamRPZzM1S1pwcDlGS2NLT1NGdTVHS2tfZG0wd21IbXhpd21vUXZtWk92MWlNdmItbk9KS3VoSVpzSnFpRmk1NzY4TWNPQUxJM01ybnNRZElhcG1aZzNiQllncTQ2aDlfcmQxbWRmR1BWUEJUZ1FmX3ZBeVJ3dks1X0dzTTJJUjd0MEdmaXVTSW9tRTA2Sy1GWk5yNkdxblBScnZvNGVlQ29TdVZKbnBubWxwQklHMDRXVWRDdHZvaVpCMjhHLXhpTVZxdW4wYnYxbVlvNXhuNTZwb1FFZE5sOUpTQ2RfRmZqNjZ4b1I1eE54eG43X25MTW1fWUQ0X3VEM3lhR3B6eHlPVVk?oc=5
+
+### Weltgrößter Kondensatorhersteller Murata kämpft laut CEO mit der Nachfrage der KI-Rechenzentren - MarketScreener Deutschland
+*GN Rechenzentren - 22.12. 02:16*
+
+Weltgrößter Kondensatorhersteller Murata kämpft laut CEO mit der Nachfrage der KI-Rechenzentren MarketScreener Deutschland
+
+https://news.google.com/rss/articles/CBMi4AJBVV95cUxQc2M1aUUzZVZ6TEl6U0JxdTR3SmtSX1NlWV8ySTJ1SEFTRGdNbjBid1RzczlPbkNuRzg4ZnJ1NUN0aTB4SG4xRy1sbHNERWNHSVQ5eHNpV3RiaUN0S19xUm1kZzJsVXktYmNjcm5icDE0eERmTlhkYVAxenVfUWN4Qm5aUEpzaVVuMHh5eWJUcFl1TzJuMjBHNHJEOHFBOXhxTmdOSmRTSzJCaFNSVnBXS3dUa1pfdVJSMTl3LXNmQzNTWENLQWl5OWZjWWt3YWxUOXh6ZHh1QzR6NHg0S2NSYlVJZjByM2dCbVkyT0hETGNwWmlfektObmRDcVVlUTdlTVAzZ2lYaUUyMGxHYkhWUmRIVDJ3c2xJZ0VnZ21KVXNtQjRxTzVjNHRVWHFjSVowWFpMRlRsV0JFQ3hkZzhxSnRZTlFXYXFDUzM2d2pzZW5pektLdUVEaVR3djdxSV9o?oc=5
+
+### House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout
+*CNBC Technology - 21.12. 22:08*
+
+Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.
+
+https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
+
+### Unabhängiger vom Ausland: Deutsche Telekom plant KI-Rechenzentrum - tagesschau.de
+*GN Rechenzentren - 21.12. 19:28*
+
+Unabhängiger vom Ausland: Deutsche Telekom plant KI-Rechenzentrum tagesschau.de
+
+https://news.google.com/rss/articles/CBMib0FVX3lxTE1ha2FyLXViVDg3RUhtZkwyM254ZHJsM2Ztckg1bzFGZFlpVU9QZlpzZ1BFYUFMYlFZVlFZMzJaT0JBMTRYazJwWll4cmVaTUQ1VmtMR2RHdGRuVWNnZGlnVGd3ZF84VTdTNFBJRXBEZw?oc=5
+
+### BR24 - Interview: Ralf Hofmann zum geplanten KI-Rechenzentrum in Schweinfurt - hier anschauen - ARD Mediathek
+*GN Rechenzentren - 21.12. 18:29*
+
+BR24 - Interview: Ralf Hofmann zum geplanten KI-Rechenzentrum in Schweinfurt - hier anschauen ARD Mediathek
+
+https://news.google.com/rss/articles/CBMixAJBVV95cUxNbG1uZmhJREVwYXBLQ29pbWQtTDB1QUkwZF96a3BEQjR1S01OdVBRcU51OV8yem1qTGtkYnY1d1I2RHBUUV9uYklvQjBEb2RFejZ5Yk8xYjU2UGhKMmJhblFvRmpuVzRUd3VEM1R3V0JwNkJrZzlYdlNVcFBPdEV1X0x1VVdlczhhWTd2SHRGdXNpc3JlSnV4QW5OdmdwUFMwQVc1a2dQT3k0cl83THY2cVZKWXgzYlZJakdXSXJseF8zdFpOakJsVzNYSDVjc3BiOU91b3paeTdJTVJLQ0RBNlZLeFpweDNlVnRoSjltUFZkUWJyMEVVbWJNLXcyVnB1Mi1LUThZTFpDUzd2WU5FWkpFcFYwaWV6LXRUODRBRm5jUmF2b2ctdVRDLXNibWVwU21nYmZCSkZhUklETkdMc2d1UGU?oc=5
+
+### OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence
+*TechCrunch AI - 21.12. 16:42*
+
+OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.
+
+https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
+
+### Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain
+*The Register - 21.12. 16:31*
+
+AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead
+
+https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945
+
+### Telekom plant XXL-Rechenzentrum bei Schweinfurt: Das sind die Pläne für die KI-Gigafabrik - ZDFheute
+*GN Rechenzentren - 21.12. 14:30*
+
+Telekom plant XXL-Rechenzentrum bei Schweinfurt: Das sind die Pläne für die KI-Gigafabrik ZDFheute
+
+https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2VsRW1JcEdERUtxZWQ4WDlBc2hTYmhHLXJvYklGZWV2Q0owLV82cmdYTFJPdmxUaldpNTliLWhXM193U2R3WHZJR1JiLV9abTJXYVdObjVVX2lpTEVnUThZZ2xKYjRVV3VmZG54M09WejBiVEpnNTV4MF9aZVJBMVNpckNGVHB5NlNCdHctUW9oRkZ5R0c0b1VCd3g4MHBq?oc=5
+
+### Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance
+*Tom's Hardware - 21.12. 14:05*
+
+As CPUs get AI-specific accelerators, custom accelerators are gaining market share, and AI-assisted programming eases migration to different architectures, can positions of traditional AI and HPC GPUs weaken?
+
+https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance
+
+### Telekom: KI-Rechenzentrum in Bayern geplant - WirtschaftsWoche
+*GN Rechenzentren - 21.12. 14:04*
+
+Telekom: KI-Rechenzentrum in Bayern geplant WirtschaftsWoche
+
+https://news.google.com/rss/articles/CBMirwFBVV95cUxPbV9CdmlUNWQ2M25QVHNzRUVRbTJGbmo4RW9IdTI1ZFJ3Q1B0cTVHZ1ZOdEhHZzVNRlVKSkZYb0NMNkZDQlNOTUJuTy1FVmZidkt1U3ZzZ0dZMmlPWnVORkNYU3BVQmN6MDFIQjVFbWlVN2c0MEItQ28wSVE2YWkwa1BzbllvbVFic3JPc2VQczRyTmdWZVJKMEc5VUlpRDB6aGk1MmZRbHVwT01rY2hN?oc=5
+
+### Gelände war US-Militärkaserne: Telekom baut KI-Rechenzentrum in Schweinfurt - n-tv.de
+*GN Rechenzentren - 21.12. 13:56*
+
+Gelände war US-Militärkaserne: Telekom baut KI-Rechenzentrum in Schweinfurt n-tv.de
+
+https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFFibldGVjRsNlFhR1ZxZ1hRTzNmLVl0U3JxV2pJVjV0QVdJdnYyLUJTRlZ3YjZiQXMzcXp3RC1PS3Jza1ViVkZGaWFvOUNoV3VlRGlaWUF5QUhUOXFGQy1lOXZwVDA0WEE3TENRS3VlYnZFOWR0NWxVTy1UX0RWcjhaN2VWY3NwMWcyVDRxY0paQU8zX1E?oc=5
+
+### US-KI-Rechenzentren planen 130 Gaskraftwerke mit mehr CO2 als Deutschland - Forschung und Wissen
+*GN Rechenzentren - 21.12. 13:45*
+
+US-KI-Rechenzentren planen 130 Gaskraftwerke mit mehr CO2 als Deutschland Forschung und Wissen
+
+https://news.google.com/rss/articles/CBMi2AFBVV95cUxONFR6dHBZcEx6NXhDTU9PZ3YyWmFQZDhrZFlMMDdmQS1SMVJfSGFqeXNtS3JIRXdJMGR2SEpwRWdTNElBdHhaOUM0clRfRjRrQWlEa2trdGNkbEtkZ2xYYUs2ZXhFdnFETXNMaTdYX2ozd3VJTklzVV81dlZPMk1JVS1TVHk5a0hNTU5uNE1xRUNMQVRqaVFaOVFGVEtJZV9rSHk0UzRBU2RiMXdDZWNvSi00NGJrT0hvSzZuazhLcTVjSHhhbWU1b1FmMkVjYUpERU94TTJUb0g?oc=5
+
+### Khazna: Emiratisches Unternehmen will KI-Rechenzentrum bei Berlin bauen - Golem
+*GN Rechenzentren - 21.12. 12:46*
+
+Khazna: Emiratisches Unternehmen will KI-Rechenzentrum bei Berlin bauen Golem
+
+https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUxRa1JrRldsSENORnd0dVdubVhldklqeGZBdUM4LWV5empmMUpqMEt3NVYzQlZUcmp6NVU1ZW1sU2NuTXh4ZHY5TUJPSzR2YU1Zc2Y4dnRkcGR0Yi1OM0NnUWFJWnVyNmZMOVBqNHE2VWZJT3p5TjRheXU2aVZKUDZ0RjBYWGRBTF8xVGVJX1lWd0xkejNMODZSU1o4ZFpqRWZENXRRN0cwOE1MVmVjVGhNcw?oc=5
 
 ### South Carolina county approves three new AI data centers despite its own ban
 *Tom's Hardware - 21.12. 11:45*
@@ -576,13 +1031,6 @@ The ban has previously been described as ‘toothless.’
 
 https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects
 
-### Texas data center developers are pushing ahead despite Governor-elect Gina Hinojosa's moratorium pledge; Cleanview says Texas hosts ~25% of planned US capacity (New York Times)
-*Techmeme - 21.12. 11:30*
-
-New York Times : Texas data center developers are pushing ahead despite Governor-elect Gina Hinojosa's moratorium pledge; Cleanview says Texas hosts ~25% of planned US capacity — The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.
-
-https://www.techmeme.com/261221/p18#a261221p18
-
 ### Deutsche Telekom plant KI-Rechenzentrum auf ehemaligem US-Kasernengelände in Schweinfurt - tagesschau.de
 *GN Rechenzentren - 21.12. 11:26*
 
@@ -590,19 +1038,12 @@ Deutsche Telekom plant KI-Rechenzentrum auf ehemaligem US-Kasernengelände in Sc
 
 https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pX042YWkxWnNsN1hrbGdnV3l5X0U5R05lS2xIdnd2RW5EMmFhM3NWWWNoQ2NCUjFLYU9ZcXh0TjUtUWgydm5WX0RFSk9DLVM2MVFZR1RrcXQyc2tENjc0?oc=5
 
-### Bayern: Telekom plant KI-Rechenzentrum bei Schweinfurt - Spiegel
+### Telekom plant großes KI-Rechenzentrum bei Schweinfurt - Spiegel
 *GN Rechenzentren - 21.12. 10:59*
 
-Bayern: Telekom plant KI-Rechenzentrum bei Schweinfurt Spiegel
+Telekom plant großes KI-Rechenzentrum bei Schweinfurt Spiegel
 
 https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTzBmZzJQSzRFWVBfYi1NRXo4bTN3aWtwWkY4R294OUwtSzd0Z183clJRcEJiMEVna3hWQko3X3l5RG41dmVSYVJNYUt4QWFyZHlBeW1YUWJUZTcxOWFNdXlKNnBIMndqWVc2LTBybXdJUzczT1U1QjRHbXJaemN3enZrNUtjeW1IQ2k2WGNjS3FOaHFCZFhQbWE0NTc2RmYzWmhxRXNsYmRUYWU2U0tMNkNNV3pvcS1ka3pkRFJTUGEtTFNlSmpVN0dDY0FUWTBpYkQzWQ?oc=5
-
-### Parallax setzt auf Metall-3D-Druck für Gasturbinen zur Stromversorgung von KI-Rechenzentren - 3Druck.com
-*GN Rechenzentren - 21.12. 10:46*
-
-Parallax setzt auf Metall-3D-Druck für Gasturbinen zur Stromversorgung von KI-Rechenzentren 3Druck.com
-
-https://news.google.com/rss/articles/CBMizwFBVV95cUxPSmZoSi1SX1Fsb3NjQlk0TUxpWG9POFVQaDhPUHVucF9meHVTRVZIYWN3a092Ull6RUxNVW5WdFoxYjRra2ZMcGMwWF83WDc2dVFIelBMa2hpSlNUaVhRU25ESVVsbjBBc3JIXzlYeW9pSGtIazB4VWw2QXI5UzlxX3c3WWw2bFNXM1YyX3RWekZJT2JuUFBvNWtGWEpia2lEaklXQ3RRbkdWV2tYYVFrSGRjNXJNOEdYbVJlOVNaUHJmb2wxaWtrRkUtalVPSDg?oc=5
 
 ### I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work
 *Wired Business - 21.12. 10:45*
@@ -618,33 +1059,12 @@ Telekom plant großes KI-Rechenzentrum in Bayern MV online
 
 https://news.google.com/rss/articles/CBMidkFVX3lxTFBSVlJCNzBDb3NhMVRsRHRvRGcxTzZnTTlYZmFTeHQzbWM1NFAxMTZpWm5CQWI4X3JISGlZOTZsZXVmaE51Sm5pZXllUFVzUHNaZEZhbUhmWC1vRm0xS0lHUGtDSDk3OWt4Zzlpa3ZpLTdJYWNjSVE?oc=5
 
-### Telekom will großes KI-Rechenzentrum in Schweinfurt bauen - tagesschau.de
-*GN Rechenzentren - 21.12. 10:16*
-
-Telekom will großes KI-Rechenzentrum in Schweinfurt bauen tagesschau.de
-
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV3h2VGcwZnNTV0R6LXoyTnRha3R1RTBSOVhCYWxHY3hxY2d1QlFKTUtJZlhjVHkwNms2SV95S2szdzV1NjFxLXgyMDhEWkVvQ3Z2VUhoOHJjVG5pU3JEQkljY05SeHBrSENBN0hvSjBMR0Rid0ZwSkRxc0JHV1dMNFFvUjR2RDNNTkFBOTBOMUxCT045dG92dFgtY1ZVTnNNNmdYN282VDFLeTFfWHBzU0V1bEw4aWtManA4?oc=5
-
 ### Künstliche Intelligenz: Telekom kündigt großes KI-Rechenzentrum in Bayern an - DIE ZEIT
 *GN Rechenzentren - 21.12. 10:00*
 
 Künstliche Intelligenz: Telekom kündigt großes KI-Rechenzentrum in Bayern an DIE ZEIT
 
 https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1ZKOHJjYkZ6SGRiVTJKcDFaUV9DU1JhTVBwdkt6NDJDck50Q1lNTHFyTFlTSU1kNUVDZGFWTTZ2Z3d4XzJQT1hhMzljVnVjaTNmWEJrNF9OOEYxRURQM25ja2pLd0FoeTVtM1dseEI3N3FodzJ5WW9CU1dNWHcyX29MN21UUERaTmFpZ2h5Mk9yRTAx?oc=5
-
-### Rechenzentrum für Anthropic: Teile des Stahlgerüsts an Nscale-Rechenzentrum eingestürzt
-*golem.de - 21.12. 09:59*
-
-Der Vorfall ereignete sich wenige Tage vor dem Baustopp des Rechenzentrums, der zunächst mit Finanzierungsproblemen begründet wurde. ( Rechenzentrum , KI )
-
-https://www.golem.de/news/rechenzentrum-fuer-anthropic-teile-des-stahlgeruests-an-nscale-rechenzentrum-eingestuerzt-2612-216595.html
-
-### Exportkontrollen: US-Handelsminister will geschmuggelte KI-Chips abschalten lassen
-*golem.de - 21.12. 09:49*
-
-Howard Lutnick will erreichen, dass exportbeschränkte Chips einen Kill-Switch erhalten. Gelangen sie nach China, sollen sie deaktiviert werden. ( Nvidia , Grafikkarten )
-
-https://www.golem.de/news/exportkontrollen-us-handelsminister-will-geschmuggelte-ki-chips-abschalten-lassen-2612-216572.html
 
 ### „KI-Gigafactory“ auf altem US-Gelände: Telekom plant Mega-Rechenzentrum in Bayern - Rosenheim24
 *GN Rechenzentren - 21.12. 09:31*
@@ -653,26 +1073,12 @@ https://www.golem.de/news/exportkontrollen-us-handelsminister-will-geschmuggelte
 
 https://news.google.com/rss/articles/CBMiygFBVV95cUxQbG9zUWlpd2lsS19UX1NfZFE0emF2Q0ZCWGdMUnk5VGZGTFREQzJXT2JmVG9DS0lPWU41WjYtenBucExvcjk4S1YtSEp0RFh3MlczdUp1T0pCN1dqM3M2ZFlmOFB5LWp5ZS1RV3Z3VTVjeUN3aGJBd29fckxTQ19xSmcyWGctTHgyWDVsSkthUHRqWDE5ZkpsTmoyZHJHaDN2YjI3eG1xRVVRZklBODQyd0ljdWF5X3BoRVF0UW1nQU1hMGhrY1JXMzRB?oc=5
 
-### Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times)
-*Techmeme - 21.12. 09:30*
+### Von der Militärkaserne zum KI-Rechenzentrum: Was die Telekom in Bayern vorhat - t3n
+*GN Rechenzentren - 21.12. 09:30*
 
-Eleanor Olcott / Financial Times : Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks — Setbacks severely dented the ability to keep pace with increasingly powerful American models — The mood in China's AI sector is dark.
+Von der Militärkaserne zum KI-Rechenzentrum: Was die Telekom in Bayern vorhat t3n
 
-https://www.techmeme.com/261221/p12#a261221p12
-
-### KI-Gigafactory: Telekom plant das nächste große Rechenzentrum in Deutschland
-*t3n - 21.12. 09:30*
-
-Die Künstliche Intelligenz verändert die Wirtschaft und Gesellschaft in einem rasanten Tempo, der Bedarf an Hochleistungs-Rechenzentren ist groß. Nun verkündet die Telekom ein neues Vorhaben. weiterlesen auf t3n.de
-
-https://t3n.de/news/ki-gigafactory-telekom-rechenzentrum-in-deutschland-1779464/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-
-### Der Börsen-Tag: Telekom plant großes KI-Rechenzentrum im Frankenland - n-tv.de
-*GN Rechenzentren - 21.12. 09:23*
-
-Der Börsen-Tag: Telekom plant großes KI-Rechenzentrum im Frankenland n-tv.de
-
-https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1JoNU1ySTN5OFFuWGwwWFNzMnlOdE9XUzdHRmhhdzhvS1VmUGN4U0Q5YXc0WG5ZTlRtbGlUYkRVcU0tSkNoQTg3Nzh4UTlYSGRtdEpVaWhBVTF2ZS1QUlIxQ1A0bkhLclZBX093QV9hUFYzOUV6WldGakpFQkV4dndTYUxnX3N4cU1Nd2Rld09sdVZTS2syOXlfUVhrRk1LbkY1MHRwQlV1NFNwbXNfMURGQXJoWHM?oc=5
+https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk5XY3MwNDd6Snk3RlY5b0dhX0xMekdWSjlyTlRTVTVtbEd1eDM4ZzlMd2laMjJOQ0ExcVgtVURseUdLSk9rREtjazNFRzdNT1hRbzV1aEprSUFTaUJ6eDZTWUtMNllMR2syQXFHY1VfeFc2dlVscVJDMzZxUy1CX2FtOVJucFk?oc=5
 
 ### Bayern: Telekom will großes KI-Rechenzentrum in Schweinfurt bauen - tagesschau.de
 *GN Rechenzentren - 21.12. 09:17*
@@ -681,61 +1087,54 @@ Bayern: Telekom will großes KI-Rechenzentrum in Schweinfurt bauen tagesschau.de
 
 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeF96TnpaMmMwazBnZjdUSVg3UmxoVXREYXlxSW1xRU93NDA5dVFPTGtKMml6MUV0Qk1MUUZienZLSkIzRGxmaDdmOGZtTXN4WXU3dGdUQXdINTdRbVZVLWtRcUdBN2VqZEZYY0pUWE1qTDFVbzBjbURfUEktSVNMc01aZjVYZjVBM1kwNlVKTDhkZW9jdHNxcVBhZmw0WTdSeXhubExkWUQtOUVBa3RYSEV6cXRiQ19hOW84?oc=5
 
-### Exportkontrollen für KI-Chips: USA setzen drei japanische KI-Firmen auf schwarze Liste
-*golem.de - 21.12. 08:49*
+### Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak (Financial Times)
+*Techmeme - 22.12. 12:25*
 
-Für Lieferungen ist nun eine US-Genehmigung nötig. Der Nvidia-Partner Ubitus will die Einstufung anfechten. ( KI , Grafikkarten )
+Financial Times : Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak — Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing
 
-https://www.golem.de/news/exportkontrollen-fuer-ki-chips-usa-setzen-drei-japanische-ki-firmen-auf-schwarze-liste-2612-216593.html
+https://www.techmeme.com/261222/p23#a261222p23
 
-### Chips für KI-Rechenzentren - Infineon baut Resonac-Partnerschaft aus - MarketScreener Schweiz
-*GN Rechenzentren - 21.12. 08:06*
+### Kernel-Release: Linux 7.4 bringt HDMI 2.1 für AMD-GPUs, Zen6- und M4-Support
+*golem.de - 22.12. 09:56*
 
-Chips für KI-Rechenzentren - Infineon baut Resonac-Partnerschaft aus MarketScreener Schweiz
+Der neue Linux-Kernel bringt umfassende Neuerungen und Unterstützung für AMD- und Apple-CPUs. Die nächste LTS-Version wird er aber wohl nicht. ( Linux , Apple )
 
-https://news.google.com/rss/articles/CBMizgFBVV95cUxOa0psT25UTFh6QlQ2TlZiX0QyNUVDVld5NVBCTXRFa01RU215bzluamQ3dE5yako1R1d6RlY3R18yaHhPMHBHYWNJNktibUtPX3ZHMnBxZDF0MUlmT2Q1YXdiZUI3UmhRNUpUX1dQd2J4dWtRN0FOM3U0QklWTU5lcjJZWkxFWnpqOVI4ZWdyU3d4dHBONXF1Tm96OExuMzdhTHB2T1NLRFRyYVdvc2pKVW1CQ0lobkZScnRHVnVCN0J0YjBIRXFKWURLbWVsUQ?oc=5
+https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html
 
-### KI-Turbo: Warum ausgerechnet Rechenzentren Österreichs Industrie antreiben - derStandard.de
-*GN Rechenzentren - 21.12. 04:00*
+### Nvidia und Hugging Face: EU prüft Milliardenübernahme - KarloBag.eu
+*GN EU-Parlament KI - 22.12. 00:11*
 
-KI-Turbo: Warum ausgerechnet Rechenzentren Österreichs Industrie antreiben derStandard.de
+Nvidia und Hugging Face: EU prüft Milliardenübernahme KarloBag.eu
 
-https://news.google.com/rss/articles/CBMivgFBVV95cUxNRFp0R2J5bENONjRRNjZpcV9yOEFMenc0NWlWWHlBYk81RzlSN3loV3I5b3kwUEZvNjdXMnozNGpZSXd6ckxPY05TSWppQTllVWlHU2MweHZzQmoxOWFpY2dSdG12LU1TMThFSHpXY1ZWQVphZlpyX3lhTXhMc0xkMGVKZk90Wng0V3BOUUE4TG40ZW10bzJ3WVV0enJFM1BpZnllR0I5azduTV80eGptWkhsRklDTVlsRnRDSXhR?oc=5
+https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGRPNERrblEzQjZrdFQ4VktsOEpsRTlpc3lBcEZUWW9oLVl6Rlp2TWRHTjFXQTg0UXl0d0FtVGs1OTZXRlVsYXNfT1RIalROQWZGVGpVQ05Gd0JkREVwV1Nuenc1VG1zdWdxalFUVGVST2FsT0d1OXNBZWY4aU5wVm5MX1dqd2JwMnZYX0JxSTl4X1FfYVpSbVZ0ZnhSRVl4dUxlVXA1bTdLRU5rMnRYcmFGZFltSVZncFE?oc=5
 
-### US Senate passes new chip export controls
-*TechCrunch AI - 20.12. 21:05*
+### Power Upp acquires site in Andrews County, Texas, for 200MW off-grid data center campus
+*Data Center Dynamics - 21.12. 15:43*
 
-The House could take up the bill on Monday.
+Acquired in an all-cash transaction
 
-https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus/
 
-### Die Kakerlake in der Küche: Ist das erste KI-Rechenzentrum erst der Anfang? - FinanzNachrichten.de
-*GN Rechenzentren - 20.12. 17:54*
+### AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs
+*Tom's Hardware - 21.12. 14:40*
 
-Die Kakerlake in der Küche: Ist das erste KI-Rechenzentrum erst der Anfang? FinanzNachrichten.de
+AMD’s Adrenalin 26.12.1 driver reportedly makes hardware-accelerated video stutter and loop on Radeon RX 7000 and some RX 6000 cards.
 
-https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ3FjRzVUczNyVkQ1dVlaWGlac1FqRjZHdFd2V1V2b0M1Rjc5eFJHbHRRNDVDWFVtazJuWVhGU3R5WGtvNWV3QmVsZDhqaXJoMF9zUHpwMGdxQnNQbllsQWZmcWFSOXFQQTZGQ01IaWdQeHNoTGVfcWhlaEhSTEl2ZG90bl9LbXRtdDgwN3Bta201elFwSFpuQUs5YmZQLTF6MDhxY3JaZjlibk1naG1oY25BbjJiam1Jc1ZuUDVYSVMtaU5GRlR4dW5pRGhkV0NndngzNnRNU0NWOF9Q?oc=5
+https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch
 
-### US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List
-*Tom's Hardware - 20.12. 16:31*
+### Wohl Gespräche mit Ministerien: Emirate-Firma soll milliardenschweres Rechenzentrum in Berlin planen - n-tv.de
+*GN Rechenzentren - 21.12. 08:28*
 
-Tokyo-based firms Ubitus, Visual Technology, and NHP Solution were added to the export control list, making it difficult, if not impossible, for them to purchase the most powerful Nvidia chips.
+Wohl Gespräche mit Ministerien: Emirate-Firma soll milliardenschweres Rechenzentrum in Berlin planen n-tv.de
 
-https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling
+https://news.google.com/rss/articles/CBMitgFBVV95cUxOTzFQNmRCU2pRZEFUUWFPcm9SZzBMcGZDY3o3eU1KZTdYMXNPS0FJR0V1aUI2MzdwWmt3Vl8tcUZoZHp6X0VZU19tdWRwMHo4ZlRpR0MxcWVnT1JqVmd0M053amxOYW1oVFFpWk5wa0lKX2h6VjduRFd5TmdOTUFOYi1VS2xfRnFEdGF3ZDZibktCQW5lZklFRGJUZ2JTT2x1YXI4UVRQbEZ3MHJ0YUtOU3lLTUZfdw?oc=5
 
-### Report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions
-*Tom's Hardware - 20.12. 11:50*
+### China's Commerce Ministry condemns newly passed US chip curbs as a "frenzy of restrictions and roadblocks", warning Beijing will enact "countermeasures" (Nectar Gan/Bloomberg)
+*Techmeme - 22.12. 10:40*
 
-At least 130 natural gas power plants are being proposed to deliver power to AI data centers across the United States.
+Nectar Gan / Bloomberg : China's Commerce Ministry condemns newly passed US chip curbs as a “frenzy of restrictions and roadblocks”, warning Beijing will enact “countermeasures” — China slammed expansive new chip curbs passed by Congress and threatened to retaliate, accusing Washington …
 
-https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors
-
-### Rechenzentrum Berlin: Khazna aus Emiraten plant 2,4 Mrd. - AktienCheck.de
-*GN Rechenzentren - 21.12. 05:53*
-
-Rechenzentrum Berlin: Khazna aus Emiraten plant 2,4 Mrd. AktienCheck.de
-
-https://news.google.com/rss/articles/CBMidEFVX3lxTE1KUHVhVEg4U0RGSW9jMDVZemVhblJXbXlrQ1dsLUx2ZWtjcldRc1p6ZDdiX0lpSGtpZnRaN2pwaDVleVlpUXhGOTJ1RHpZcy02Q0ZWaWplZjZNUEw2VXFEeC1ta2NaRHN6blJ6ZWp5WXJYZVIz?oc=5
+https://www.techmeme.com/261222/p10#a261222p10
 
 ### “The answer is no”: What comes next after Americans voted against data centers?
 *Ars Technica - 21.12. 12:00*
@@ -744,26 +1143,82 @@ Big AI questions loom for 2027 after Americans beat back data centers.
 
 https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/
 
-### Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing (Rafe Rosner-Uddin/Financial Times)
-*Techmeme - 21.12. 10:05*
+### Trane Technologies to pay $6.75bn for cooling vendor BAC
+*Data Center Dynamics - 22.12. 12:21*
 
-Rafe Rosner-Uddin / Financial Times : Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing — Development for Anthropic in West Virginia has been held up amid financing and environmental troubles
+Cooling business that started in founder's garage is now worth billions
 
-https://www.techmeme.com/261221/p14#a261221p14
+https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/
 
-### Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU
-*Tom's Hardware - 20.12. 16:15*
+### The EU, Japan, and China criticize the US chip export bills; Ursula von der Leyen urges the US and Europe to "find common ground" before the law is enforced (New York Times)
+*Techmeme - 22.12. 12:15*
 
-Try Meshy 7.5, Meshy's newest AI 3D model generator, for 70% off. New customers pay only $6 for the first month with an exclusive Tom's Hardware code.
+New York Times : The EU, Japan, and China criticize the US chip export bills; Ursula von der Leyen urges the US and Europe to “find common ground” before the law is enforced — Legislation awaiting President Trump's approval would make it harder for countries to buy advanced American technology.
 
-https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu
+https://www.techmeme.com/261222/p22#a261222p22
 
-### 2026 bereits mehr als 500.000 Batteriespeicher installiert
-*pv magazine - 21.12. 09:49*
+### Energy storage strategies for the data center power chain
+*Data Center Dynamics - 22.12. 09:30*
 
-Insgesamt erreicht die Zahl der installierten Batteriespeicher in Deutschland damit die Marke von drei Millionen. Der Großteil der installierten mehr als 36 Gigawattstunden entfällt auf Photovoltaik-Heimspeicher, doch Großspeicher treiben mittlerweile das Marktwachstum, wie die Auswertung des Bundesverbands Solar- & Batteriewirtschaft zeigen.
+Tailoring for scale, speed and flexibility
 
-https://www.pv-magazine.de/2026/12/21/2026-bereits-mehr-als-500-000-batteriespeicher-installiert/
+https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain/
+
+### US Army öffnet neun Basen für Rechen­zentren mit Kraftwerk - DataCenter-Insider
+*GN Rechenzentren - 22.12. 09:00*
+
+US Army öffnet neun Basen für Rechen­zentren mit Kraftwerk DataCenter-Insider
+
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxObnhRb0NXOU9kR3pxWG8wTkRQV2oxT1FnTldLTmoydlBJTnpBRFN0VUtaakkxcE5neldpRkVLc2Rvd3lDNTJwWDVIRUNpYlF5TmZnNU1NalYyaFJ6TW40bHV4N25tNUhiLV8zaWhCYXI3V3VWYUhzVkR3ZzYxMFVQTXRGSzBkejFVVDd1ZTgwVjR2Qm1USkJ5T1I3c2U0czBhNndCUXhXQXQxRllGLTA2SF9YaHlWR3VzM3VBN1B1N1pSRkJkMWRHZw?oc=5
+
+### Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees
+*CNBC Technology - 21.12. 20:09*
+
+Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.
+
+https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html
+
+### Scheichs aus Abu Dhabi planen Mega-Rechenzentrum bei Berlin! - BILD
+*GN Rechenzentren - 21.12. 19:33*
+
+Scheichs aus Abu Dhabi planen Mega-Rechenzentrum bei Berlin! BILD
+
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVG81V29tR1BjTjliSy1SMVZsUWpNeXNmRm1GNFNfOUtPWDkwQ1VDQzJmYlhTS1dNRnhPR0dtbVA3VmwzVmp6OGZfcVdhckJpbnpEcVNTV1hLcV96UHd4OUhnOGo3WDhNVjhfUGhlemkzemswcndHV3N6RnpiRUFRZFlxdFJnd3ZUcW5nSV9ZYWk1TTY1N19OSGZiUW1fdlA3QWZYdDZMdHB2enVRb1RBVE5haUwwLWhTQThZ?oc=5
+
+### Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi
+*Tom's Hardware - 21.12. 16:30*
+
+Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.
+
+https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100
+
+### Nvidia withdraws from SBTi carbon emission initiative
+*Data Center Dynamics - 21.12. 15:52*
+
+Claims to have achieved both of its 2030 emissions reduction targets four years ahead of schedule
+
+https://www.datacenterdynamics.com/en/news/nvidia-withdraws-from-sbti-carbon-emission-initiative/
+
+### Getting started with InfluxDB 3 and Telegraf for data center monitoring
+*Data Center Dynamics - 21.12. 15:41*
+
+Turn fragmented facility telemetry into a single source of truth
+
+https://www.datacenterdynamics.com/en/whitepapers/getting-started-with-influxdb-3-and-telegraf-for-data-center-monitoring/
+
+### Berlin: Emiratische Firma plant offenbar Rechenzentrum - Manager Magazin
+*GN Rechenzentren - 21.12. 14:14*
+
+Berlin: Emiratische Firma plant offenbar Rechenzentrum Manager Magazin
+
+https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWjlTS0ZRX2pjV1FsTGlkZV9PZHExTWI5ejJ1MzYxa1RJQzVVMW41QUN6ZTBTV1lkSWxhQ3NMTGRRM1YwSEwzLXkwQVBEVy02emYzQm82UWk4NmZDRmJxb3czLU1VOHlTbFJ0OVdaNnFUUWVsck1mSjVHWFhvbDg5SGFpZ2R2b1dxRWJtT2NKTms1TTZ2cWZvNFIzTXE5WnF1Mng0Sm1tM1ZlRGhRX0FNTEtUOTRpckhKUWVUckptV2o1dmFFQXE5ek54dDc2UHVVVWlzNmlEcw?oc=5
+
+### Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy
+*Data Center Dynamics - 21.12. 13:11*
+
+TIM will use the financing to reach its 95 percent 5G population coverage target
+
+https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy/
 
 ### Aggreko launches UPS rental fleet for North American data center customers
 *Data Center Dynamics - 21.12. 12:35*
@@ -779,47 +1234,12 @@ Wenn der Strom über neue Re­chen­zen­t­rums­stand­orte entscheidet DataCe
 
 https://news.google.com/rss/articles/CBMiywFBVV95cUxPb0JJUW54WkwyS0dGNXJSWWtRZkRtZXlna25pVmRoMUxPY0E0S083cGVGbG05bmQ5WUh4ZnpJWHZVbWx1VnRyUmhGemNIaWZOMC1sem1OcFJUMl9HdlVRbFl5X09PaDRVWkdMNmZ2cXJOQm11UENNZ3pzTl80YWE0Y3Z1OTJzTnNfLUhNbGk0Z1pjNXlTN0NNUmtiUEJXTGZhQzBobkwyUTYzNTlOYWJ2NnBNSlBpb21EVnVDX1VRMjdHVGVXbFBZTUw3Zw?oc=5
 
-### Berlin soll Mega-Rechenzentrum aus den Emiraten bekommen - wallstreetONLINE
-*GN Rechenzentren - 21.12. 10:05*
-
-Berlin soll Mega-Rechenzentrum aus den Emiraten bekommen wallstreetONLINE
-
-https://news.google.com/rss/articles/CBMiugFBVV95cUxQT2FLa2FjcVc5OHVYYkhVWlVyT0FtaGNSZVQ1djcwRVRTbFduVmY3MVp6Q3YyWW1GVHBUcHluMGlfWWVrdkFvXzhvSi1nUkxPV3VwX3VGZVktMTY3SzU3WTJlOVQ4cTFIZXAzc1RmclQ0aXB6OTh1WGp5YjAtMXk3Y3dGTEJ3cGJtcHR2NXFoclNhQ1llSUJYcDc0X2ZobERfclFlSVRqRnprWW1nOEIyZDBTMlpNRk8wWXc?oc=5
-
-### Granite deploys containerized data center in Copenhagen, Denmark
-*Data Center Dynamics - 21.12. 09:37*
-
-Company's first container deployment
-
-https://www.datacenterdynamics.com/en/news/granite-deploys-containerized-data-center-in-copenhagen-denmark/
-
-### Fünf Trends, die Rechenzentren 2027 prägen - it-daily.net
-*GN Rechenzentren - 21.12. 08:16*
-
-Fünf Trends, die Rechenzentren 2027 prägen it-daily.net
-
-https://news.google.com/rss/articles/CBMiggFBVV95cUxQX25fbjlYVnhET2dNZGZYbFI5VFRWcWxmWEgzaXRDd25VWnptMnNFWTdBaGI3Umd3LTl4NkVnSU5PbnRGUzV3YXVLUE1uWTJEb2VBbVVXYjhQQmktQmxPekQ3S1VyVkxybEdEZ0dkTUxXY3dMU2wwdGp1MUhDUTVKQlJ3?oc=5
-
 ### Abofalle ade? Was der Digital Fairness Act für Sie ändert - CHIP
 *GN EU-Parlament KI - 21.12. 08:15*
 
 Abofalle ade? Was der Digital Fairness Act für Sie ändert CHIP
 
 https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdnM5SFQ0Um5MWXIyb0NBZFdvc3dCZ1plNGNDVTFnQWJzLVA4Wm9DN3RJOU1McTB2V2RqMTExWHkzam82bEpkMm9VaktYTTNtNGsyU3VPUnJBYWcxVjNZR1ROTjdZUGFURGI1OGRlZ2xpajJEczcxYWFxSnQ2SHBSVjdiWUxSajU3UlZKTUszVEhTTU9FdXM3YlIxeUFDaEhvYnpUbE1IQ1UwSTl1ZWo2U1BsdjRSZE8tNlc4V1NHdGJubWZWMDdiWUJRU05PVTZlaklZZ1hndw?oc=5
-
-### Ads-Tec Energy erhält Baugenehmigung für 4 Gigawattstunden-Speicher in Ludwigsburg
-*pv magazine - 21.12. 08:10*
-
-Mit dem Abschluss des bau- und immissionsschutzrechtlichem Genehmigungsverfahren ist ein wichtiger Meilenstein für die Projektfinanzierung und Umsetzung erreicht. Der Investorenprozess für den 4-Stunden-Speicher soll im ersten Quartal beendet werden, um anschließend direkt mit dem Bau zu beginnen.
-
-https://www.pv-magazine.de/2026/12/21/ads-tec-energy-erhaelt-baugenehmigung-fuer-4-gigawattstunden-speicher-in-ludwigsburg/
-
-### Top 10 cloud stories of 2026
-*Computer Weekly - 21.12. 04:30*
-
-Cloud in 2026 remained an arena of giants, with battles ongoing between competition regulator and hyperscalers – in the context of monstrous outages. Here are Computer Weekly’s top 10 cloud stories of 2026
-
-https://www.computerweekly.com/news/366655741/Top-10-cloud-stories-of-2026
 
 ### Nvidia customer Megaspeed could face further action in Singapore
 *CNBC Technology - 21.12. 03:38*
@@ -828,50 +1248,71 @@ Nvidia customer Megaspeed could face further action in Singapore, days after the
 
 https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
 
-### Nvidia-Chips: Mehrjahres-Mietpreise fallen laut Bericht um bis zu 40 Prozent - BornCity
-*GN AI Act - 20.12. 21:20*
+### DCD Magazine issue 63 out now: The Virginia demand dilemma
+*Data Center Dynamics - 21.12. 17:07*
 
-Nvidia-Chips: Mehrjahres-Mietpreise fallen laut Bericht um bis zu 40 Prozent BornCity
+How the world's busiest data center market is evolving as we head into 2027
 
-https://news.google.com/rss/articles/CBMipAFBVV95cUxOXzNmV2lDMF9RTmZkS0VkUFdwQXVlMFJtREFjY3dzb2pzNi1qZE9yRDhZWk1WSWYwNzJXS05IaEhrekVpWjI1MUdMVm5iRWlOR1lwb0llV2RMUTVKZDFLOUZPdFlZMktIX3Y0ZkpCX0NILXkyRUlGcmlnTkN0cE1xbFdNdUJYSElVRkM4UzlENnVFX3U2elRMdjNyYXE5TVF4S195UA?oc=5
+https://www.datacenterdynamics.com/en/news/dcd-magazine-issue-63-out-now-the-virginia-demand-dilemma/
 
-### Auch nach Feierabend für den Chef erreichbar? EU plant neue Rechte für Arbeitnehmer - CHIP
-*GN EU-Parlament KI - 20.12. 13:45*
+### DCD Magazine #63: The Virginia demand dilemma
+*Data Center Dynamics - 21.12. 14:01*
 
-Auch nach Feierabend für den Chef erreichbar? EU plant neue Rechte für Arbeitnehmer CHIP
+What next for the world's busiest data center market?
 
-https://news.google.com/rss/articles/CBMigAJBVV95cUxNaUxwMHFiMnRDdExJTXBPaHFSbXBIWnBsX2JCejZVcG56Z2hjMVE1Vk9Zd1BCVUE4UzV4d0NNYzRndUVfRmdfa0N2SGg0RDFnU1JnWlVYbXRNY1JiZUJJUEF5N3V2SjRra0tJNUMyQ285by1kdUJxcVh1T2RhbnNMSkhkZDg2UEpDX3FCZEJZdlFIcFRCUDRFblZMVDhuVkpDWHVZM2xld0xjY0JZYTZpS2xGUDR0alRhVGFxS3JDclZmODlsVVBYeEdRd0RKblczWEtCRnVSS2RWS0Fqa0NmQ2FsU1Z5VEZqd1I5Z3RycTk4TDdVYWJQZjZhMnRhczRn?oc=5
-
-### Flipper Zero used as a live GPU monitor to monitor stats
-*Tom's Hardware - 20.12. 12:25*
-
-Flipper Zero, the popular pocket-sized hardware hacking and electronics multitool, has been demonstrated working as a handy GPU monitoring gadget.
-
-https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus
-
-### Back to the future: Are we designing data centers for tomorrow or yesterday?
-*Data Center Dynamics - 20.12. 12:00*
-
-A constant surprise
-
-https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/
-
-### Zelestra und BKW schließen 7-jährige Tolling-Vereinbarung für Großspeicher-Projekt in Deutschland
-*pv magazine - 21.12. 12:00*
-
-Der Batteriespeicher soll nach der Fertigstellung im Frühjahr 2028 eine Kapazität von 412,5 Megawattstunden haben. Der Bau soll dank der nun geschlossenen Finanzierungsvereinbarung in Kürze beginnen.
-
-https://www.pv-magazine.de/2026/12/21/zelestra-und-bkw-schliessen-7-jaehrige-tolling-vereinbarung-fuer-grossspeicher-projekt-in-deutschland/
-
-### Sponsored: Operational excellence starts with the right people
-*Data Center Dynamics - 21.12. 09:00*
-
-Change starts at home: Why developing the data center workforce is critical to delivering innovation
-
-https://www.datacenterdynamics.com/en/marketwatch/operational-excellence-starts-with-the-right-people/
+https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma/
 
 
 ## Big Tech
+
+### Apple wraps up another iPhone zero-day just in time for Christmas
+*The Register - 22.12. 12:18*
+
+OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape
+
+https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126
+
+### Anzeige: Matter-Steckdosen mit Strommessung (4 Stk.) nur rund 8 Euro pro Stück bei Amazon
+*golem.de - 22.12. 11:48*
+
+Die Antela-Steckdosen messen den Stromverbrauch, laufen dank Matter mit Alexa, Google und Homekit und sind im Viererpack reduziert. ( Smart Home , Technik/Hardware )
+
+https://www.golem.de/news/anzeige-matter-steckdosen-mit-strommessung-4-stk-nur-rund-8-euro-pro-stueck-bei-amazon-2612-216654.html
+
+### Meta Muses can now talk to each other
+*The Verge - 22.12. 10:41*
+
+Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]
+
+https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
+
+### EFF's new browser extension strips Google and Bing down to Just the Links
+*Ars Technica - 21.12. 22:11*
+
+A clever workaround strips AI summaries while preserving useful search tools.
+
+https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/
+
+### Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards
+*The Verge - 21.12. 21:42*
+
+With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]
+
+https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
+
+### Proton takes on Google Translate with a privacy-focused translation service
+*TechCrunch AI - 21.12. 17:42*
+
+The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.
+
+https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/
+
+### Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation in history
+*Tom's Hardware - 21.12. 12:57*
+
+Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of "seeding" a piracy repository, Anna's Archive.
+
+https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months
 
 ### Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes
 *Tom's Hardware - 21.12. 12:05*
@@ -880,26 +1321,96 @@ Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid
 
 https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc
 
-### Downdetector-Ranking: Microsoft führt die Ausfall-Bilanz 2026 an
-*golem.de - 21.12. 09:23*
+### Angriffe auf iPhones: Apple schließt mit iOS 27.3.1 eine bereits ausgenutzte Lücke
+*t3n - 22.12. 12:00*
 
-Fast vier Millionen Störungsmeldungen an einem einzigen Tag: Microsoft verzeichnete 2026 den größten Ausfall im Downdetector-Ranking. ( Microsoft , Outlook )
+Eine schwere Sicherheitslücke in iOS und iPadOS wurde laut Apple bereits für Exploits genutzt. Der Konzern hat deshalb alle seine Betriebssysteme aktualisiert. Ein bekanntes Problem bleibt aber offen. weiterlesen auf t3n.de
 
-https://www.golem.de/news/downdetector-ranking-microsoft-fuehrt-die-ausfall-bilanz-2026-an-2612-216591.html
+https://t3n.de/news/angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-1779677/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
 
-### iOS und MacOS: Apple-Updates müssen wegen Exploits eingespielt werden
-*golem.de - 20.12. 14:25*
+### Apple warnt: Aktiv ausgenutzte iOS-Lücke gefährdet iPhones
+*golem.de - 22.12. 07:37*
 
-Apple hat zahlreiche Sicherheitslücken in iOS und MacOS geschlossen. Es gibt bereits Exploits, weshalb das Aufspielen Pflicht ist. ( Apple , iPhone )
+Eine gefährliche Sicherheitslücke in iOS wird bereits aktiv ausgenutzt. Apple verteilt schützende Updates, aber nicht nur für das iPhone. ( Sicherheitslücke , Apple )
 
-https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html
+https://www.golem.de/news/apple-warnt-aktiv-ausgenutzte-ios-luecke-gefaehrdet-iphones-2612-216633.html
 
-### Anzeige: Ultrawide-Gaming-Monitor mit 34 Zoll und 240 Hz unter 250 Euro bei Amazon
-*golem.de - 21.12. 12:44*
+### Dutch prosecutors accuse ShinyHunters leader Pepijn van der Stap of a murder-for-hire plot that targeted an ex-Google researcher and an ex-ShinyHunters member (Andy Greenberg/Wired)
+*Techmeme - 22.12. 10:50*
 
-Der Amzfast AMZG34C8Pro schafft 240 Hertz auf 34 Zoll Breitbild und rutscht im Angebot preislich auf das Niveau eines guten 27-Zöllers. ( Technik/Hardware , TV & Monitore )
+Andy Greenberg / Wired : Dutch prosecutors accuse ShinyHunters leader Pepijn van der Stap of a murder-for-hire plot that targeted an ex-Google researcher and an ex-ShinyHunters member — Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen …
 
-https://www.golem.de/news/anzeige-ultrawide-gaming-monitor-mit-34-zoll-und-240-hz-unter-250-euro-bei-amazon-2612-216612.html
+https://www.techmeme.com/261222/p12#a261222p12
+
+### Anzeige: Fotodrucker für Smartphones mit 50 Blatt jetzt unter 94 Euro bei Amazon
+*golem.de - 22.12. 09:34*
+
+Der Liene Pearl K100 druckt Smartphone-Fotos ohne Tinte als Sticker im Scheckkartenformat und ist pünktlich zur Silvesterparty reduziert. ( Technik/Hardware , Smartphone )
+
+https://www.golem.de/news/anzeige-fotodrucker-fuer-smartphones-mit-50-blatt-jetzt-unter-94-euro-bei-amazon-2612-216641.html
+
+### iOS 27.3.1, macOS 27.3.1 & weitere Updates verfügbar: Apple warnt vor Exploit
+*heise online - 22.12. 08:26*
+
+Apple hat in der Nacht zum Dienstag alle Betriebssysteme aktualisiert – inklusive älteren Versionen. Es gibt mindestens einen Bericht zu Angriffen.
+
+https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### Ausweispflicht für App-Entwickler: 2027 macht Google es schwerer, selbstbestimmt Software zu installieren
+*netzpolitik.org - 22.12. 07:46*
+
+Ab nächstem Jahr ist das Android-Ökosystem nicht mehr ganz so frei. – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Android auf Wiese: Alexander London. Zaun: Jarrod Erbe. Collage: netzpolitik.org Google will, dass Entwickler*innen von Android-Apps sich ausweisen. Andernfalls wird die Installation ihrer Programme ab Januar massiv erschwert. Das trifft auch Freie Software. Wir zeigen, wie ihr künftig noch unregistrierte Anwendungen nutzen könnt.
+
+https://netzpolitik.org/2026/ausweispflicht-fuer-app-entwickler-2027-macht-google-es-schwerer-selbstbestimmt-software-zu-installieren/
+
+### Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter
+*The Register - 22.12. 00:02*
+
+All of those 'we don't hurt people' claims seem a little suspect
+
+https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089
+
+### Apple Container (2025)
+*Hacker News - 21.12. 23:42*
+
+Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 231 # Comments: 53
+
+https://github.com/apple/container
+
+### In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search
+*The Register - 21.12. 17:33*
+
+Microsoft's experimental Search can now calculate, convert units, launch VPNs, and more
+
+https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968
+
+### Acemagic’s new Retro 5 mini PC is already $200 off at Amazon
+*Tom's Hardware - 21.12. 17:30*
+
+Acemagic's Retro X5 mini PC is a nostalgic nod to the NES, but with some very capable hardware inside.
+
+https://www.tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell
+
+### Elon Musk Says Cars Will Shrink to About 5% of Tesla's Revenue. Here's What the Other 95% Is Worth Today. - The Globe and Mail
+*GN AI regulation EU - 21.12. 16:36*
+
+Elon Musk Says Cars Will Shrink to About 5% of Tesla's Revenue. Here's What the Other 95% Is Worth Today. The Globe and Mail
+
+https://news.google.com/rss/articles/CBMilgJBVV95cUxONjdUQm1XM0xBS0k0Wk84X2s1OFBpV1MtVDlrTE5HQTNDZ1FrZEFsV3drRjFFajJNYW5tdWVYUUQ3d0pHU1dqalZseWJNX3JESjNTNUZ2eUVjRExjbV94SXBLNGFmOU1DcHNTaUdsMEIxbHMwN3p0Y0hHUlBFN2c2WHEwdVRXY3Nxd3RpUjhGOVFGelMyTGlyUUR5anMweF9xVmx0Zzc3TVdYN3BQV3lJejRkQmpEZFVDUXltaWFKVUJZUG5tVDZta0hqS1ZGYmZ2ZnV4NEs4cFM3WEhDTXRqS0lmRERvdkZsZE5jcW1IQ0NVUDkyVUlDUEFFQ2dsTkFPcVZBc2xrMDJfMzg1M0VYaDVObnJXUQ?oc=5
+
+### Anzeige: USB-C-Sicherheitsschlüssel mit NFC von Yubico für unter 35 Euro bei Amazon
+*golem.de - 21.12. 15:40*
+
+Der Security Key C NFC von Yubico ermöglicht auch die Anmeldung ohne Passwort. Am Smartphone funktioniert das sogar kontaktlos. ( Technik/Hardware , Amazon )
+
+https://www.golem.de/news/anzeige-usb-c-sicherheitsschluessel-mit-nfc-von-yubico-fuer-unter-35-euro-bei-amazon-2612-216613.html
+
+### Failed December update install? Microsoft suggests the nuclear option: reinstall Windows
+*The Register - 21.12. 15:39*
+
+The last resort if all else fails to cure your 99% hang. Sounds familiar...
+
+https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933
 
 ### Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386
 *Tom's Hardware - 21.12. 10:25*
@@ -908,54 +1419,26 @@ Bob Pony’s WINNT386 patches get Windows XP SP3 running on an emulated Intel 38
 
 https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu
 
-### Meta will nun doch Muse-Chats für Werbung auf Facebook und Instagram nutzen
-*heise online - 21.12. 10:20*
+### Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699
+*Tom's Hardware - 22.12. 11:45*
 
-Muse soll nun doch Profile über die Persönlichkeit und Interessen seiner Nutzer für die Weiterverarbeitung erstellen. Das hatte Meta letzte Woche noch verneint.
+You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 32GB DDR5 and a 1TB SSD for $1,699.99.
 
-https://www.heise.de/news/Meta-will-nun-doch-Muse-Chats-fuer-Werbung-auf-Facebook-und-Instagram-nutzen-11567822.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd
 
-### Android 18 Beta 2: Google öffnet Sperrbildschirm-Shortcuts für alle Apps
-*heise online - 21.12. 10:19*
+### Virtuelle Tour durch Apples erste Büros: Diese kostenlose Webseite macht es möglich
+*t3n - 22.12. 10:30*
 
-Mit Android 18 Beta 2 können Pixel-Nutzer beliebige Apps und App-Funktionen als Shortcuts auf den Sperrbildschirm legen.
+Möchtest du in echte Apple-Nostalgie eintauchen? Eine Webseite lässt dich jetzt durch die alten Büros des iPhone-Konzerns laufen. Wie allein zwei Büroräume die Entwicklung des Unternehmens zeigen. weiterlesen auf t3n.de
 
-https://www.heise.de/news/Android-18-Beta-2-bringt-beliebige-App-Shortcuts-auf-den-Sperrbildschirm-11567764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+https://t3n.de/news/apples-erste-bueros-virtuelle-tour-1779680/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
 
-### Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania
-*Data Center Dynamics - 21.12. 10:00*
+### The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas
+*The Verge - 21.12. 17:57*
 
-Signs 1.872GW PPA with Vistra for entire capacity of existing Beaver Valley nuclear plant
+With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when […]
 
-https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/
-
-### Anzeige: Fritz!Smart Control 440 DECT-Taster jetzt im Angebot für 54 Euro bei Amazon
-*golem.de - 21.12. 09:51*
-
-Der Fritz!Smart Control 440 steuert Heizkörperregler, Steckdosen und Lampen per Knopfdruck, misst das Raumklima und ist im Preisreduziert. ( Technik/Hardware , Smart Home )
-
-https://www.golem.de/news/anzeige-fritz-smart-control-440-dect-taster-jetzt-im-angebot-fuer-54-euro-bei-amazon-2612-216596.html
-
-### YouTube-App für Apple TV: Fix für nerviges Watchlist-Problem
-*heise online - 21.12. 09:24*
-
-YouTube gehört zu den beliebtesten Apps auf Apple-TV-Geräten. Google hat nun eine fehlende Funktion nachgereicht. Erledigt wurde das serverseitig.
-
-https://www.heise.de/news/YouTube-App-fuer-Apple-TV-Fix-fuer-nerviges-Watchlist-Problem-11558663.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-
-### heise-Angebot: iX-Workshop: Microsoft Purview – Daten klassifizieren und schützen
-*heise online - 21.12. 09:00*
-
-Lernen Sie, sensible Daten in Microsoft 365 zu klassifizieren, zu schützen und Datenabflüsse zu verhindern.
-
-https://www.heise.de/news/iX-Workshop-Microsoft-Purview-Daten-klassifizieren-und-schuetzen-11550269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-
-### Intel-backed open-source AV2 encoder is now available for testing
-*Tom's Hardware - 20.12. 15:28*
-
-SVT-AV2 released, potential adopters can now evaluate AV2 encoder for viability.
-
-https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1
+https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
 
 ### Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper than buying it separately
 *Tom's Hardware - 21.12. 11:55*
@@ -964,22 +1447,235 @@ Grab RAM for just $295 with the AMD Ryzen 7 9800X3D and an Asus X870E gaming mot
 
 https://www.tomshardware.com/pc-components/score-32gb-of-ddr5-for-usd294-in-this-9800x3d-barebones-bundle-usd145-cheaper-than-buying-it-separately-newegg-deal-saves-usd205-and-comes-with-an-asus-x870e-motherboard-and-a-free-usd85-msi-aio-cooler
 
-### We’re getting a Halo movie and Warcraft TV series
-*The Verge - 21.12. 11:53*
 
-Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about "the first-ever Halo feature film" announced by Xbox on Friday, but Skydance says the Warcraft series will build […]
+## Investitionen
 
-https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series
+### Rocket firm Blue Origin closes $10bn+ funding round
+*Data Center Dynamics - 22.12. 11:06*
 
-### Open-source Stuttometer pinpoints PC game stutter causes in real time
-*Tom's Hardware - 20.12. 14:30*
+Nvidia and OpenAI among backers of Bezos's SpaceX competitor
 
-Stuttometer runs quietly in the background, and when it detects a frame spike, it freezes a ~280 ms window of evidence and writes a ranked, structured report of likely causes. It's free to download from GitHub, though the developer has mainly tested it on AMD hardware, and some features are disabled in the current release.
+https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/
 
-https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers
+### Is Broadcom a Millionaire-Maker Stock? - The Globe and Mail
+*GN AI regulation EU - 22.12. 06:20*
+
+Is Broadcom a Millionaire-Maker Stock? The Globe and Mail
+
+https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGhoUEctSS1MWEVpMXUxT2ljdWJKQ1RMRXNmZUdKLVVReThUdjNra1RUcUstYXBERGJtdnVxS2hxczdEZjRpYkx4NTAwd1ZpaUJaay1udjJ6bXVOS2JKYmoxSktjUHpHYjdNRVRhajVRVnBOZ1BTb0FBYVZzWktSMXAwUHF4NjVfamlSYWZRVVlGSU5OX3RmaC1BaUd0djZXQzRvRGRDSDNfSE03X0VFS1YtRFh6cEtob3ROaVRmZw?oc=5
+
+### Why Alphabet Stock Rallied on Monday - Nasdaq
+*GN AI regulation EU - 21.12. 16:40*
+
+Why Alphabet Stock Rallied on Monday Nasdaq
+
+https://news.google.com/rss/articles/CBMic0FVX3lxTE5rRjlQWVFzbFBHX1p0YURROXAxWUdSQjJLTTJJLTlPMGtSQjJsQ20wMlJnV1lLdmpLRk5JdnlQdENYUFdQVXFFRF9xM2xOeXpwejZkMEJKVHVqMjNLbGpBT1h2bzcyWUViVXQ1Rkdpb2FkLTQ?oc=5
+
+### Förderung Wärmepumpe 2027: Was sich ab Februar ändert - AktienCheck.de
+*GN Waermepumpe - 21.12. 11:03*
+
+Förderung Wärmepumpe 2027: Was sich ab Februar ändert AktienCheck.de
+
+https://news.google.com/rss/articles/CBMid0FVX3lxTE9tY0hJRWdqSW5taUFPcTRvakJpS0dhRUNZc3Jrdm81aE5qWU9lcXNkQUc3OHB4dlpzV0hMNkNwNmUyR0lQZ3dTOWYwdzlvOUh3MFNJcWF3UFdMd1JVVGtmTXgxYzhiQlJSa1lVYkZtWENYTmZRSWFB?oc=5
+
+### Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+
+*Tom's Hardware - 21.12. 14:00*
+
+Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs.
+
+https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity
+
+### Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten
+*heise online - 22.12. 11:07*
+
+Die Smart-Home-Geräte von Govee erfreuen sich großer Beliebtheit. Wegen eines hartkodierten Schlüssels waren alle Nutzerkonten gefährdet.
+
+https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten
+*heise online - 21.12. 20:09*
+
+Der US-Konzern AT&T erzielt separate Einigungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit.
+
+https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+
+### Germany-based surveillance drone maker Quantum Systems extends its $1.2B Series D in July, boosting its valuation from $8B to $11B, as it plans an IPO (Mark Bergen/Bloomberg)
+*Techmeme - 22.12. 11:15*
+
+Mark Bergen / Bloomberg : Germany-based surveillance drone maker Quantum Systems extends its $1.2B Series D in July, boosting its valuation from $8B to $11B, as it plans an IPO — Drone startup Quantum Systems has extended its July funding round to reach an $11 billion valuation, more than triple what it was valued at after a round late last year.
+
+https://www.techmeme.com/261222/p17#a261222p17
+
+### Indiegames: Auch im Schatten von GTA 6 entstehen Millionenhits
+*golem.de - 22.12. 11:00*
+
+Während GTA 6 die Schlagzeilen beherrscht, feiern kleine Entwickler große Erfolge. Sechs Indiegames, die sich zu entdecken lohnen. Von Rainer Sigl ( Indiegames , Steam )
+
+https://www.golem.de/news/indiegames-auch-im-schatten-von-gta-6-entstehen-millionenhits-2612-216037.html
+
+### Mobilität: 255 Millionen Euro für 341 neue Hamburger Busse
+*golem.de - 22.12. 06:37*
+
+Hamburg plant 255 Millionen Euro für 341 neue Busse ein. Die Flotte soll elektrisch wachsen, mit Dieselbussen als Reserve. ( Elektrobus , Elektromobilität )
+
+https://www.golem.de/news/mobilitaet-255-millionen-euro-fuer-341-neue-hamburger-busse-2612-216630.html
+
+### Why Beyond Meat Stock Skyrocketed by Almost 10% Today - Nasdaq
+*GN AI regulation EU - 22.12. 01:14*
+
+Why Beyond Meat Stock Skyrocketed by Almost 10% Today Nasdaq
+
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNldPQ0RfUGhQeTAyQk1wNVc3cEx3T1A1WXA3YlJNYWdMVE00N0N6bnF1UDF2ZkJZT2NOeXVqRFNEWkRsOHZuZTJUb3FNUnF6cDM2YnFUdU5hVk5RcGp1T1JQdkwzc2xZWkdiSnJtV0M1UTYwZUxYcERtQlpKa2FUVThMLVRnUEFH?oc=5
+
+### Why Critical Metals Stock Slumped on Monday - Nasdaq
+*GN AI regulation EU - 22.12. 00:51*
+
+Why Critical Metals Stock Slumped on Monday Nasdaq
+
+https://news.google.com/rss/articles/CBMifEFVX3lxTE41VXFEQ2tVZFBQQnFuMlJfSl9GU3lqNXVpMVdlVDk0TmZPRUNtZVpTODVKNEdGNkdZeHVDUDVjaDExaW1Hb0lvaUxfeTNYSlN4eGYtcFpjbXU1RTdrbGE5RzNQOGszT211aVlLX0kwT0xPY3pvTXpWQWVPUms?oc=5
+
+### Boston Scientific Aktie: Penumbra-Deal hat grünes Licht mit Auflagen - Börse Express
+*GN EU-Parlament KI - 21.12. 16:34*
+
+Boston Scientific Aktie: Penumbra-Deal hat grünes Licht mit Auflagen Börse Express
+
+https://news.google.com/rss/articles/CBMivAFBVV95cUxOZy1hZmJBalVWX05NZEVrQjhPUXI2UGV5cTJ3TjNreHB2V1IwRDUwaTN5NGI4Q3BoeWdVV3o2N2daMVdlZ2l1ZUZPWEhHbWxfVy1PRkIxTFotYkNoWHZvbGJocEFYTjU0c3IxUVNDbFVSSUpybmJMd3dPSzRGaG9ySUEza09YTVVxMUw2MC1wZkczdldyb0JuUjEtQW5DTXFrTWNhcXJqRHZUOE1OZFdrOEhJLV96RUZNTXFkUQ?oc=5
+
+### Breakfast News: Revisiting "What to Expect in '26" - Nasdaq
+*GN AI regulation EU - 21.12. 12:26*
+
+Breakfast News: Revisiting "What to Expect in '26" Nasdaq
+
+https://news.google.com/rss/articles/CBMifEFVX3lxTE5vQ2FUZ3Mtb2YwOUh3M21uNUItSkw0azNqQnFmSjc3WVpiTjNKWGxyeVE0V0lweHc2dkJ0MTlRQmlfMWNiQno1bVBPMFZyWUhoOUtzdE45TXJFVjc1T19USUN5WXB3RnZVUlU0SWtjZnFlamJkUWRNOUNTcmw?oc=5
+
+### Rekordstrafe für TikTok: 1,91 Milliarden Euro wegen Suchtgefahr - Onlinehändler-News
+*GN EU-Parlament KI - 21.12. 11:22*
+
+Rekordstrafe für TikTok: 1,91 Milliarden Euro wegen Suchtgefahr Onlinehändler-News
+
+https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXRPSGhXd3VqSkN4UldLbzlNVjY1ekVXdVZtYjhrdi1zaWg0cXNOV2wwVXZDOHo2T1NpOWVCUktyUDVyV3FZZ2tDLTBUcjlwR0M5VGVrT2dYaUhCcmo2Q25iclNpdUVBeDRzLUVzR1cyMHk3SjU3MlZ1NktWNWhqRDI3eVQ4V1RpSE9oNlBHV0hHdw?oc=5
+
+### Cybercrime-Gruppe Shinyhunters: Breachforums-Betreiber sollen Daten von über 60 Firmen ...
+*golem.de - 22.12. 09:19*
+
+Laut US-Anklage soll einer der Männer durch Erpressung über 6,9 Millionen US-Dollar erhalten haben. ( Cybercrime , Datenschutz )
+
+https://www.golem.de/news/cybercrime-gruppe-shinyhunters-breachforums-betreiber-sollen-daten-von-ueber-60-firmen-gestohlen-haben-2612-216640.html
+
+### The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored
+*The Verge - 21.12. 21:22*
+
+After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]
+
+https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended
+
+### War der Stern von Bethlehem ein Himmelskörper? Das sagt ein Forscher dazu
+*t3n - 21.12. 15:00*
+
+Ein Forscher hat die Umlaufbahnen von 529 Millionen möglichen astronomischen Objekten modelliert, um dem Stern von Bethlehem näher zu kommen – und ist zu diesem Ergebnis gekommen. weiterlesen auf t3n.de
+
+https://t3n.de/news/war-der-stern-von-bethlehem-ein-himmelskoerper-1779486/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+
+### Kioxia's orbital SSD: Storage physician, cure thyself
+*Blocks & Files - 21.12. 13:48*
+
+Kioxia is developing self-recovering SSD technology for low Earth orbit satellites with funding from the Japanese government. It aims to counter soft errors caused by cosmic radiation and temperature fluctuations. Kioxia says It will utilize periods of elevated temperature to enable the deployment of “self-recovery” technology designed to restore flash memory characteristics in case of degradation caused by repeated write operations. It will develop firmware to do this instead of the costlier option of developing dedicated SSD hardware. The firmware will control a repeated recovery annealing p
+
+https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899
+
+### Santa has a database... But how does it work?
+*The Register - 21.12. 10:34*
+
+El Reg recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1 day
+
+https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407
 
 
 ## Energie und Gebäude
+
+### Heizungstausch: Was sich ab Februar 2027 für Haushalte in Erlangen ändert - NN.de
+*GN Waermepumpe - 22.12. 11:06*
+
+Heizungstausch: Was sich ab Februar 2027 für Haushalte in Erlangen ändert NN.de
+
+https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGdNYTh3bERUY0tickZsME0tV1Z5TjFmeFREZG5hQ0xhdWc5bE5xM3ZzTzRwTUtSY3VvYUltZ0JBeFBtcGZTWlRlYTJWc3Y2bGhNNWpwelE2dVU5QlNRSUlSblUxb2QyTHlMb3BTbExPZUYzTFZOUWZfX21uVjZZVVJvTTJnNERiWGlmdlk0NzB0bzBnNy1RWVRLRWRzU1ZfczVsRFU4YWVTdHFsY29z?oc=5
+
+### 247 Zuschläge für Photovoltaik-Freiflächenanlagen – niedrigster Zuschlagswert bei 3,00 Cent pro Kilowattstunde
+*pv magazine - 22.12. 09:42*
+
+Die letzte Ausschreibungsrunde für die großen Photovoltaik-Anlagen war etwa doppelt überzeichnet. Der mengengewichtete durchschnittliche Zuschlagswert sank gegenüber der Vorrunde nochmals deutlich auf 4,48 Cent pro Kilowattstunde.
+
+https://www.pv-magazine.de/2026/12/22/247-zuschlaege-fuer-photovoltaik-freiflaechenanlagen-niedrigster-zuschlagswert-bei-300-cent-pro-kilowattstunde/
+
+### Wärmepumpe: Ist Ihre Jahresarbeitszahl gut – oder verschenken Sie Geld? - ADAC
+*GN Waermepumpe - 22.12. 09:18*
+
+Wärmepumpe: Ist Ihre Jahresarbeitszahl gut – oder verschenken Sie Geld? ADAC
+
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUJlNWUyeTh1Q1pxeDRyeFZlNEVBZXgxcl96bW11TlpMRGdBTmtLVHVPU2hmOXMxcGZJV0pyVllnTVpOLVY3UlBBRzdPZmh0bi15eGhWUmV5Qk9FX3NaQW90M3FmZVZEYmpkZE93NE5vZlpjT0pvOFBTMFJCZ0paOFlUaWo4MFI3UlZZ?oc=5
+
+### GGP Energy Lab 2027: Konferenz und Fachmesse für energetische Sanierung am 23. Februar 2027 in Darmstadt - PressNetwork
+*GN Waermepumpe - 22.12. 09:07*
+
+GGP Energy Lab 2027: Konferenz und Fachmesse für energetische Sanierung am 23. Februar 2027 in Darmstadt PressNetwork
+
+https://news.google.com/rss/articles/CBMixwFBVV95cUxQY25fb1FfOEJJd3A4dTNqSF9GWnlSeWRtSlMycFQyMUdZRkFoc1J3TS11QUZ6ZHpJV2V3elNiRVViUmFGOFk2OEgtSThlZGdDcjJDOEQ3bTRINmZRYkI1OFFfVTRVeERJZC1oRC1neXhMaVcxQnIzZXZRX1NwRlJ1bkppM3F4SE9uMFFCMWpfa2pzNndneDF5MV8zSHdWZWNqM0ZkWE9YN0VxbFNmQUhhUEpWV0xKY3VPZTdvdEtGc21TRkNDczJr?oc=5
+
+### Altbau sanieren: Wie neue Fenster Wärmepumpen effizienter machen - LVZ - Leipziger Volkszeitung
+*GN Waermepumpe - 22.12. 08:14*
+
+Altbau sanieren: Wie neue Fenster Wärmepumpen effizienter machen LVZ - Leipziger Volkszeitung
+
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0dpeExldmYzVl9ZZnFyNkVGMkZIT0Z2RUVxLUVHeVhvTTIwbGxSMTFUTmhtTXRNVkcyTlFqWi1kRTJzSG1tZGFRN2V3T1pJTzRfWXRyQzJtelF6UXpDQUlUaDBydDlOOUdLUlk1eDZoRmUyLVkxeHlZUnVjOGFLYkFac09pcWU1dVJtbVBsQzJQSlktaEd2WV9jLXYzM2hpN1pfQnNULWVTVVY1NFdpVFFrczBXbmNNRkRkRXRCSDJvd9IB3gFBVV95cUxOSUlsbE5NbjNtWXUxeEFPWEEyNGxiME43OExtSWxxeG9Bdm9TbnllMUxBZUcwQTkwcGxMOFlwNXdyclVWYlhhUFl6YUd3cGdQX0tsaktoQ3BGN0pyaTNzUWFFZms2MW5hU0NHOUJkRFlHOWotVkdYS2wxV3VnTzBQSGxHLWVkTEZ5QTVLcWM0NkJ3LUtEVTJxRE9QZkh1UVgtSnhEQi1fWnhaYTl5c2hQckRkSTdNaVhaVFlqTnl2VjFEVnZMMEU4bXJzazlFMlVqUVA0c2xZWklvYko4QlE?oc=5
+
+### Umfrage zur Photovoltaik- und Batteriespeicherförderung in Österreich: Für 43 Prozent ist Verlässlichkeit am wichtigsten
+*pv magazine - 22.12. 08:10*
+
+Bei einer von Photovoltaic & Battery Austria in Auftrag gegebenen Erhebung bekannte sich die größte Gruppe der Befragten zu einer niedrigen, dafür aber verlässlichen Förderung. Der Verband fordert vor diesem Hintergrund schnelle Planungssicherheit rund um das Erneuerbaren-Ausbau-Gesetz.
+
+https://www.pv-magazine.de/2026/12/22/umfrage-zur-photovoltaik-und-batteriespeicherfoerderung-in-oesterreich-fuer-43-prozent-ist-verlaesslichkeit-am-wichtigsten/
+
+### Heizen: Die Angst vor hohen Gaspreisen treibt die Menschen zur Wärmepumpe - WirtschaftsWoche
+*GN Waermepumpe - 22.12. 04:56*
+
+Heizen: Die Angst vor hohen Gaspreisen treibt die Menschen zur Wärmepumpe WirtschaftsWoche
+
+https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGdNcVMwbktwanEwN3huTXdJLWFvRHB4NW0zZ3N2bzZPSG43eHZJTEZHU2tsT1NlWTY5d0RyUS1jLW56emJzWl81NC1uZnpDbUNxMF9NQjJjbzlLY3ZPcTBIdldNVnlIWjNRNWtxd2RnR0RMUXVxMU96b2VQdUhlY0VZZWU3aG5Sdk5tYkV0N25QYXJRZEgyQjh2SWtZV1FieEFPNVl5OXVsTlZDWnhkRlZJSXRzNDB6OGlYeQ?oc=5
+
+### Neue Heizungsförderung ab 2027: Experten des TFZ geben Antworten - Pnp.de
+*GN Waermepumpe - 22.12. 04:41*
+
+Neue Heizungsförderung ab 2027: Experten des TFZ geben Antworten Pnp.de
+
+https://news.google.com/rss/articles/CBMixgFBVV95cUxOUFlCSjd2RFhFMG55RTYtdmRQZ2ZEWk5SbWxvWEduS3paUTEzVk9Ec2dSYmxWaVpsYVZIOEJrZnNzTWpNLUs1Mi1heGpJRTZFSnN3NTZfaUNYY0U4Y2Zja3pNS1o4Nll0QkQ1QlBucE9faGZfTC1vaW9MbnZWUmdhOHRNNTJTSWxZQ1Zrd0hUekFNTzNKUHVvZjA3Y3hmOFNTSGdKelpjVWstanFOUDJUaEN2cnFETHVWenU3UXhiYTZJSnJOZ2c?oc=5
+
+### Heizen in Bernau: Fernwärme oder Wärmepumpe, was rechnet sich in der Hussitenstadt? - MOZ.de
+*GN Waermepumpe - 22.12. 03:20*
+
+Heizen in Bernau: Fernwärme oder Wärmepumpe, was rechnet sich in der Hussitenstadt? MOZ.de
+
+https://news.google.com/rss/articles/CBMiygFBVV95cUxPcEJNMkp3c1ZJYi1Edy1ZamdlS0JzWHJqcWxweXBmNy1YT1FEMjBlaEZzVkhMVm83dGNyY2k0UW9sUzRmRF9xdXgwd1BaRkIzOEVzaE1wTzFMdC1NQi13eUZKMTREaVJfZG5vWGFlTFo0V1NGeGN5Tld2Vm5wRzlfY0E4Ylg5ZjYteS1iakJvTkZVYzJjcVBvelFyVXlFYVBVMF9WN0MtNUJ0dExLZ3VlamZuUlVya3I3SHVwUmw4T3VWRWVSMllWaWR3?oc=5
+
+### Wärmepumpe im Altbau: Wie Eigentümer bis zu 1.100 Euro im Jahr sparen können - Frankfurter Rundschau
+*GN Waermepumpe - 21.12. 21:00*
+
+Wärmepumpe im Altbau: Wie Eigentümer bis zu 1.100 Euro im Jahr sparen können Frankfurter Rundschau
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3gxYXdpOVlFWmVrNXYydTVpUWRGYzJVUV9TQzAyUDRfd2RXLVBCWWktMU5zYVZySmxqN3hrV2ktS0duc2JQTWtiVUVlTElCRGw4TjUyR05ROHd1R0JEUU9uV2tiZWlkV0hLc0l4QXVLWk9YV2JDeWhkcm40TW5JOUtFMHlwU3JzNEczRi1wWGxoTWQzUHQtd1E1NkQ3NE5hLTN4RmpHaFlHVWlOV2tJYQ?oc=5
+
+### Photovoltaik-Installateure zwischen Ausnahme und Regel
+*pv magazine - 21.12. 15:16*
+
+Nach einem Urteil des OLG Koblenz, bei dem es auch um die Eintragung in der Handwerksrolle ging, wird wieder einmal darüber diskutiert, welche Arbeiten Photovoltaik-Installateure ausführen dürfen und welche nicht. Die Handwerksverbände sehen ihre Rechtsauffassung bestätigt. Nur haben sie Schwierigkeiten, diese auch eindeutig darzulegen.
+
+https://www.pv-magazine.de/2026/12/21/photovoltaik-installateure-zwischen-ausnahme-und-regel/
+
+### Kleine Photovoltaik-Anlagen in der Direktvermarktung: Der Markt ist vertagt, aber nicht abgesagt
+*pv magazine - 21.12. 13:26*
+
+Das EEG 2027 lässt die feste Einspeisevergütung für kleine Dachanlagen noch bis 2030 bestehen. Damit fehlt Haushalten weiter ein Preissignal für den Zeitpunkt der Einspeisung. Warum Speicher, Steuerung und Direktvermarktung trotzdem schon heute zusammengehören und was sich bis 2031 ändern muss, erklärt Jan Rabe, CEO von Rabot Energy.
+
+https://www.pv-magazine.de/2026/12/21/kleine-photovoltaik-anlagen-in-der-direktvermarktung-der-markt-ist-vertagt-aber-nicht-abgesagt/
 
 ### Heizungswende - Umstieg auf eine Wärme­pumpe senkt das Energie­kosten­risiko - TGA+E Fachplaner
 *GN Waermepumpe - 21.12. 11:20*
@@ -1016,64 +1712,85 @@ Wärmepumpe und E-Auto für Mieter: Was Agora vorschlägt Cleanthinking
 
 https://news.google.com/rss/articles/CBMid0FVX3lxTE9TcFdCN0doMEFqdDhEN0VFRlVOYTBvSlFJQWhjVVhreHJLalJjcEtFeWFqc0dxZVJNQkxlSWxQNWNSNHlPUHZsXzdwUnJyLWV5ekF1TXFrU243anVJdi1ha3JZbl91M3JDbHBKeEptMTZkN01qX2xF?oc=5
 
-### EEG-Reform: Welche Vergütung für kleine Photovoltaikanlagen geplant ist - AK-Kurier
-*GN Waermepumpe - 20.12. 15:10*
+### EU prüft Gebäudemodernisierungsgesetz
+*pv magazine - 22.12. 11:32*
 
-EEG-Reform: Welche Vergütung für kleine Photovoltaikanlagen geplant ist AK-Kurier
+Wegen mangelhafter Umsetzung der EU-Gebäuderichtlinie geht das Vertragsverletzungsverfahren gegen Deutschland in die zweite Stufe. Die Bundesregierung hat zwei Monate Zeit zu reagieren, ist aber zuversichtlich, die Bedenken ausräumen zu können. Die Wärmepumpenförderung ist durch das Verfahren nicht akut gefährdet.
 
-https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHB3X1c2UWtDbmFwOUp4NjBfeTAyWHo4bXh3eHA2RjV6cXJmM2txNUFObG0yTDZydXN4a2w0M0o5dUFoVXVReG5ZRnBnR3JDb0tiRnBBWWctMUFoRXNYMnBWRUduZzREd2FDSjdkWHFkSXdzNE44RFdPMjdVOFU0NUVwcU45ZzBFTG9uTlNOdDYxSnZTMVJ5ZmFzbWZTWmFvaTJoV0Y3d1VYYnVLbzZuNXJfU1l4Q2syZk5JMHl1OHItZ0x0?oc=5
+https://www.pv-magazine.de/2026/12/22/eu-prueft-gebaeudemodernisierungsgesetz/
 
-### Wärmepumpe Zuschuss 2026: bis 22.400 Euro und Antrag - Netz Trends
-*GN Waermepumpe - 20.12. 07:54*
+### VDE vs. VdS – Der Umgang mit widersprüchlichen Regelwerken
+*pv magazine - 22.12. 09:16*
 
-Wärmepumpe Zuschuss 2026: bis 22.400 Euro und Antrag Netz Trends
+Ein EPC-Unternehmen oder Installateur errichtet eine schlüsselfertige Photovoltaik-Anlage auf einem Hallendach. Es gibt keine ausdrückliche Vereinbarung, nach welchen technischen Regeln die Anlage zu errichten ist. Die Anlage entspricht bei der Abnahme den allgemein anerkannten Regeln der Technik. Monate später bemängelt ein VdS-Sachverständiger bei der nächsten Regelprüfung jedoch zu geringe Abstände zwischen den Modulen oder zu RWA-Öffnungen. Der Versicherungsschutz für das Gebäude steht damit infrage. Der Errichter der Photovoltaik-Anlage weist die Mängelrüge zurück: Die Einhaltung der VdS-
 
-https://news.google.com/rss/articles/CBMingFBVV95cUxQRTdFbW5TdVlXVEdSX2dfMk9RT3MzWkVaZVMyMlgycVdJR2dWYnE3djh3R3pPMlltOEw1SFFfRldlMDd6R19Zcl8xeXNZRHloRlNTdmZZUXR0MmV1a25tZnBfNHBnLUV4VUk5RXIzendLWWI0QXZNcWNMLUFZV3BidjdFMXBUblJEQ3ltUVE2VGVBTmFfdG5IY09VU05BUQ?oc=5
+https://www.pv-magazine.de/2026/12/22/vde-vs-vds-der-umgang-mit-widerspruechlichen-regelwerken/
 
-### Ölheizung raus, Wärmepumpe rein: So viel Geld lässt sich damit sparen - agrarheute.com
-*GN Waermepumpe - 20.12. 04:00*
+### The Mobility House übernimmt Sonnen E-Services
+*pv magazine - 21.12. 14:20*
 
-Ölheizung raus, Wärmepumpe rein: So viel Geld lässt sich damit sparen agrarheute.com
+Mit dem Kauf will das Münchner Unternehmen die Kompetenzen von bidirektionalem Laden mit der Vernetzung von Photovoltaik, Speicher, Wallboxen bündeln. Zudem baut The Mobility House damit sein Privatkundengeschäft mit integrierten Energielösungen für Auto und Haus weiter aus.
 
-https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjdibTJKa2ZESE1UdU5fVGdzc0VtTTY3bDZkdGJQUGt2S0J2MzhmN3JRMG5NV1c5aHFaMlBCdlpaWm5LVERQRUZpSXhPVTZBd0ZuRnF5V290Wjk3SGV6QWpKZURoby14eDY1RlRUdlRjY0pIRWF4aGZ3cFZkUUhLb1dqZVlyUGJ4UXlQZ1dkdmZMWlZNM05NRlV2cW5PUGNOQlZMRnVaZmhrcV9SZm9SQU13SQ?oc=5
-
-### Heizen am Bodensee: „Die Wärmepumpe ist in der Mitte angekommen“ - Südkurier
-*GN Waermepumpe - 20.12. 03:18*
-
-Heizen am Bodensee: „Die Wärmepumpe ist in der Mitte angekommen“ Südkurier
-
-https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbTM4Y3lIWllERGNCR3ZjQ2lUWWZqMjdXMTljOVdURzhRTXhxLVQ0SFgtYktPbTRKSUdxRm9YZC1COXVWendUZzdMcU5WZVd4U3pPdDhBQl9BaFlCSHB6R3ZVTm53SFNjSzdudF9DS0ljbGFDQkxOdTFyTlFUQlI1X0Y5QTY3d2dDUmw3ejR4S3VBMHlJTUNpUU9FVF9kZ3Z3Szd3ZHJwRnhVeU9Gb3hudUUzd1RGbmNPWm90NUx4SWdxdjBEOXdxOW5NVFNyZjBXcHd1Qzl3VU93ZGJ4Vk0xSE50V0h5aUMt?oc=5
-
-### Nicht aufzuhalten: Der Siegeszug der Wärmepumpen - Perspective Daily
-*GN Waermepumpe - 20.12. 02:04*
-
-Nicht aufzuhalten: Der Siegeszug der Wärmepumpen Perspective Daily
-
-https://news.google.com/rss/articles/CBMioAFBVV95cUxOSThFbC1tZ1F2QVB6Vi1oNm0xWmV5Si0za3pFVk1NTFNCUUh2c2F1ZkNWVnZJc0VwcHA2cTk3NmVBMGhvMFB1c01MMHJ6SlBQX0NmRFBwMXpyN1lsRkpTbjZFck5WUmc2UEJqbURsYWVBX25IcW5ReTZyTktlMXhHM1k5Q202bTJXd2Q2d2FjZDVhZW4xNjMzYXJOcUxLRUp6?oc=5
-
-### Energiewende: Deutschland hat laut Windenergie-Managerin "die dümmsten Netze"
-*golem.de - 21.12. 10:55*
-
-Eine Vertreterin der Windenergiebranche kritisiert die deutschen Stromnetze und Bundeswirtschaftsministerin Katherina Reiche. ( Energiewende , Politik )
-
-https://www.golem.de/news/energiewende-deutschland-hat-laut-windenergie-managerin-die-duemmsten-netze-2612-216603.html
-
-### Forscher erproben Salzbatterie mit Eisen und Zink statt Nickel
-*pv magazine - 21.12. 09:05*
-
-Der Schweizer Hersteller Horien, der Salzbatterien für den kommerziellen Einsatz anbietet, kooperiert mit dem Schweizer Institut Empa und dem Helmholtz-Zentrum Dresden beim Ersatz des als kritisch eingestuften Nickels. Potenzial sehen die Forscher vor allem bei stationären Speichern für Windkraft und Photovoltaik. Derzeit ist aber die Lebensdauer noch ein Problem.
-
-https://www.pv-magazine.de/2026/12/21/forscher-erproben-salzbatterie-mit-eisen-und-zink-statt-nickel/
-
-### Top 10: Die beste Powerstation im Test – Energie für Stromausfall & Camping
-*heise online - 20.12. 19:00*
-
-Mobile Solargeneratoren liefern netzunabhängig Strom – unterwegs oder daheim. Wir zeigen die besten zehn Powerstations aus über 60 Tests.
-
-https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-powerstation-im-test-energie-fuer-stromausfall-und-camping/1f379f0?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+https://www.pv-magazine.de/2026/12/21/the-mobility-house-uebernimmt-sonnen-e-services/
 
 
 ## KI-Politik und Regulierung
+
+### KI in Personalauswahl und Leistungsbewertung: Welche Haftungsrisiken müssen Unternehmen absichern? - Anwalt.de
+*GN AI Act - 22.12. 08:17*
+
+KI in Personalauswahl und Leistungsbewertung: Welche Haftungsrisiken müssen Unternehmen absichern? Anwalt.de
+
+https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZXl4UmFKT3Z5a3kxMnhBUVdSa0lRbFhMOGtLT0hCZHZQc3hjbmJub1NLQWpxWlVLcEhMaHpGMUY3Q1JNUjNyNjBjQ0hPSzVwU0FEdjQ0SllRRHBMb2tMbHVtLXA4MUVJSkQ3d1dtaTBhTnlHYkU2bTl4UU8wOWdRUl9vaFQ5M0gtX1FVYjBjX0VRMjhQUWx0Z2x5SklBanZ0cURKNmxLRnlPN0RyVXl1cjdDODg0MFBlZUtpQlhNV1pPUVNIb1ZLRF9MemtfU0htbGNqbmFGUEx4ZWs?oc=5
+
+### EU-KI-Verordnung: Neue Regeln für Daten und Datenschutz - PressNetwork
+*GN AI Act - 22.12. 09:07*
+
+EU-KI-Verordnung: Neue Regeln für Daten und Datenschutz PressNetwork
+
+https://news.google.com/rss/articles/CBMihwFBVV95cUxPTGFFb3Y2NmlPY2htUk9KUzlFZWtZNV95LU1mVVNBS2drbXJnYTVjQkhYQ3h3azcwZ1psNUFlazNKVEZ4VldwNVNPd1UteFNTNUV0aUpPQTdzVGRlZGU1N2ZseUliajkxenJkd3VMQmVVajJVNXBlTVFxZGJZWU8xMlZVaVpmWU0?oc=5
+
+### Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails
+*CNBC Technology - 22.12. 12:36*
+
+Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.
+
+https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html
+
+### US-Kongress erschwert Chiplieferungen nach China – und trifft damit auch Europa
+*t3n - 22.12. 06:30*
+
+Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch. weiterlesen auf t3n.de
+
+https://t3n.de/news/us-kongress-erschwert-chiplieferungen-nach-china-und-trifft-damit-auch-europa-1779666/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+
+### DeepSeek prices may be causing Anthropic to influence government regulations
+*Hacker News - 22.12. 02:18*
+
+Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 788 # Comments: 360
+
+https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+
+### EU Regulation and Responsible Use of AI in Newsrooms - albania daily news
+*GN AI regulation EU - 21.12. 18:24*
+
+EU Regulation and Responsible Use of AI in Newsrooms albania daily news
+
+https://news.google.com/rss/articles/CBMikAFBVV95cUxNekdtZWxObWxDMGRZN1Z5ZzFfQ3VWTm8ydkpoaGk1SHVzcjR4S0QyRjhuZF9BZ09uXzhkTlBPa0pzOW9kUjZqWnhlbFNROE5XdVFSeGh3aDJGM3BLU2pqaVpYRk9OU1lURWdZX0FxYkI0X2xPRkx4dFlLeElGc2plcVc5M1JBRGFZLXZsUEcyNDM?oc=5
+
+### Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act - Inside Privacy
+*GN AI regulation EU - 21.12. 14:24*
+
+Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act Inside Privacy
+
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1RlSF9fQkRsUEQ3eXJfLTRPSXhCWEZXQ2RxRDdubFlFYlF2ZGY2a29keEdIUkQwYmswVzRoRFhGSlhWdEtRLTdsNGtiQWVVc3ljczdiNGtNN0dPUE9qRGRGMkNlWlFvb0E2SWF4UmRodmV1a2MyMklSRkVXRnJrNlFuTnpBQVNSN2FrZEFUVTBNUmZKOThXa21ZRkxYSXlGOUlnbzdtbUpvaXpnQ09NbTVDN1AyNjVvWUc5Q01yRHNEczg?oc=5
+
+### More time for EU AI compliance, but enterprises shouldn’t wait - Diginomica
+*GN AI regulation EU - 21.12. 13:44*
+
+More time for EU AI compliance, but enterprises shouldn’t wait Diginomica
+
+https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlU4V1F0M21FU3VaZVZfR0t4MGVhSmtFOWUzbmgtQU5GNjlVcjJzdDBXaU4tZzhPMVllLTlGN3FUa2VuNmEwQ1ViLVl1V0NFZEhqSHFrUjdNQmlUY0pVNUh5Vi1xbFA1N1dpbDY1WF9TX3RjRVFPUWEtaTlwSzRDcg?oc=5
 
 ### Künstliche Intelligenz: Europa, die Weltmacht der Regulierung - WELT
 *GN AI Act - 21.12. 12:30*
@@ -1082,172 +1799,151 @@ Künstliche Intelligenz: Europa, die Weltmacht der Regulierung WELT
 
 https://news.google.com/rss/articles/CBMivwFBVV95cUxOOEJMb3UxbFdSQmZzMk4tSlZHcHBBT3NPNkwzMC0tSEF4UTBVRVhtbndaMFViZ3lodFBTQklwNHdzQXhrUjR5NUkwUmRFaWVOWExrZGhHTW5KWmIxdUJNVXRaVmNYMF9fcTVOTldQVnhCSzFHZ2xDeHN4eEhiRnQ1UlZ0TXVfRXRWQU9nbi1sbzQ3V09ySHJqTm96VnBhTVVabXFEdWlpNFFHREQ0SkN2eTFBUW1KdjdrYnR6ZzRjMA?oc=5
 
-### Hristina Burdasheva, Senior Director of Legal and Regulatory Policy at A1, told FAKTI: Good AI governance is a matter of responsibility - Fakti.bg
-*GN AI regulation EU - 21.12. 11:00*
+### AI: 38% of compliance teams say they are very engaged - Brief IA
+*GN AI regulation EU - 21.12. 12:23*
 
-Hristina Burdasheva, Senior Director of Legal and Regulatory Policy at A1, told FAKTI: Good AI governance is a matter of responsibility Fakti.bg
+AI: 38% of compliance teams say they are very engaged Brief IA
 
-https://news.google.com/rss/articles/CBMi_gFBVV95cUxNakNhLXQ2WmtJV1VFSnZRd2dRUTR3bGttSXZmcERudl9GWFZTUXN2UVFXaDB1MV9xQnBfME5wMDNweEJtVWt4RWZKQ28yelNXRDZNUlVTdXdZeEd6dDZGSHJrQUU3ZGprOHMwZVMzLVVWNjB2ZUY4M1BuREJHQlYtazZiY2RBOVdqU1l0aGtRaDZYSFJwT3p5NThzakpUbHZjRGlpekczaWUweHZ4TWZzSzhELVBvU1dneHZSTUZnMlBFT2xlZndvVHVtbGVGanpZQThQbUg1dERyUTdnMTJRaGRhdVJjTXJVLTBMdXdhQldtdUdvWktTRjNTR1dzQQ?oc=5
+https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2NoblpxbU1TZTNvQ3BLN19UdkgzaGpEdmJScDJNNWRycVE2MXpRQ29aOVR2bzNXZk1KMmNYR19FSE1ubkZISzFKVVBvQy1SeFhmWUx3b1h0RmV1WHNWbi1uTmNCY2NCbkhia3lWQVg3LWk1dWpZRUxmQnlIUGM1c2lfa3ZfYU0xTUpvSElB?oc=5
 
-### Timothée Chalamet uses his SNL close to urge lawmakers to add AI "guardrails"; Chuck Schumer, Elizabeth Warren, and other Democrats endorse the idea on X (Raquel Coronell Uribe/NBC News)
-*Techmeme - 21.12. 10:55*
+### EU-Kommission genehmigt Frankreichs Milliardenzahlungen an La Poste - Nachrichten.fr
+*GN EU-Parlament KI - 22.12. 11:11*
 
-Raquel Coronell Uribe / NBC News : Timothée Chalamet uses his SNL close to urge lawmakers to add AI “guardrails”; Chuck Schumer, Elizabeth Warren, and other Democrats endorse the idea on X — Incoming Senate Majority Leader Chuck Schumer, D-N.Y., has said AI regulation will be a top priority in the new Congress.
+EU-Kommission genehmigt Frankreichs Milliardenzahlungen an La Poste Nachrichten.fr
 
-https://www.techmeme.com/261221/p16#a261221p16
+https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2F2OWotekttaVdaTEowVXRGLU5pU1E1QkVZb3pENUdILXVfa3c2SHo2eDNjbndXa05Fdmh2bXNTWWtaM0toQ2hHaVN6bFVkcHlLMnl4RXZhX1dHUlBlY2VvU0tSaDE0cVFfZllka0N6Y2ZqcVJoMEVRUlVhbElZZHVHQUxkTXVVODBLejQ3anFER1NSY1E?oc=5
 
-### A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation (Tim Higgins/Wall Street Journal)
-*Techmeme - 21.12. 09:15*
+### Redcare Pharmacy Aktie: Brüssel nimmt sich das Rabattverbot vor - Börse Express
+*GN EU-Parlament KI - 21.12. 19:04*
 
-Tim Higgins / Wall Street Journal : A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation — The week gave us a preview of what's to come under a Democratic-controlled Congress — WASHINGTON—For years …
+Redcare Pharmacy Aktie: Brüssel nimmt sich das Rabattverbot vor Börse Express
 
-https://www.techmeme.com/261221/p11#a261221p11
+https://news.google.com/rss/articles/CBMitgFBVV95cUxQTENYSE8xYjUyOHZrdzNPaFhTTU9ZVlkzWnMwUDhic0hUQjZwdmdDMjBuODFaekRDamhJTE44WTctOHpkOUZidXNzUnE2SElTQU9jdEpoSTBHOTlYS25mck1tQmZzRXJEaWJsUTVPUGFSNGw0dlViQ0hBb3pvOFhzYzFNY0hFMUJ5dWxDc29qc3RRejhsNUVReVlYZXduZHRLZlhZWXBacW5OSkJJSUFfYW5HVEkxQQ?oc=5
 
-### Timothée Chalamet closes SNL with a plea for AI guardrails
-*TechCrunch AI - 20.12. 17:26*
+### Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face - heise online
+*GN EU-Parlament KI - 21.12. 15:50*
 
-Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
+Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face heise online
 
-https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2FrcGNBWnNmRk9la3ZWRFFMcnhqWnZmLXhRMVI2OTR1a1dFcFdsTWZSMVhKbE81NzktOVpYVWJHQUdOd2VSRTEwdkJjbUNhWHNGOVVOYTQ0VzNVbUpjMlQzb3REeHk4eXRTVzBVYnZ2dklmNkJlWWt4dVFDN1lKRURkeV9ueF9scmNVTl93VlRXVXIyRXFIam9ISU1GeUhKRzAydy15Q3hrbnlBQVJZcmptRUlZX3Qw?oc=5
 
-### Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era - BigGo Finance
-*GN AI regulation EU - 20.12. 03:35*
+### EU-Kommission: Rechtsakt für hochwertige Arbeitsplätze - Pressefeuer
+*GN EU-Parlament KI - 22.12. 09:54*
 
-Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era BigGo Finance
+EU-Kommission: Rechtsakt für hochwertige Arbeitsplätze Pressefeuer
 
-https://news.google.com/rss/articles/CBMidkFVX3lxTE84M2FyaHVrMlJ1aC1SLUpONl96TVp3eVM0Q2gxNTU4dGhpS21IVWhhUDZjbUpGS1pPbXBEQlBZcDB4Q1RCUkZBTGdRa0E3eHJfODhOU3JfM3hjN1ZtT19xSDNBTzItb2Q3bHpERGhpTjhMWUlROGc?oc=5
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanFrSURvUUtSZWMzQVNWZk5GOVRlNGJkVzZkcnZqYUhTYURUZjF1TkI1NUdFU3V2d1JhRW51WG5KZmk4RFE2YkNkWHB0VmNseV9peWNudGZKbHdWWmZTaURMZVVweVp0c2tuXzRYMEFGWGNzUTc2YWhQSUNYdmNtNUd5emh2YTJCeG84?oc=5
 
-### EU-Abgeordnete wollen die Reichweite von AfD-Kanälen im Internet einschränken - Die Freie Welt
-*GN EU-Parlament KI - 21.12. 10:43*
+### US-Kongress beschliesst Gesetze zu Chiplieferungen nach China - Watson
+*GN EU-Parlament KI - 22.12. 04:37*
 
-EU-Abgeordnete wollen die Reichweite von AfD-Kanälen im Internet einschränken Die Freie Welt
+US-Kongress beschliesst Gesetze zu Chiplieferungen nach China Watson
 
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM3hfWVQ1MnNKR1ZROEExQUJpVFhRNkxNVGRxcEl1cnM4SFhNSFRQWVAzQktwZlVja0NLbE1wRy1HMFJxTjdVa0pIUXpZOEhXTFJKVm9jT090dFNKUEtHdzdrN0pvT2RoWjlQVWtzajBSZDdfYXhVOFBXZ1BVbmdQZkh0NnpxeUgyM2RlTkh2Y0NBaFc2aTZSNkJrQnRGSWF3aEJDWWFDZ2lJaEE1cVVCb2xKYlo4SEtaYWVXUW0zUWVkSFU?oc=5
+https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGN2OFI1WTFVX1dnLWJPdzRWY3FwM1M1TG5oeWkzSG8tYlpvY3ZPQkkzVDdLOENLWjhDTlhnT212UGVGUnhIa0M0dXJpdHVYQllfUHZQRmpWNHF5dktiR2hQTXlZX3AtNWhUN0F0YUxpZ190UkRQc0xBbGUwY28zWWFMNHFncnlrOWZRWndCSjRKcElnMGtnY0NzdjB6Q0dZQTRFU3A1REFzbGZkMERKZkM1UXZiUQ?oc=5
 
-### Energie: EU-Kommission will Strom aus Marokko - Table.Briefings
-*GN EU-Parlament KI - 21.12. 04:10*
+### Congress approves warrantless surveillance — but swears change is coming
+*The Verge - 21.12. 22:41*
 
-Energie: EU-Kommission will Strom aus Marokko Table.Briefings
+After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]
 
-https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2lWSTh6akFHQ1htWlI5amRhdXBxLTJ0dlIzNHE4dDlXS2YzNTF0V0phUnMweXdyYVZCbTNJSm1qWk9xREN5S2NieUN3V3BmeDBraFJHazZsOTRfNkhlSVVXWm8yVVc3ejZuYjA2a3k5NXRLNVR2NVBtbzFlb3VGY2tR?oc=5
+https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed
 
-### Regtech News – AML, KYB & Compliance Technology - FF News
-*GN AI regulation EU - 20.12. 14:20*
+### US military, not SpaceX, calls shots on Starshield, senators told
+*Data Center Dynamics - 21.12. 15:12*
 
-Regtech News – AML, KYB & Compliance Technology FF News
+Global target tracking surveillance network for Golden Dome to be ready mid-2027
 
-https://news.google.com/rss/articles/CBMiP0FVX3lxTFAzblZZTFJEQ0IzWlJtNnFuTjBKNGtxSEM5MXdvZlRUZGNiX3dCVnQwcEh5ZTRyWWE0bW1BaVNRYw?oc=5
+https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/
 
-### Digital Services Act: FPÖ warnt vor Zensurwaffe gegen AfD - Pressefeuer
-*GN EU-Parlament KI - 20.12. 10:01*
+### EU-Kommission legt Australien-Handelsabkommen den EU-Regierungen zur Genehmigung vor - Vinetur
+*GN EU-Parlament KI - 21.12. 12:45*
 
-Digital Services Act: FPÖ warnt vor Zensurwaffe gegen AfD Pressefeuer
+EU-Kommission legt Australien-Handelsabkommen den EU-Regierungen zur Genehmigung vor Vinetur
 
-https://news.google.com/rss/articles/CBMilgFBVV95cUxNM1hLVGI0TDFtWWZCQ0hVWHZ6Z1pjMkJSU2U4ZF9HRFhnVFBlYWhsTHp6S3NqdWF5UFlkNEtRVXI2bjlSLXZKRF81aTR3RW8xamY0Yk1UWDhfMlFVNWRPTUkzR19TRWxZRUg3WENUd1FOVkM3dG9qMGVKQXJZdTAyT3BLa2s5SjU4dW9TUHVLMUM0VlRtUlE?oc=5
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSWR3VGxQM3BRUHc1b3drNlN4cUhvenBuekNfdDd3UV82V2k3RURtYVMxQnNnS3pPRUd4aFNOWUpYc0ZBTjdFcXZ4S2VUNGpqZDQyemxPUXpkVEZLUS1iV2lNSWFUa0VDQ2xzdnQ4RExfVGlfM002NDlxNl90WWVQeG1CMHppS21KUXR0QThKb2s3aklrbXZkaks0dWttRGlHQ2diS2hVV3VUS1YwcEIyUkgzVkllTFN0ZWlHSEpMeHZGZ9IBxwFBVV95cUxPMER2Y3VuTDNpbmdrakxKcng2Z0Vndm50NVpVUUNVaWFXbGs5N3JlUjN2TnZDdHVfTmNpUDk5cGs2VWw2akhTYldBdDBlWElmWVI5Tm9jMGhTbF9YUUNBWkxIVnBWSzM3V1E1aTk4M0JNR21yX2pOaDRLMmp1cVp6RWtMSmN2SXRMRFZXZFFXRXBTeG8wQVBWQWl1dXE5a1JOYlVqUGpwZDR6Sy03MHoyek5oUVNnWmt6SWR6Um00czA3a3Z1T1hN?oc=5
 
-### Medizinregistergesetz: Freibrief für fette Konzernprofite auf Kosten der Bürger?
-*heise online - 21.12. 08:06*
 
-Der Bundestag beschließt das Medizinregistergesetz. Die Kritik, unter anderem am einheitlichen Forschungspseudonym, das die Register verknüpfen soll, bleibt.
+## Sicherheit
 
-https://www.heise.de/news/Medizinregistergesetz-beschlossen-Kritik-an-Forschungspseudonym-und-KI-Nutzung-11567346.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+### Coinbase customers’ identity verification data was exposed in a data breach
+*The Verge - 21.12. 20:30*
 
-### 40C3 – Schedule Calendar
-*Hacker News - 20.12. 10:20*
+Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]
 
-Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 268 # Comments: 62
+https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix
 
-https://fahrplan.events.ccc.de/congress/2026/fahrplan/
+### Callback-Phishing steigt um mehr als das Dreifache
+*silicon.de - 22.12. 10:27*
 
+78 Prozent der TOAD-Mails wurden über echte Gmail-Konten verschickt.
 
-## Investitionen
+https://www.silicon.de/41724670/callback-phishing-steigt-um-mehr-als-das-dreifache
 
-### Förderung Wärmepumpe 2027: Was sich ab Februar ändert - AktienCheck.de
-*GN Waermepumpe - 21.12. 11:03*
+### Schnellzüge: Datenleck betrifft Fahrgäste von Eurostar
+*golem.de - 22.12. 09:11*
 
-Förderung Wärmepumpe 2027: Was sich ab Februar ändert AktienCheck.de
+Bei einem Zulieferer sind Daten von Eurostar-Fahrgästen abgeflossen. Auch E-Mail-Adressen und Rufnummern sind dabei. Es drohen Phishingangriffe. ( Datenleck , Phishing )
 
-https://news.google.com/rss/articles/CBMid0FVX3lxTE9tY0hJRWdqSW5taUFPcTRvakJpS0dhRUNZc3Jrdm81aE5qWU9lcXNkQUc3OHB4dlpzV0hMNkNwNmUyR0lQZ3dTOWYwdzlvOUh3MFNJcWF3UFdMd1JVVGtmTXgxYzhiQlJSa1lVYkZtWENYTmZRSWFB?oc=5
+https://www.golem.de/news/schnellzuege-datenleck-betrifft-fahrgaeste-von-eurostar-2612-216639.html
 
-### London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M (Rahul Raj/EU-Startups)
-*Techmeme - 21.12. 06:40*
+### Royal College of Surgeons scrubs IT systems after cyberattack
+*The Register - 21.12. 14:28*
 
-Rahul Raj / EU-Startups : London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M — ORCA Computing, a London-based photonic quantum computing company specialising in quantum-accelerated AI for science and industrial optimisation …
+Trainee doctors face weeks without access to training records as assessments are postponed
 
-https://www.techmeme.com/261221/p5#a261221p5
+https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923
 
-### Breakfast News: Revisiting "What to Expect in '26" - Nasdaq
-*GN AI regulation EU - 21.12. 12:26*
+### Eurostar passengers taken for a ride in pre-Christmas data breach
+*The Register - 21.12. 12:32*
 
-Breakfast News: Revisiting "What to Expect in '26" Nasdaq
+Rail operator warns customer and booking details may have been exposed in third-party software compromise
 
-https://news.google.com/rss/articles/CBMifEFVX3lxTE5vQ2FUZ3Mtb2YwOUh3M21uNUItSkw0azNqQnFmSjc3WVpiTjNKWGxyeVE0V0lweHc2dkJ0MTlRQmlfMWNiQno1bVBPMFZyWUhoOUtzdE45TXJFVjc1T19USUN5WXB3RnZVUlU0SWtjZnFlamJkUWRNOUNTcmw?oc=5
+https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895
 
-### Energiewende: Deutschland hat jetzt drei Millionen Batteriespeicher
-*golem.de - 21.12. 11:39*
+### Authentifizierung: Lücke in Nextcloud Server erlaubt Umgehung der 2FA
+*golem.de - 22.12. 10:35*
 
-In Deutschland laufen rund drei Millionen Batteriespeicher. Der Zubau verdoppelte sich gegenüber dem Vorjahr, vor allem Großbatterien boomen. ( Energiewende , Studien )
+Mit nur einem NUL-Byte lässt sich die Zwei-Faktor-Authentifizierung von Nextcloud Server aushebeln. Instanzen sollten dringend abgesichert werden. ( Sicherheitslücke , Server )
 
-https://www.golem.de/news/energiewende-deutschland-hat-jetzt-drei-millionen-batteriespeicher-2612-216604.html
+https://www.golem.de/news/authentifizierung-luecke-in-nextcloud-server-erlaubt-umgehung-der-2fa-2612-216646.html
 
-### Rekordstrafe für TikTok: 1,91 Milliarden Euro wegen Suchtgefahr - Onlinehändler-News
-*GN EU-Parlament KI - 21.12. 11:22*
+### EZB-Aufseherin warnt: Bankkunden müssen mit Ausfällen rechnen
+*t3n - 22.12. 10:00*
 
-Rekordstrafe für TikTok: 1,91 Milliarden Euro wegen Suchtgefahr Onlinehändler-News
+Die Zahl der Cyberangriffe auf Banken hat sich innerhalb eines Jahres verdoppelt. Eine EZB-Aufseherin warnt jetzt vor häufigeren Ausfällen. Verbraucher sollten für den Notfall Bargeld zu Hause haben. weiterlesen auf t3n.de
 
-https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXRPSGhXd3VqSkN4UldLbzlNVjY1ekVXdVZtYjhrdi1zaWg0cXNOV2wwVXZDOHo2T1NpOWVCUktyUDVyV3FZZ2tDLTBUcjlwR0M5VGVrT2dYaUhCcmo2Q25iclNpdUVBeDRzLUVzR1cyMHk3SjU3MlZ1NktWNWhqRDI3eVQ4V1RpSE9oNlBHV0hHdw?oc=5
+https://t3n.de/news/ezb-aufseherin-warnt-bankkunden-muessen-mit-ausfaellen-rechnen-1779682/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
 
-### Spieleverfilmungen: Fallout-Macher nehmen sich Warcraft vor
-*golem.de - 21.12. 10:11*
+### Ivanti stoppt IT-Service-Management-Cloud nach Cybervorfall
+*heise online - 22.12. 07:47*
 
-250 Millionen Spieler hat Warcraft bislang erreicht, nun arbeiten die Macher der Fallout-Serie an einer Adaption. Auch für Halo gibt es Pläne. ( Warcraft , Microsoft )
+Um die Folgen eines Cyberangriffs einzudämmen, hat Ivanti die IT-Service-Management-Cloud offline genommen. Admins müssen ran.
 
-https://www.golem.de/news/spieleverfilmungen-fallout-macher-nehmen-sich-warcraft-vor-2612-216597.html
+https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
 
-### A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop (Alicia Park/Forbes)
-*Techmeme - 21.12. 07:30*
+### Anzeige: IT-Notfälle planen und den Geschäftsbetrieb aufrechterhalten
+*golem.de - 21.12. 17:45*
 
-Alicia Park / Forbes : A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop — FROM LEFT TO RIGHT: Tinder cofounder Justin Mateen (center) has built a loyal group of billionaire confidants including AppLovin's Adam Foroughi …
+Eine wirksame IT-Notfallplanung erfordert klare Prioritäten und erprobte Abläufe. Ein dreitägiger Workshop vermittelt den Aufbau eines Business Continuity Managements. ( Golem Karrierewelt , Sicherheitslücke )
 
-https://www.techmeme.com/261221/p7#a261221p7
-
-### 7,5 Millionen Euro für Grundschule Gressenich - Aachener Zeitung
-*GN Waermepumpe - 21.12. 00:00*
-
-7,5 Millionen Euro für Grundschule Gressenich Aachener Zeitung
-
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT2xzUDNrbjVZLWZjOG9vY1BQdVdjbE1rRjJqbnFEYmJ1bFEzT1NJY3R1VktSdnA1S1dHeHVkTlZmZWVyeXZoMGh0OFFlWkNLOUZJT1h6YnVYRkowYWI3Y2ZaOHB1b2pnaWJ6YllOUDRybmRXczdDdUR0cno4Q050NFBEVzlQdHNwTjN2TXVlSFhsNVE0ZExUd09rOWsyZnQzbHBkU2RqNDRGVWJtZEJycHZKUTJ5VE9JY0U3Unhpalo?oc=5
-
-### Software-Aktien: Viel Cash, große Rückkäufe, aber kein Boden - AktienCheck.de
-*GN RPA - 20.12. 21:54*
-
-Software-Aktien: Viel Cash, große Rückkäufe, aber kein Boden AktienCheck.de
-
-https://news.google.com/rss/articles/CBMieEFVX3lxTE9MbTMwbEEwN1FtY2dzdW4zenJ4WHA5TTUwV2c2NkZtR3BodTFXZWZJNnlxQUlfTGkxUXZyQ00zWjh1cVBSM2tHNUlSLXkwdGwtX09sTTd2S1J2bzhUTEFLYkpkS2l4SXN6VlNZbEhXZlBCVTFvR1Z0bQ?oc=5
-
-### Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036? - Nasdaq
-*GN AI regulation EU - 20.12. 17:35*
-
-Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036? Nasdaq
-
-https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFVFelZfUGVtbkxWWXhhZzlxUDQ3WHB1VnktRmR0R1dhQWRUUDBxOC1NN014Y09tVFdMd1NPUzJPNS1wUDZycVh2WnJWM2M4VUVwd2tEcmFGM0t4bVNOSW9FbE5YeDBFb3BBZWs4Y3J1MV9vRFFCZFVwdmRlbi15aWFfeDNvYUk4U1dRTWRrZ3lMbVdLbGZraUtVXzJSY2k1RDZrYW8tdTRVcm5oeVphYjRpZw?oc=5
-
-### Santa has a database... But how does it work?
-*The Register - 21.12. 10:34*
-
-El Reg recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1 day
-
-https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407
-
-### Netherlands-based QphoX, which develops optical interconnect tech to connect quantum processors, raised a €25M Series A co-led by Wind Capital and Santander (Tamara Djurickovic/Tech.eu)
-*Techmeme - 21.12. 08:05*
-
-Tamara Djurickovic / Tech.eu : Netherlands-based QphoX, which develops optical interconnect tech to connect quantum processors, raised a €25M Series A co-led by Wind Capital and Santander — With €25 million in fresh funding, QphoX aims to accelerate the development of commercially viable distributed quantum networks through …
-
-https://www.techmeme.com/261221/p8#a261221p8
+https://www.golem.de/news/anzeige-it-notfaelle-planen-und-den-geschaeftsbetrieb-aufrechterhalten-2612-216422.html
 
 
 ## RPA / Automatisierung
+
+### KI hat Robotern unsere Welt erklärt – jetzt müssen die Maschinen in Bewegung kommen
+*t3n - 22.12. 11:30*
+
+Damit die Robotik vorankommt, reicht es nicht, intelligente Befehle von KI-Systemen zu empfangen. Das Ausführen mit dem eigenen Körper ist das Problem. Forscher weiterlesen auf t3n.de
+
+https://t3n.de/news/ki-hat-robotern-unsere-welt-erklaert-jetzt-muessen-die-maschinen-in-bewegung-kommen-1779171/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
+
+### Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February (Anthropic)
+*Techmeme - 22.12. 11:10*
+
+Anthropic : Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February — We're sharing an update on how AI is changing AI research at Anthropic. It builds on some of the metrics we've reported …
+
+https://www.techmeme.com/261222/p16#a261222p16
 
 ### Vom KI-Führerschein zur Prozessautomatisierung: Warum KI-Schulungen allein Unternehmen nicht verändern - businessportal24
 *GN RPA - 21.12. 06:45*
@@ -1256,6 +1952,13 @@ Vom KI-Führerschein zur Prozessautomatisierung: Warum KI-Schulungen allein Unte
 
 https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGRxU0dLQkMxbjV5T3FPV0N1THdxU0k5cDBlSzc1SDNhc25sQlJ1ODA4YkdzLTBFRFZHRC1NNHZtN1ZoSTh4a19FSURTVjRwQ1dTZllWdUs1SVZ2bm1xUVgxY3R0MWFZZlZ6STZNaGkyUi1ZWC03SFp1YzRLdkszV3lISEN1REVCZVFlamFTS2M4SDFjZEFVT1h0TGF4YU00M2drbFpqSEwzcG1TZE5EYmlYREF2MUNKVE5kOUphY2FjSk9RQ1oyMXlCY1V3RDBXTjZmTjRFb3h0aUhUX3FjWg?oc=5
 
+### Robots build solar farms as US solar power growth faces labor shortage
+*Ars Technica - 21.12. 20:29*
+
+One robot can install 600 solar panels per day in tandem with a human coworker.
+
+https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/
+
 ### Roboter-Aktientipps 2026: Cognex trifft, UBTech floppt - AktienCheck.de
 *GN RPA - 21.12. 10:08*
 
@@ -1263,12 +1966,12 @@ Roboter-Aktientipps 2026: Cognex trifft, UBTech floppt AktienCheck.de
 
 https://news.google.com/rss/articles/CBMibkFVX3lxTE9mOG9hR2U1RUY2UG91M1ZiMk9iSTdzWjdCT1VqSTNMcXRPQVh2XzItbG5xTjUyOVNiRVlHZmJFS2RnOHFhMHhLVjVyWnJzTU5hbWhvZGt4cFV5YUFqZ2l3d19jSmstR2N2SlhMR1pn?oc=5
 
-### Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion
-*golem.de - 20.12. 14:33*
+### Badminton-Roboter muss sich Ex-Weltmeister nur knapp geschlagen geben
+*heise online - 22.12. 08:06*
 
-Tesla will sein Werk in Grünheide für den Bau autonomer Cybercabs erweitern. Zugleich sind Tausende zusätzliche Stellen geplant. ( Gigafactory Berlin , Elektroauto )
+Noch ist der Mensch im Badminton einem Roboter überlegen. Doch der Yulong No. 1 hat einen Schaukampf nur knapp verloren.
 
-https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html
+https://www.heise.de/news/Badminton-Roboter-muss-sich-Ex-Weltmeister-nur-knapp-geschlagen-geben-11568996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
 
 ### Menschenleeres Internet? Cloudflare-Bericht zeigt, wie viele Anfragen von Bots stammen
 *t3n - 21.12. 12:45*
@@ -1276,27 +1979,6 @@ https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotax
 Das Unternehmen Cloudflare sitzt an einer prädestinierten Postion, um einen Einblick in den Internetverkehr zu geben. Der aktuelle Internet-Rückblick des Jahres offenbart eine Trendwende unter der Nutzer:innengruppe. weiterlesen auf t3n.de
 
 https://t3n.de/news/menschenleeres-internet-cloudflare-bericht-zeigt-wie-viele-anfragen-von-bots-stammen-1779477/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed
-
-### Max-Planck-Institut: Roboterbein reagiert in 0,1 bis 0,2 Millisekunden
-*heise online - 21.12. 08:43*
-
-Ein Roboterbein soll möglichst schnell und selbstständig auf äußere Einflüsse reagieren können. Das funktioniert durch elektromechanische Reflexe.
-
-https://www.heise.de/news/Max-Planck-Institut-Roboterbein-reagiert-in-0-1-bis-0-2-Millisekunden-11567570.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-
-### Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts
-*Tom's Hardware - 20.12. 16:05*
-
-The Ukrainians successfully recaptured over 300 square miles of territory with the help of these units.
-
-https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline
-
-### Students use a robotic arm controlling a mouse to play an aim trainer
-*Tom's Hardware - 20.12. 12:30*
-
-UT Dallas students make a robotic arm play an aim-training game, even beating some of its creators.
-
-https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai
 
 ### Zweckentfremdet: Digitale Ermittlungen ohne Grenzen
 *netzpolitik.org - 21.12. 11:16*
@@ -1306,56 +1988,14 @@ Zeitschriften-Reklame mit John Cleese für Compaq aus dem Jahr 1984 – CC-BY-NC
 https://netzpolitik.org/2026/zweckentfremdet-digitale-ermittlungen-ohne-grenzen/
 
 
-## Sicherheit
+## Prozesse und ERP
 
-### Smart-Home-Hersteller: Shelly Cloud pausiert nach Cyberangriff Firmware-Updates
-*golem.de - 21.12. 09:37*
+### Kimi K3.2 Flash: API soll 0,30 US-Dollar je Mio. Eingabe-Token kosten - AD HOC NEWS
+*GN AI Act - 22.12. 05:12*
 
-Wer Shelly Cloud für die Steuerung seiner Smart-Home-Geräte nutzt, sollte zügig sein Passwort ändern. Auch E-Mail- und IP-Adressen sind abgeflossen. ( Datenleck , API )
+Kimi K3.2 Flash: API soll 0,30 US-Dollar je Mio. Eingabe-Token kosten AD HOC NEWS
 
-https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html
-
-### Eurostar passengers taken for a ride in pre-Christmas data breach
-*The Register - 21.12. 12:32*
-
-Rail operator warns customer and booking details may have been exposed in third-party software compromise
-
-https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895
-
-### Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments
-*heise online - 21.12. 12:08*
-
-Cyberkriminelle haben Daten von IKEA, mydealz, Yodeck, Eurostar und Native Instruments abgezogen. Teils gelang das durch Einbrüche bei Dienstleistern.
-
-https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-
-### Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup
-*heise online - 21.12. 07:51*
-
-Weitere Sicherheitslecks werden im Internet attackiert. Acht davon stecken in Mitels Kommunikationssoftware, zwei im Backup-Plug-in von Acronis.
-
-https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-
-### Multiple Bangladeshi banks suspend digital services to address cyberattack risks
-*Hacker News - 21.12. 03:14*
-
-Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 129 # Comments: 95
-
-https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661
-
-### Kundendaten abgeflossen: Ikea warnt vor Datenpanne bei Dienstleister
-*golem.de - 21.12. 12:24*
-
-Ein Angreifer ist bei dem Dienstleister Yotpo an Daten der Ikea-Kundschaft gelangt. Auch der Refurbished-Händler Asgoodasnew ist betroffen. ( Datenleck , Cyberwar )
-
-https://www.golem.de/news/kundendaten-abgeflossen-ikea-warnt-vor-datenpanne-bei-dienstleister-2612-216610.html
-
-### Datenpanne bei Schnäppchenportal: Mydealz rät nach IT-Einbruch zum Passwortwechsel
-*golem.de - 21.12. 07:57*
-
-Ein Unbefugter ist an eine Nutzerdatenbank von Mydealz gelangt. Er hat unter anderem E-Mail-Adressen und Passwort-Hashes erbeutet. ( Datenleck , Cyberwar )
-
-https://www.golem.de/news/datenpanne-bei-schnaeppchenportal-mydealz-raet-nach-it-einbruch-zum-passwortwechsel-2612-216590.html
+https://news.google.com/rss/articles/CBMitwFBVV95cUxNYkRoWVZ5YU5KcFRDQXMwWkk2TDdKN1NGcjMzTlo0MUFRWUIzY1pyQXpTZWNYNmd1VWY4cEVZcWJLTm03aUdsMWo4TGpaaDhQYTA5dkFGOTl2eUpjcmptY2RBWENMMExrSkpTd2VLSVJVZkJxQ3BWWXdEUUdwSUV2ZzFfYmpfOWxCbHAzREVCV1NNZk1YbFlCSzdMQkxyT0h6aFZVOWRlWml1SEkxeHllY0NybEhubHM?oc=5
 
 
 ---
@@ -1364,5 +2004,6 @@ https://www.golem.de/news/datenpanne-bei-schnaeppchenportal-mydealz-raet-nach-it
 
 - AI News: ValueError
 - VentureBeat AI: HTTP 429
+- The Robot Report: HTTP 403
 - CoinDesk: HTTP 429
 - Tech Policy Press: ValueError
