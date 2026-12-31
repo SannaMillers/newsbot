@@ -1,10 +1,24 @@
-# Rechtslage 30.12.2026 12:50
+# Rechtslage 31.12.2026 13:05
 
-116 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
+109 Meldungen aus 18 Quellen, Zeitraum der letzten 96 Stunden.
 
 ---
 
 ## Gesetzgebung Bund
+
+### Neue EU-Verordnung gegen Abholzung: Kommt noch mehr Bürokratie auf die Unternehmen zu? - SWR
+*GN tritt in Kraft - 30.12. 19:40*
+
+Neue EU-Verordnung gegen Abholzung: Kommt noch mehr Bürokratie auf die Unternehmen zu? SWR
+
+https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTJnYjd5ZXlLMFhnNVFlZ1VXVUREdjZKak8xM0Eyb3JaODRpTENKRlU0OEppdHRTaV93NmhFaGlMZWVibVFHbTVselNBSndoR05UYXgxNzlyMWhPcnpYZTJaZ0N5YTVmaDVMakNuM1BhVFJBNkN0UHAtaldVSmJKdUh3TlRHX2xOeXphcE5XN1BqOGFiTF9NSndRbjdyLVVpYnFYaQ?oc=5
+
+### Arbeitsrecht-Reform: Wirtschaft fordert Tempo, Gewerkschaften warnen – was heißt der Streit um Befristungen für den DAX? - AktienCheck.de
+*GN Novelle Reform - 30.12. 13:21*
+
+Arbeitsrecht-Reform: Wirtschaft fordert Tempo, Gewerkschaften warnen – was heißt der Streit um Befristungen für den DAX? AktienCheck.de
+
+https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVRXb0MyNXFvU3VqdE5JbWctXzFBeGxBWDc1dDkzMXZaa3kzVmFoZzZraXVhWHNCNzllMGpseGNUS0x2T3RsMnBoNWVxOHZYSW1KQy1oT3BwdmxNa1pETWs3dUl0UVItZ0Z3RjBQZ2JKd0g3Z1dPdm9FSVlHT2pzaEJDQTdLY0tzdXdPUU1xdnh1a0ZFd25mRGRMY0N0UTVsckdZVUdYQXY4bVF2?oc=5
 
 ### Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt - Ledger
 *GN Steuer und Arbeit - 30.12. 08:20*
@@ -41,12 +55,26 @@ Wohngeld 2027 steigt nicht, Bundesrat billigt das neue Gesetz Pasquale Pillitter
 
 https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWNLN3BmQ21qTXVheTFKeVJvWWN0YTZmRWJJRmR1N2M4ank3QXNCYTh6dE5lbVl2aU5ZRFZhS1owcHByYkpqYjg3Sk1xRGJzSi1pR0tDU2JKODZ6Z1R0TWQzYnR2Y2kyYlVDc1lZcHJISTBRVDFRRHpUXzlQVzVPaU12bklnUF84cXBhUFEyY2owUHhHekVtVGF2Q0psNFRXLWRV?oc=5
 
+### Rentenjahr 2027: Höhere Bezüge, umstrittene Reform - Ihre Vorsorge
+*GN Novelle Reform - 29.12. 08:49*
+
+Rentenjahr 2027: Höhere Bezüge, umstrittene Reform Ihre Vorsorge
+
+https://news.google.com/rss/articles/CBMingFBVV95cUxPcHRQTUZodUJvYzZkdVNLQjdmVEN4b0dyN0xnejJxMjNPWC1qak5DWFRWY0xBRkR1LWZjLU0xaEhYNzVldjI5c2psdERpbFl5S21MZmpveXpGYURlbGoxajdiRHl0dmdsYnRDWmR6LXQyRnJqVDg2SmNCUXRBSlhSWTJGNmFQSW56cDM0OTRDVWdvMGtWMUlMMmtKSERDQQ?oc=5
+
 ### Vierte Verordnung zur Änderung der Steueroasen-Abwehrverordnung
 *BGBl Teil I und II - 29.12. 00:00*
 
 Typ: Verordnung | Initiant: Bundesministerium der Finanzen | Fundstelle: BGBl. 2026 I Nr. 434 vom 29.12.2026 | Sachgebiet: Allgemeines Steuerrecht
 
 https://www.recht.bund.de/eli/bund/bgbl-1/2026/434
+
+### Bundesrat billigt Steuergesetze: Was sich ab Januar 2027 ändert - Dosya Haber
+*GN Bundestag Gesetz - 28.12. 20:13*
+
+Bundesrat billigt Steuergesetze: Was sich ab Januar 2027 ändert Dosya Haber
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxPdnY4N2NHdFVzNGJhSkVmb2VoQk9hUjlhRUFtMm02aVFWUkNOdEpHaUMxU0dLTVRoNXFVRk5MVFp5ano5ZV9xQ0w1U0ZKMENRSWxjNjVtT3d1MW9oZWJvcHNwSXEwQWRLcTBwQXRBMVVYTVdONGczNVJCWXY2ZUd4cTAxRl9IZFpkTWthVFoya3IxeEhfVGUzNHYzTDRhMkM4cXRzNW9ZcjBGR2RKZ21nXw?oc=5
 
 ### 20-Milliarden-Risiko: Reiche warnt vor teurer Gaspreis-Wette bei der neuen EEG-Reform - Frankfurter Rundschau
 *GN Novelle Reform - 28.12. 19:48*
@@ -62,27 +90,6 @@ Arbeitsrecht-Reform: Befristung bis zu vier Jahre, Kündigung von Spitzenverdien
 
 https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnB3RC1sZnRzNi1aZ3o0LWxuM2lObzZqVVpnRnB0TElLTU9oVmxRTzVKWUVWVWRwWVRMWXFRcFFjTFRoTV8xYndDb2dWeGpzSEh3QmFpMTJXbEVyUFdnS0QwN1d3bzc0alZUMmxkcmVfWFVDdUx5QjIxeW82ZG1aT1NuUmJUdWk0dHFpTUMtUXFiYTdlaGdLTmln?oc=5
 
-### Stromsteuer: Reiche sieht 20 Milliarden Euro Mehrkosten durch EEG-Reform – Was heißt das für die E.ON Aktie? - AktienCheck.de
-*GN Novelle Reform - 28.12. 18:10*
-
-Stromsteuer: Reiche sieht 20 Milliarden Euro Mehrkosten durch EEG-Reform – Was heißt das für die E.ON Aktie? AktienCheck.de
-
-https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGRWTzh6cVJhYjJNREtMUUU1XzRxY2RtRDMwdXJod21mdGVrV0c1SEFPa0VxWXFkdzgyalJLVDNFbTcwY19xUDFYZktGRjhtcFg0UzNGYy14UGRIcHVnVDk5VTRLS2lOalp0bjYyeFlEb0ZKcGxnZ2xxWGp3Vld5YS1Kcld4LVlyNnBOdg?oc=5
-
-### Steuerreform 2027 noch nicht beschlossen: Wer im Januar weniger Netto bekommt und wie viel - Gründerfreunde
-*GN Steuer und Arbeit - 27.12. 15:00*
-
-Steuerreform 2027 noch nicht beschlossen: Wer im Januar weniger Netto bekommt und wie viel Gründerfreunde
-
-https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZlBRVWkyd3VMZkxVcTNMcDYzNGljdUlWUU56Z3poc1M0ZUU5UFJmOVhrbjZMTnI0d1cydkQ2Q0RfNDFoZXdXVXJaTlVKVk9CaS1SWWFrOHRIWUNQWExONjByRm5CX1YyVHc?oc=5
-
-### Steuerbonus Sanierung 2027: Das Gesetz lässt eine Lücke - AktienCheck.de
-*GN Bundesgesetzblatt - 26.12. 13:10*
-
-Steuerbonus Sanierung 2027: Das Gesetz lässt eine Lücke AktienCheck.de
-
-https://news.google.com/rss/articles/CBMid0FVX3lxTE5TeldPRnZPaVVtRHZVSmY5b3FxZExGQ0lkSjBNaUlMQnhJVDNhUVpVWmdhdi16UzRfbUlFcnVCaDhqZERONWRmM0U0SXhSYTVSNkdDaWw2aTdSa1VWcDZETWMteGFwTEw1VW5HMmZTYThkUldZSVZz?oc=5
-
 ### Gesetz zur Modernisierung des Städtebau- und Raumordnungsrechts
 *BGBl Teil I und II - 30.12. 00:00*
 
@@ -90,10 +97,31 @@ Typ: Gesetz | Initiant: Bundesministerium für Wohnen, Stadtentwicklung und Bauw
 
 https://www.recht.bund.de/eli/bund/bgbl-1/2026/436
 
-### EU-Entwaldungsgesetz tritt in Kraft: Widerstand wächst weiter - Euronews
+### IP-Speicherung: 3 Monate beschlossen, VPN hilft kaum - shattered.io
+*GN Bundestag Gesetz - 31.12. 09:53*
+
+IP-Speicherung: 3 Monate beschlossen, VPN hilft kaum shattered.io
+
+https://news.google.com/rss/articles/CBMihwFBVV95cUxNb09hWUl4RUR1bjRGUUluMTJKNFg3Ukh6WEdPUHEwSEstSlBxanVqQUhmZG5WaTFHYVNfNlBCenpmNmtiNWJhYzVlLS1ENzc5OGFGckk2QUJ2Y1d6SEZRc0w4UlgwSGY5UVdWb2Z1dmpLN1Jhamx0WV9kUmFONS1VQU05UkF2MFU?oc=5
+
+### Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets
+*BGBl Teil I und II - 31.12. 00:00*
+
+Typ: Gesetz | Initiant: Bundesministerium für Wirtschaft und Energie | Fundstelle: BGBl. 2026 I Nr. 439 vom 31.12.2026 | Sachgebiet: Bergbau; Elektrizität und Gas; Kartellrecht
+
+https://www.recht.bund.de/eli/bund/bgbl-1/2026/439
+
+### Chip-Exportgesetz: Am 1. Januar in Kraft, am 10. Januar endet Chinas Aussetzung – droht der Stopp bei Seltenen Erden? - AktienCheck.de
+*GN tritt in Kraft - 30.12. 20:35*
+
+Chip-Exportgesetz: Am 1. Januar in Kraft, am 10. Januar endet Chinas Aussetzung – droht der Stopp bei Seltenen Erden? AktienCheck.de
+
+https://news.google.com/rss/articles/CBMinwFBVV95cUxON3QzVDdyVjB6M0hNX3ZMc09pSnFBQWlDVHNDX2phTjIxOUg5dDJoSzc2WTJEcVZqWFdGY01LOVplMU51aGxROE1rRklqU1VaakV5X0hNUF9oOUlWRkFBX1BGUjc4aDVXQUI4YlNhVlE4NEk3ZjZRRkUxOWp1dVV5Vnk1R1lmU1hKMmxGbEVCYVFQUzgzNjFyWDRVOFhmMDQ?oc=5
+
+### EU-Entwaldungsgesetz tritt in Kraft: Widerstand wächst weiter - Euronews.com
 *GN tritt in Kraft - 30.12. 09:28*
 
-EU-Entwaldungsgesetz tritt in Kraft: Widerstand wächst weiter Euronews
+EU-Entwaldungsgesetz tritt in Kraft: Widerstand wächst weiter Euronews.com
 
 https://news.google.com/rss/articles/CBMimwFBVV95cUxQQjdYemp5bmh3UlZHZGRtZWVPZ2NDUnF6eDZkU2oxX2FmRzdnYlpJelZKaGhmMllrYVg1NXYxR0VrNDJmZExMeU1pcUJJQVhraWZPYVFiOFRyLXVKZTlSVE5IdWlQM1pjMy1xZnY2VVFQS3VIR0RsLWhTUFJkbnYxUzNFXzFlUWE2NmRTUE8tT3hVbGhXUW5Rek16UQ?oc=5
 
@@ -112,7 +140,7 @@ https://news.google.com/rss/articles/CBMixwFBVV95cUxQcTlUS19mRzVhTjR1RVJZSzNWcmh
 https://news.google.com/rss/articles/CBMizwFBVV95cUxPUm9NdUszdi1wcll4dzk1RjZQZUwwcGVIMkZxLUwzVk9MNDljVlpqM0tuT0l6ZWc3UkVLRUh2RWxZVGhqYy1oZkhIcHMzUXJhdUMwNnM4dVpmLWtMRVNRWVFJaUVSVWxnT2FuQUF4UHpIVnY1MUU3eGwxdXRsc0ttbnA5S19uTUxrTW9iWWMwOVVrajltYTVFMzYtMzNoUF9RVmZKLTNLRjgwaDR3djZUTFZwLUFCRmlISU1EcFpYUTFiUWROMmd0RXoxb25zck0?oc=5
 
 ### AGG-Reform 2027: Was Arbeitgeber beim KI-Recruiting jetzt ändern sollten - Anwalt.de
-*GN Bundestag Gesetz - 30.12. 05:44*
+*GN Novelle Reform - 30.12. 05:44*
 
 AGG-Reform 2027: Was Arbeitgeber beim KI-Recruiting jetzt ändern sollten Anwalt.de
 
@@ -139,13 +167,6 @@ Kurztitel: 31. ADR-Änderungsverordnung | Typ: Verordnung | Initiant: Bundesmini
 
 https://www.recht.bund.de/eli/bund/bgbl-2/2026/316
 
-### Todesstrafe - Seite 4082 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de
-*GN Recht Fachpresse - 29.12. 18:12*
-
-Todesstrafe - Seite 4082 - Aktuelles aus Recht, Gesetz und Justiz LTO.de
-
-https://news.google.com/rss/articles/CBMibkFVX3lxTFBXWEhGUXd4RzNiWUtHa2RzNjRMb2VERXJ1VV92UmFVc0syR2FyVWdhVjRibF9oVUhQVTZ1SGdna1BRMml3Q08wb2JzSXlzdDd0TzYtODdHV0U2OFlja0ZYSGc3anZrdTh0Zk4yRkhR?oc=5
-
 ### Bundesrat - Seite 4122 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de
 *GN Recht Fachpresse - 29.12. 16:11*
 
@@ -153,26 +174,12 @@ Bundesrat - Seite 4122 - Aktuelles aus Recht, Gesetz und Justiz LTO.de
 
 https://news.google.com/rss/articles/CBMia0FVX3lxTE1jQTZmM0VuQ01zSmZEUXdvYTNUaWs5cUhWQ0VuNU01VGR0dFhWTDZpWnZPWjRfM05KREZfckRHeUVSdmgydGVVVTREamhVQ3Y2aWp4b2tZZmthd1VmaHh6WlFZVS1hZUlqb0w4?oc=5
 
-### BGH - Seite 4122 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de
-*GN Recht Fachpresse - 29.12. 16:10*
-
-BGH - Seite 4122 - Aktuelles aus Recht, Gesetz und Justiz LTO.de
-
-https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NbHpDaXV3QWktazM2REZIakw3VmlmUEM2ZzFISHZMSWpOSGU1VGhQOUM1R0d0UUZEVFo3TFZkZ2NwY0x2UWhBbEJLMy1FUDd2UlJOMFQ0bWJEbW5BNEFxSFpocw?oc=5
-
 ### Israel - Seite 4122 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de
 *GN Recht Fachpresse - 29.12. 16:09*
 
 Israel - Seite 4122 - Aktuelles aus Recht, Gesetz und Justiz LTO.de
 
 https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Fb2N0Ym5zWTJiRmExYW51bVNPS1ltTUJmd0hZUHZsYy1yeUItcTFZMndvenN2TEFvMF9FdkZpc3hLZ2tRQ0RWQU9PZWE3d3pKZE4ta0lOaVlDMWotT3ZXdnNreVBwMmc?oc=5
-
-### Staatsanwaltschaft - Seite 4081 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de
-*GN Recht Fachpresse - 29.12. 10:05*
-
-Staatsanwaltschaft - Seite 4081 - Aktuelles aus Recht, Gesetz und Justiz LTO.de
-
-https://news.google.com/rss/articles/CBMid0FVX3lxTE42TjR2cTNLbkdsY1ZzT2pYNlZ5Z3FTNEMweGdzRWlQWGhGMnQzN2NRRDQ4Ymk5V0dPSTJpenhmSTZUdWVKdEJfSE5nYW1xcnFHSHBib0J6eDZURkxlWlJ5X0JLUDBGcEJuNGtZR1ZRT0hMUVlPbFZN?oc=5
 
 ### Textarchiv - Das Jahr 2026 im Bundesrat - Bundesrat
 *GN Bundesrat - 29.12. 09:50*
@@ -182,18 +189,11 @@ Textarchiv - Das Jahr 2026 im Bundesrat Bundesrat
 https://news.google.com/rss/articles/CBMif0FVX3lxTFBRanFYV3pSZlZDNlBva2hybmZ1Uy1UUDlEdVFSLWhldFduaEJQcTJTb0VZYmQxa1NYSGJFVmFpZ3BZSXN4cTFibFJVak10a1RCZk44c1ZWVzctY3JGNzluS3ktNW1JTmdiR2IzR2U5LVd4UmVZVmlpaDBQQ0xuTTA?oc=5
 
 ### Best of BAG: Die wichtigsten Entscheidungen 2026 - LTO.de
-*GN Recht Fachpresse - 29.12. 09:29*
+*GN Steuer und Arbeit - 29.12. 09:29*
 
 Best of BAG: Die wichtigsten Entscheidungen 2026 LTO.de
 
 https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUpqUEpmc1BraHI1Uk9FY2k2LUVlN2Y4UkNiQWc1dzVGdEVBR21CX2VFYk1pZEF4dW54ZkR6NzFCUXk2SDAtdzN1TjB3WDBKR1FBdmlnOEtrQWxiZmlwbnRTXy1TTEVvZ0xic2VmV3hENlpwdjM3Q2l2QUs4elEwc2hBTmp6TW1PSGtDaGZIbjg2NW5Hd2JpVm9NaGQyN0RVVzNVMkh2b2JKUQ?oc=5
-
-### BFH: Nutzung von Altersvorsorgevermögen zur Schuldentilgung durch Erben - Haufe. Intelligenz, die bewegt.
-*GN Recht Fachpresse - 29.12. 07:25*
-
-BFH: Nutzung von Altersvorsorgevermögen zur Schuldentilgung durch Erben Haufe. Intelligenz, die bewegt.
-
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjFOWEtpeG56Qkg1MnhSbmZ5OWs3RmdVWTQ0RGFXQ0hOcE9Sa0Q0TlFxUUFrM0lxMWdKR2JKVUVlcmRkSnZLRXMwTkdieEl4cE1UM0pCRHBnNm1nMER6Nm5CeUEwUkUwX1F1c3NPaVpqSm1wNFlfbVhNSGp1QWRRM0dqWnBmbzdFUkJUYnByQjRIYVVHRnpVTjNkZ1JsRFhVTEt3c2RtTWxVNTh6N1JpYm9VZ05DdTJN?oc=5
 
 ### Warum der Bundesrat dem Umweltbundesamt das Veto nehmen will - RiffReporter
 *GN Bundestag Gesetz - 29.12. 07:00*
@@ -202,12 +202,12 @@ Warum der Bundesrat dem Umweltbundesamt das Veto nehmen will RiffReporter
 
 https://news.google.com/rss/articles/CBMioAFBVV95cUxQLUJWRXB6ZjVzbTMyNUNDUTZPLTdIRjlZUzlIU3JsS05oT2pHU1d1UVdLSjhWM1ctZElHWG01bTVYeWRRNTZ0bVFPNzZzMjJhLWVCdk5TWm96bWZ1VHZVRUVBaXBkWFViYnFWcFJybDlaZ0ZSQlZ3cmNDNUQ2MTRUZ25INGVrSEgwRDlkTVpFSFlmckhOTzl1a0h2bl9ZVHdf?oc=5
 
-### Nach dem Tankrabatt: Spritpreisdeckel ab Januar 2027 beschlossen – wie viel kann er wirklich bringen? - ka-news
-*GN Bundestag Gesetz - 29.12. 04:22*
+### Zwei Mütter ab Geburt? – Hubig schlägt begrenzte Reform vor - Nordkurier
+*GN Novelle Reform - 29.12. 03:40*
 
-Nach dem Tankrabatt: Spritpreisdeckel ab Januar 2027 beschlossen – wie viel kann er wirklich bringen? ka-news
+Zwei Mütter ab Geburt? – Hubig schlägt begrenzte Reform vor Nordkurier
 
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQkdUR011bHMwRjhTRjRzbGNZUkd4UUFjUXI5cGcySnE2d2gzY0hMNlFKUEVqbzdhSjl1WG04R3dXVXZ1elhZUnJNemlHbDQ2SjhlVi12cms4U2hIUGliMmMyUUZZM05IaVMyLUkxU3pPOUpHQkNSZ2VTcnFIaVhfcEVCU29makJqejFyakpUQ3ZnbmpycHVKYU5UZ0lMX2hyM0xpRnJIb0l6Y291dlQ1NUxZYm5UOVFBNnRYeUFWcWRjaUprUEdQUVB2dV9tek9uVWRDcg?oc=5
+https://news.google.com/rss/articles/CBMiogFBVV95cUxNZkhiVWJQTW5jM1dIckdvemhTWXh4ck4yanQ4Tmc0RENTX282d2J2OTlCLU5JMnFmLW94QTRMejZPUmpHWkRZZnFvVFlfUVAyTUd4MEVNQXFrdjhyb00xYjFKcHNmQmY5ei1QdXlUMC1kaTJsWmd0bVI5a3BjRkNKS3lIRzJlUi1zRUVxcGk5dFhPSWtsMnRyb0JsYmp1NFdheWc?oc=5
 
 ### Gesetz für Bürokratierückbau im Bereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie in weiteren Bereichen
 *BGBl Teil I und II - 29.12. 00:00*
@@ -236,34 +236,6 @@ https://news.google.com/rss/articles/CBMizAFBVV95cUxNY2NyWE1YY0pIZlNkbW1NMVUyeTI
 AfD - Seite 4121 - Aktuelles aus Recht, Gesetz und Justiz LTO.de
 
 https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EczFEbVdWOTd2bE9OamY3VFNtVHJydGRWVjh2TDF5RU5zMDI5ckh3MVo1QVdsMlpmZmYzYmQ2MnRpR3RJWVh0X3NfTHAwMFdSaUhFRmRubm4wMTVpYVp3SnQtUQ?oc=5
-
-### Waffengesetz: Nächste Verschärfung tritt in Kraft - oe24
-*GN tritt in Kraft - 28.12. 12:20*
-
-Waffengesetz: Nächste Verschärfung tritt in Kraft oe24
-
-https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUJyU3p4V092YVlYNTE1VnpYWXozWE93M3VoZk95cDN5anlLNUJXbUJabEpEeWR4RVl3dTNSZWRKTUR5WVZkU09lanM4a24tX2JFYm1CX1BfYUEtUzE2cXRPNE5fWlZ2NTY5UldnNjNRRDNxaldzam1qRWpCRzlzLXh3NXFEY1NpVkHSAY8BQVVfeXFMTk0wb3NiMEVHUEI3U1pMNng0enpZR0JiaXZqeC1MeDNFelVkSmRXakVtSmxmc0V3UmRTVnJrdkJqRXBNVS1yRXpkVkhDYUh6ZndNTXhfZmtHdGxFUDIxZ2ZlTG1UNTJ1RjMzNTRVYmxSS2JaNjVvbDFoSDc2c21aQ3NIWlg5R1prLWloWmtwenM?oc=5
-
-### Reform der Fluggastrechte: Was sich 2027 für Reisende ändert - CHIP
-*GN EU-Verordnung - 28.12. 08:25*
-
-Reform der Fluggastrechte: Was sich 2027 für Reisende ändert CHIP
-
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTDVXNDFBOFFvbXVYdXRqLWVuQTE4Sk5FNjI3djJFM3A4bnJpaGhZRVJTQnFsZzh6OXhXVVBkSEZDaUUtWXdJUzhMYm03MGs3WnVUWFpEVGRrNGhTanY4YzdaNzA5TjBEeTJMT3N4RmdSejBHOV9WNFV0MVRCRlhQd25aNG1HMWxjZy1EekdDVFdvTmM3cTFEQ1plQ0ZLSWFSM3lidWVBbkNqLWVjZkpTVHcwNmpwZ0NHbkl1cjZPa05Ea2ZveTJoNk84aWxnWVdQTm9qbU9XbWlsaUU?oc=5
-
-### Nvidia-Aktie: Trump verweigert die Unterschrift – das Chip-Gesetz kommt trotzdem - AktienCheck.de
-*GN tritt in Kraft - 28.12. 06:02*
-
-Nvidia-Aktie: Trump verweigert die Unterschrift – das Chip-Gesetz kommt trotzdem AktienCheck.de
-
-https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3g1MGNRQzI1cGdUMmJ1cFFUblVuRk9aM004SVhqSm5qNG52T0UzT1RjWmZadE5nRUlza3lOckotS091cVNfY1ZOMUJRbnM4MncxQTdzME40YmRJTTdMaW9yZlhxNC1NTDBZWVpHQUphNURvenUwNG4xenNhMnpjVGZZY19seG5RWHh6czl2VVo1N2ZIZ01URmpUdnpacktZWDZHRmwtV1l3NVp1?oc=5
-
-### CSU-Landesgruppenchef gegen neuen Reform-Zeitplan - Antenne Bayern
-*GN Novelle Reform - 28.12. 03:46*
-
-CSU-Landesgruppenchef gegen neuen Reform-Zeitplan Antenne Bayern
-
-https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGllS0hjSnJLLTlMX2FQeEoxNTJMZFBCRDlOa29ndjNPN2VXTFYzenJ3UG9QME1kVEU3bDVfUVB6VlZ1ajJYY0hpRHBEYlhGdGNqaDhVWmwxeUhaMEp0TVlrMktXNTVONkJFYlk4NXZiZGVTeWEtaTAxdXR2ampZczhCanRFaGExUzdFc1JWclZVQWM?oc=5
 
 ### Verordnung zur Neuordnung über die Berufsausbildung zum Fachangestellten für Medien und Information und zur Fachangestellten für Medien und Information
 *BGBl Teil I und II - 28.12. 00:00*
@@ -307,34 +279,6 @@ Typ: Gesetz | Initiant: Bundesministerium für Wirtschaft und Energie | Fundstel
 
 https://www.recht.bund.de/eli/bund/bgbl-1/2026/427
 
-### Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt 2027 in Kraft - Spiegel
-*GN tritt in Kraft - 27.12. 23:24*
-
-Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt 2027 in Kraft Spiegel
-
-https://news.google.com/rss/articles/CBMi7AFBVV95cUxPd3VQYm1VOWZFQnoybFFTTUhHZkhZdFdCMjA5d3BjaHZBbGRqdldkNXp2NWxPTzNFeTVBeS0xcXFXQnh5V2RmT2Z5NVdIWXdzOFZPeXpmNEU4b0xGM3M4cFBzVGVWZlNuOUZaNjhiTFdMV3A4RTdGN1Q1Z3BjNnE5NHNPSjBvUnNSbVpVMDlQcVFsQS05MW9sTVZUNjVkaHNzbFJUVHhqZTZXSjh2b3ZTdUVvVHdRWTFwbFlQQ3pYY0gwSHc4RjZCSnZLTEZha3Rld1JPSlZsSzY4OWg5Z3RfekVvYzdlQVVnWi1OWQ?oc=5
-
-### CDU-Bundestagsabgeordnete aus der Region uneins über Vorgehen im Bundestag - SWR
-*GN Bundestag Gesetz - 27.12. 23:00*
-
-CDU-Bundestagsabgeordnete aus der Region uneins über Vorgehen im Bundestag SWR
-
-https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVNnZlRRaDM1ZGZKa191V3pmVE1ERHN1LVkxVWJhWmprUG5lbk14Q2kxRW1NSkxEZ29GRlFOanhkUi1mWm42Q1l1Q2xnU2tTQ3RnaGNQMjFsWWRSYXZ3bEU4TkZCOTNvUmd3TzhjaG81QzdPdFVLVDNjUXRDRjE2RXFLaWphQXBZTGc?oc=5
-
-### Pflegereform tritt am 1. Januar 2027 in Kraft - AD HOC NEWS
-*GN Novelle Reform - 27.12. 23:00*
-
-Pflegereform tritt am 1. Januar 2027 in Kraft AD HOC NEWS
-
-https://news.google.com/rss/articles/CBMikgFBVV95cUxQd25uVkJrZ2R3cE9xT0tPdjM5SUlGa0tlbUdOa05kRzdLRXlmWHpzbzF4TXpnRFpnS0ZBY1RyVTJOZWF3dF8zdUpjajB1Z2NURU5EYUg4VE9UUnNrY1pGZ1NFNVZCTUtLSUl1bmhXZHBEbFhlcmFWZzczNjdjcjJCckpqcUctMWFQZjRoblFWLVVZdw?oc=5
-
-### Best of BFH: Die wichtigsten Entscheidungen aus 2026 - Seite 4 - LTO.de
-*GN Recht Fachpresse - 27.12. 15:02*
-
-Best of BFH: Die wichtigsten Entscheidungen aus 2026 - Seite 4 LTO.de
-
-https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ1ZVUl92UHJRTnRBZ2NaZGVjdXREcG5ZWC02cW9tLU01eGZrbWpZSnN4TnJsUWVuZlBneXpNcy1LX08zZ0dCcnBObC11M3VuSDlmTEtmSFJXeTFqMTdnQ1JZM19OVkJVZDNPSHR1WEptZ0pZd0dZMXQxQlpOTGI1Xy1jcTQ5MlJ2VHNrd1U4em9QbjVyNWV6SkFxb2dwNFhNWGZ5N1pRMWlUSjZBR1hBMlhMY2dPZDFIMFMycw?oc=5
-
 ### Umsetzung der EU-Entwaldungsverordnung
 *BReg Artikel - 30.12. 07:30*
 
@@ -342,8 +286,25 @@ Bis zu 90 Prozent der weltweiten Entwaldung gehen auf Rodungen für die Landwirt
 
 https://www.bundesregierung.de/breg-de/aktuelles/eu-entwaldungsverordnung-2449430
 
+### Weniger Bürokratie – mehr Energieeffizienz
+*BReg Artikel - 31.12. 13:45*
+
+Die Bundesregierung setzt die EU-Vorgaben für Energieeffizienz praxistauglich um. Mit einem neuen Gesetz sollen unnötige Auflagen und Berichtspflichten entfallen, wovon vor allem kleine und mittlere Unternehmen profitieren.
+
+https://www.bundesregierung.de/breg-de/aktuelles/energieeffizienz-weniger-buerokratie-2444838
+
 
 ## EU-Recht
+
+### OJ:L_202602813: Commission Implementing Decision (EU) 2026/2813 of 16 December 2026 on harmonised standards for machinery drafted in support of Regulation (EU) 2023/1230 of the European Parliament and of the Council
+*EUR-Lex Amtsblatt L - 30.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602813
+
+### OJ:L_202602814: Commission Regulation (EU) 2026/2814 of 16 December 2026 declaring certain categories of aid compatible with the internal market in application of Articles 107 and 108 of the Treaty on the Functioning of the European Union, amending Regulations (EU) 2022/2472, (EU) 2022/2473, and (EU) 2026/562
+*EUR-Lex Amtsblatt L - 30.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602814
 
 ### CELEX:32026D2852: Commission Implementing Decision (EU) 2026/2852 of 21 December 2026 amending Annex II to Implementing Decision (EU) 2025/2248 concerning certain emergency measures relating to infection with lumpy skin disease virus in Spain (notified under document C(2026) 9581)
 *EUR-Lex Amtsblatt L - 29.12. 23:00*
@@ -364,6 +325,13 @@ The corrigendum does not concern the English version.
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R1712R(01)
 
+### CELEX:32021R2079R(02)
+*EUR-Lex Amtsblatt L - 29.12. 23:00*
+
+The corrigendum does not concern the English version.
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32021R2079R(02)
+
 ### CELEX:32026D2856: Commission Implementing Decision (EU) 2026/2856 of 21 December 2026 amending Annex II to Implementing Decision (EU) 2025/1708 concerning certain emergency measures relating to infection with lumpy skin disease virus in France (notified under document C(2026) 9580)
 *EUR-Lex Amtsblatt L - 29.12. 23:00*
 
@@ -376,34 +344,27 @@ The corrigendum does not concern the English version.
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32017R2470R(01)
 
-### CELEX:32021R2079R(02)
-*EUR-Lex Amtsblatt L - 29.12. 23:00*
-
-The corrigendum does not concern the English version.
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32021R2079R(02)
-
-### CELEX:32026D2826: Commission Implementing Decision (EU) 2026/2826 of 16 December 2026 amending Implementing Decision (EU) 2016/2323 as regards updates to the European List of ship recycling facilities
-*EUR-Lex Amtsblatt L - 28.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2826
-
-### CELEX:32026D2866: Council Decision (EU) 2026/2866 of 15 December 2026 on the position to be taken on behalf of the European Union within the Joint Committee established by the Agreement between the European Union and the Republic of Moldova on the Carriage of Freight by Road, as regards the continuation of the Agreement
-*EUR-Lex Amtsblatt L - 28.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2866
-
-### CELEX:22026X02868: Notice concerning the provisional application of the Comprehensive Economic Partnership Agreement between the European Union and the Republic of Indonesia [2026/2868]
-*EUR-Lex Amtsblatt L - 28.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026X02868
-
 ### CELEX:32026L0799R(01)
 *EUR-Lex Amtsblatt L - 28.12. 23:00*
 
 The corrigendum does not concern the English version.
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L0799R(01)
+
+### CELEX:32026D2826: Commission Implementing Decision (EU) 2026/2826 of 16 December 2026 amending Implementing Decision (EU) 2016/2323 as regards updates to the European List of ship recycling facilities
+*EUR-Lex Amtsblatt L - 28.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2826
+
+### CELEX:22026X02868: Notice concerning the provisional application of the Comprehensive Economic Partnership Agreement between the European Union and the Republic of Indonesia [2026/2868]
+*EUR-Lex Amtsblatt L - 28.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026X02868
+
+### CELEX:32026D2866: Council Decision (EU) 2026/2866 of 15 December 2026 on the position to be taken on behalf of the European Union within the Joint Committee established by the Agreement between the European Union and the Republic of Moldova on the Carriage of Freight by Road, as regards the continuation of the Agreement
+*EUR-Lex Amtsblatt L - 28.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2866
 
 ### CELEX:32026R2810: Regulation (EU) 2026/2810 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications (Text with EEA relevance)
 *EUR-Lex Amtsblatt L - 28.12. 23:00*
@@ -415,15 +376,15 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2810
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2835
 
-### CELEX:22026A02831: Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius
-*EUR-Lex Amtsblatt L - 28.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026A02831
-
 ### CELEX:22026X02869: Notice concerning the provisional application of the Investment Protection Agreement between the European Union and the Republic of Indonesia [2026/2869]
 *EUR-Lex Amtsblatt L - 28.12. 23:00*
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026X02869
+
+### CELEX:22026A02831: Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius
+*EUR-Lex Amtsblatt L - 28.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026A02831
 
 ### CELEX:32026D2863: Council Decision (EU) 2026/2863 of 15 December 2026 on the position to be taken on behalf of the European Union within the Joint Committee established by the Agreement between the European Union and Ukraine on the carriage of freight by road concerning the continuation of the Agreement
 *EUR-Lex Amtsblatt L - 28.12. 23:00*
@@ -435,20 +396,10 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2863
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026A02832
 
-### CELEX:32026L2867: Directive (EU) 2026/2867 of the European Parliament and of the Council of 16 December 2026 amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU, 2014/68/EU and 2014/90/EU as regards digitalisation and common specifications (Text with EEA relevance)
-*EUR-Lex Amtsblatt L - 28.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2867
-
 ### CELEX:32026R2830: Regulation (EU) 2026/2830 of the European Parliament and of the Council of 16 December 2026 establishing a framework to strengthen the security of supply and the availability of critical medicinal products, as well as the availability and accessibility of medicinal products of common interest, and amending Regulation (EU) 2024/795 (Text with EEA relevance)
 *EUR-Lex Amtsblatt L - 28.12. 23:00*
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2830
-
-### CELEX:32026R2818: Regulation (EU) 2026/2818 of the European Parliament and of the Council of 16 December 2026 amending Regulation (EU) 2018/848 as regards certain production, labelling and certification rules and certain rules on trade with third countries (Text with EEA relevance)
-*EUR-Lex Amtsblatt L - 28.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2818
 
 ### CELEX:32026D2871: Council Decision (EU) 2026/2871 of 16 December 2026 on the position to be taken on behalf of the European Union within the Partnership Council established by the Trade and Cooperation Agreement between the European Union and the European Atomic Energy Community, of the one part, and the United Kingdom of Great Britain and Northern Ireland, of the other part, on the application of accounting segregation to batteries for electrified vehicles and battery cells, battery modules and battery packs, and their main components, and on origin documents
 *EUR-Lex Amtsblatt L - 28.12. 23:00*
@@ -460,15 +411,32 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2871
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2798
 
-### CELEX:32026R2655: Regulation (EU) 2026/2655 of the European Parliament and of the Council of 25 November 2026 amending Regulations (EC) No 1272/2008, (EC) No 1223/2009, (EU) 2019/1009 and (EU) 2024/2865 as regards simplification of certain requirements and procedures for chemical products (Text with EEA relevance)
+### CELEX:32026R2818: Regulation (EU) 2026/2818 of the European Parliament and of the Council of 16 December 2026 amending Regulation (EU) 2018/848 as regards certain production, labelling and certification rules and certain rules on trade with third countries (Text with EEA relevance)
 *EUR-Lex Amtsblatt L - 28.12. 23:00*
 
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2655
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2818
+
+### CELEX:32026L2867: Directive (EU) 2026/2867 of the European Parliament and of the Council of 16 December 2026 amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU, 2014/68/EU and 2014/90/EU as regards digitalisation and common specifications (Text with EEA relevance)
+*EUR-Lex Amtsblatt L - 28.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2867
 
 ### CELEX:32026R2865: Commission Implementing Regulation (EU) 2026/2865 of 21 December 2026 amending Implementing Regulation (EU) 2025/2621 as regards certain default values
 *EUR-Lex Amtsblatt L - 28.12. 23:00*
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2865
+
+### CELEX:32021R1134R(05): Rectificatif au règlement (UE) 2021/1134 du Parlement européen et du Conseil du 7 juillet 2021 modifiant les règlements (CE) n° 767/2008, (CE) n° 810/2009, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1860, (UE) 2018/1861, (UE) 2019/817 et (UE) 2019/1896 du Parlement européen et du Conseil et abrogeant les décisions 2004/512/CE et 2008/633/JAI du Conseil, aux fins de réformer le système d’information sur les visas (JO L 248 du 13.7.2021)
+*EUR-Lex Amtsblatt L - 28.12. 23:00*
+
+The corrigendum does not concern the English version.
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32021R1134R(05)
+
+### CELEX:32026R2655: Regulation (EU) 2026/2655 of the European Parliament and of the Council of 25 November 2026 amending Regulations (EC) No 1272/2008, (EC) No 1223/2009, (EU) 2019/1009 and (EU) 2024/2865 as regards simplification of certain requirements and procedures for chemical products (Text with EEA relevance)
+*EUR-Lex Amtsblatt L - 28.12. 23:00*
+
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2655
 
 ### CELEX:32026R2773: Regulation (EU) 2026/2773 of the European Parliament and of the Council of 16 December 2026 on the European Chemicals Agency and amending Regulations (EC) No 1907/2006, (EU) No 528/2012, (EU) No 649/2012 and (EU) 2019/1021 (Text with EEA relevance)
 *EUR-Lex Amtsblatt L - 28.12. 23:00*
@@ -480,12 +448,10 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2773
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2799
 
-### CELEX:32021R1134R(05): Rectificatif au règlement (UE) 2021/1134 du Parlement européen et du Conseil du 7 juillet 2021 modifiant les règlements (CE) n° 767/2008, (CE) n° 810/2009, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1860, (UE) 2018/1861, (UE) 2019/817 et (UE) 2019/1896 du Parlement européen et du Conseil et abrogeant les décisions 2004/512/CE et 2008/633/JAI du Conseil, aux fins de réformer le système d’information sur les visas (JO L 248 du 13.7.2021)
-*EUR-Lex Amtsblatt L - 28.12. 23:00*
+### CELEX:32026D2834: Council Implementing Decision (EU) 2026/2834 of 15 December 2026 authorising Member States facing a significant migratory situation to derogate from Implementing Decision (EU) 2026/2833 as regards their solidarity contributions to the Annual Solidarity Pool for 2027
+*EUR-Lex Amtsblatt L - 27.12. 23:00*
 
-The corrigendum does not concern the English version.
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32021R1134R(05)
+https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2834
 
 ### CELEX:32026D0803R(02)
 *EUR-Lex Amtsblatt L - 27.12. 23:00*
@@ -493,25 +459,6 @@ https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32021R1134R(05)
 The corrigendum does not concern the English version.
 
 https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D0803R(02)
-
-### CELEX:32026D2834: Council Implementing Decision (EU) 2026/2834 of 15 December 2026 authorising Member States facing a significant migratory situation to derogate from Implementing Decision (EU) 2026/2833 as regards their solidarity contributions to the Annual Solidarity Pool for 2027
-*EUR-Lex Amtsblatt L - 27.12. 23:00*
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2834
-
-### CELEX:32026R1818R(01)
-*EUR-Lex Amtsblatt L - 27.12. 23:00*
-
-The corrigendum does not concern the English version.
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R1818R(01)
-
-### CELEX:32014R0910R(14)
-*EUR-Lex Amtsblatt L - 27.12. 23:00*
-
-The corrigendum does not concern the English version.
-
-https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32014R0910R(14)
 
 ### Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union
 *EU-Kommission - 29.12. 23:00*
@@ -541,12 +488,12 @@ European Commission Factsheet Brussels, 30 Dec 2026 Factsheet on the 20th annive
 
 https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923
 
-### Statement by President von der Leyen on Cuba
+### Erklärung von Präsidentin von der Leyen zu Kuba
 *EU-Kommission - 28.12. 15:10*
 
-European Commission Statement Brussels, 28 Dec 2026 We are actively monitoring the situation in Cuba after the US military strikes. We call for maximum restraint, rapid de-escalation and respect for international...
+European Commission Erklärung Brussels, 30 Dec 2026 Wir überwachen die Lage in Kuba nach den US-amerikanischen Militärschlägen aktiv. Wir rufen zu größtmöglicher Zurückhaltung, zu schneller Deeskalation und zur E...
 
-https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928
+https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2928
 
 ### Kommission zahlt mehr als 33 Mrd. EUR an Abschlusszahlungen an Italien, Rumänien und die Slowakei aus und schließt damit ein wegweisendes Kapitel der Erholung und des Wandels in Europa ab
 *EU-Kommission - 27.12. 23:00*
@@ -557,6 +504,76 @@ https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2892
 
 
 ## Steuern und Abgaben
+
+### Wichtige Änderungen für Millionen Rentner: Das ändert sich 2027 bei der Rente - T-Online
+*GN Novelle Reform - 31.12. 12:56*
+
+Wichtige Änderungen für Millionen Rentner: Das ändert sich 2027 bei der Rente T-Online
+
+https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcWNSSWFEUWVZZ1V4MTRwMTFLcF9EZ2pjakRMcHhRdk1ZcWZwd1Z4LVJVRGtmSXRGUE9ETk8yQl9zX2h0MlEwV1pZT0hYcnhzQXZSdUlzSmJhaFBkRGhrTWZSUEhMdDduYmVuQkI0V2ZBeVJBTmc4a2ZQR3JvN3pyZDVHaGlNNkRlanZsaXJMSmRwY2JrQW8tRmZhcXNWMm0xZzZXaGFmT0RuZXF4TjkyeTkwNnJmTWlSWFVnRFVyQzRtOGRDQktuMHR0VUNMdHFnMkdzbVdzSG4tSlVNb0o3OEcwYUU4c2phTDZyc0J4b3VFN1pzd1Bxd01n?oc=5
+
+### Mindestlohn, Ausweis, Hundesteuer: Was Hamburger 2027 wissen müssen - harburg-aktuell.de
+*GN Steuer und Arbeit - 31.12. 11:15*
+
+Mindestlohn, Ausweis, Hundesteuer: Was Hamburger 2027 wissen müssen harburg-aktuell.de
+
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcU9LQzNjZWMxbkR4ZmRIblkyWi0yaTNJVlRrZFplcGdnRWRLc2t1V3dyc0JkUU5mYm84djhnY0VfbEhnT3Q1dm5GSmxoY0NkYk5GV3RnWkFwTjcxV3NKaTN4X1NNeTN1VDkxZVhUSUFaQ0xTeTJmNGtTTG9oRnd5ai1McGdtLTlxR2lLMElhT01nbkRTR1dYTzdaYzdra3RSN1otTEtzMTdQdkk?oc=5
+
+### Steuerreform verschleppt: Die Bundesregierung beschert uns den Januar-Blues - Spiegel
+*GN Novelle Reform - 31.12. 08:23*
+
+Steuerreform verschleppt: Die Bundesregierung beschert uns den Januar-Blues Spiegel
+
+https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSWlmOWFiSXRGQTg1S3ZxUnhuVU1ELVVYY3RKSHp1a3dNajc4enNpUjNqY0RoVldUVmNYdGwzeS0xUF9TMjA4TlkyUnN3U0FEaGl1NUFkOWU0aEtieEdMRGFzOEJMVzlGb2phZ1RyODIxc2VTcDlUU1h3Qjk5MDRWS1FUdWNRUVJPOWEwSjdZbGZ6QUNaNUtsWXBxYll5Rm5oSmcwMTNndXJ5T3BmN2FXb0ZVSUNyckFmTnk3YjNzQ0w5UUJvLUY3eUpHMGhyU2VzM2lyMTgxLU5Sd25QRnIwOVlfQ3lIYk04MDI4?oc=5
+
+### Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert - Zeitungsverlag Waiblingen
+*GN Steuer und Arbeit - 31.12. 03:06*
+
+Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert Zeitungsverlag Waiblingen
+
+https://news.google.com/rss/articles/CBMivwFBVV95cUxOUWJKN1lCNmhicE9HOTJMVWo5LW1BRVhyZ3VMTVdraXJseDRXSWdGRGZiaTJaLVVQeXhBdkxDVTlUbUliWXVreGZyZmpwWU40MU4tZlhaWGRnYXozSnJpTi1LZXFSbzBUTWJoekZoUUFJRW02NThlZENqV3dhSmRFanRqWnBScEhra21uZEJnN3JydTZmU0JueDB5Vm81UmNEQnlLRnRTVHJhWGE3TVdYaHhWTm1NeHFrcWQxR2VORQ?oc=5
+
+### Jahreswechsel: Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert - Augsburger Allgemeine
+*GN Bundestag Gesetz - 31.12. 03:00*
+
+Jahreswechsel: Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert Augsburger Allgemeine
+
+https://news.google.com/rss/articles/CBMixAFBVV95cUxNSVlZa2VqRDgxS2tvYkptTURWMDNEQ0hYYWN0M2FpWURYdXc5S3J0OUFLTDRWWTJ5N1Z5c1dZSmtkYW5BcXdkN2E5TzE0YTFvdEYtdDNYZnVueEVCMDdaQTFENnhhZUhHd29GNWRIUmhpa2QyeGRUR2IxbHFyUlR4cnl4clRqa0EwRUlWZzN1WmJpamlIRy1UZlJJc01YRmhkMm44TWx4ekxNQ3ZiTDhFS2M2WkpSNE53ZzRvendmN0lWMFFV?oc=5
+
+### Kamerun führt für 2027 eine Abgabe von 5 CFA-Francs auf Bierflaschen und -dosen ein - Vinetur
+*GN Steuer und Arbeit - 30.12. 21:01*
+
+Kamerun führt für 2027 eine Abgabe von 5 CFA-Francs auf Bierflaschen und -dosen ein Vinetur
+
+https://news.google.com/rss/articles/CBMitAFBVV95cUxNekJpcnp6ZDEwdUdVM2ZJZnRvZzlDb09NTGpOWFJROEpZSWU2R3pnalBXbU81V0cyX2FBY3FTdWpEOHNFQ0RYMDJzakFBVW9tVk9jNGcwT01CVUZ0UHpiVXcwTkxaOXd2M3VjYjNDbUNnTURZLUZCczc4LTIzUU1wQ3lIQUVPQkpFX0ZpQVhUOF9RLTZtVk8yWV9PY2RHVkp6SXI0TFlLRnlFSmtiSXBybl9GUnDSAboBQVVfeXFMTkFaTWRmQ01wZENoWDJpcWlaQWdSSnVqRllSallnVGphdkFMRWhxTl9vN2xXS1luNXExY01iYWd5UTB3Y3Jpc1Nsa0phSnhZVXQwdlVXaDJTM2JvZDBneURxNEdOTHNNOGhnbklhQm1XMWNWTzFJTTQybHdGQjAxY3JMWTFNMXEtVW51TFRPbENaT0wtMHRzcTREY1R6eGxGR0FwOE5lcnRFUmtpZzNfVnhpWFJjdTNYWi1n?oc=5
+
+### Null Euro Steuern, trotzdem Steuererklärung! Diese Rentner trifft es 2027 - Berliner Kurier
+*GN Steuer und Arbeit - 30.12. 18:55*
+
+Null Euro Steuern, trotzdem Steuererklärung! Diese Rentner trifft es 2027 Berliner Kurier
+
+https://news.google.com/rss/articles/CBMinAFBVV95cUxORGlRa2xWdVJZd19DbG5JNWh3dDk2Q1dDVTNRRWgzLS1rUUpaYlFoYmg4MlhoUm5iaXY0cmltN3ZoNEdudDRJQTZYZzRteFdzaEdfV0xiemNldlhtd0ZaY00tR19Vd0ZTUk50TGJpZHV0NmtlVXlVbThjTVhIbnJiUlM1T2cyM21rTllZR1dPRVBGWndhdFRnVW5LYWI?oc=5
+
+### Volk/Beukelmann, Münchener Anwaltshandbuch Verteidigung in Wirtschafts- und Steuerstrafsachen - Beck-Online
+*GN Recht Fachpresse - 30.12. 13:41*
+
+Volk/Beukelmann, Münchener Anwaltshandbuch Verteidigung in Wirtschafts- und Steuerstrafsachen Beck-Online
+
+https://news.google.com/rss/articles/CBMiggJBVV95cUxOZzM5U0NEMHdaenFEdW1tVWJWaFZsTnZWX3YxMkM2c21lb2xJQUpnRFhKZl8zZ2g3Sk54cDNnWTRuMGYySUlpblNqTHdPV3k3eXBSS1RHVWZfUFJqSmFXdDJ4WmJBd2Vsb1hFNG54a2M1QVdTOEZ3WXBiQ05tMFFtNk1KSlA1MmV3WHlIOXpERnRlVmg4XzA1cUJycjlvMzRXenZaNkwxZ0RuM1V6UmJCTjNoS09tNmphT2YtbmZGU0pPNHc5b2pybTNQajVIclJBOVVXMVNhdnhVVzJHblVUVzNnSmxIY09xT2pNSXk3dnpWNDdXelhnLXdqalN6TUhMOHc?oc=5
+
+### Gesundheitliche Probleme am Steuer: Auto prallt in Schönheide gegen Hauswand - BLICK.de
+*GN Steuer und Arbeit - 30.12. 13:18*
+
+Gesundheitliche Probleme am Steuer: Auto prallt in Schönheide gegen Hauswand BLICK.de
+
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdUxYWWd1Q1UyUlJZaEZfdmd4bFRmcXZCb1hNeU8wRjY3V3o0ZlJDazlNYkFaOG5YUUxkSWdsd0dtSnlKUlBKajVYV1ZnUzd6WjhocV9DVkh4aThpSW44Q21EMzNDYkU0a3VRZWRXVGpYbDhQTnEwWEJOWGdEakpGc25FcnkwMjZjYUhBWG5CYmdfN194WEtHQW9qM1NLSko4bmlBTGF6YkRNUnlMSDJTNUtLZXFjejFPOG8tbTh5U2ZYUQ?oc=5
+
+### Steueränderungen 2027: Was für Brandenburgs Bürger und Unternehmen laut Finanzministerium neu gilt - Bernau LIVE
+*GN Steuer und Arbeit - 30.12. 13:00*
+
+Steueränderungen 2027: Was für Brandenburgs Bürger und Unternehmen laut Finanzministerium neu gilt Bernau LIVE
+
+https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXdSeUJOSy1NWVZVdzlBckRTOEZnR1VpSmd6UlRwR1VvcEx5UmJkMkRVanpLYl9jcElKbV9zV285Y3ZCQkNBaUxWSXN0cnRzWTFiVWZSZ2hiNVl0NHYyZzFSTWEtYW42MVNGbm1LUHNoVl81a0ZFM1p6UEpCMHp0NEVVNHZKOWNVRy1GSDF4YnF3eFRqRWkxOVVwNlhrUFB0eWRYU0laYzBhLTdLUTF2UmF1dWpNUDhYN0pwTk5sZlY0UHlyaXN2RDVnMEloaWgwR1E?oc=5
 
 ### Mehr Rente, höherer Mindestlohn, bessere Altersvorsorge: Was bei Arbeit und Soziales 2027 neu ist - MDR.de
 *GN Steuer und Arbeit - 30.12. 10:30*
@@ -600,13 +617,6 @@ Nächste Steuererklärung: Diese Neuerungen bringen Ihnen mehr Erstattung T-Onli
 
 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS3JkVEdCOHlhX1J5U2JSNjNvcWFjaHhmQU4wV1FGRkdfVFY0STRKZFc4OTI2RWZXd1k1MTVHQ0VSOGphMFBlblJTRkdxb0k0Zm5yR3FaRUtVZEpUZUE4UXhRRUFTMV9KSmc4azdRWm1SWGs2UllDRmRhYllqeXlvbnZJOWtvWGhRdmpvckl0V0x3cFZUN2tMMG8wakx3NGt0dVpjVDZaUU9nTmd3M2ZPc3pvVklGWUIwVjh0T2hwdEhvQVNKc0NfV0M1bVNfdHd1c2kwUlEwSzBhbFZlNWU1ZTgxdmtPSUstdzJJ?oc=5
 
-### Geld und Einkommen 2027: Diese Änderungen kommen bei Gehalt, Steuern und Rente auf Sie zu - Frankfurter Rundschau
-*GN Bundestag Gesetz - 30.12. 04:04*
-
-Geld und Einkommen 2027: Diese Änderungen kommen bei Gehalt, Steuern und Rente auf Sie zu Frankfurter Rundschau
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxPV1QydThYTjdOUXIya0ZvUjFqNWpsUlltSDdKZjdXLTlnbUZLSFVLQjJjZF9YVlgzejFwbnhLZW55QmJVV1RUZTlrUzFDUkVlX2VYaUszVXN2REZMb0dJUDF0ZUxIcDczRmpWblhDQWJoVUhWcmd5SktyMG5wSU1sbWJNaHNIOU5MMGVUZW5BRmtkVlZkYTdFTHdfblF1YzRBNWJJZXIyTQ?oc=5
-
 ### Bekanntmachung zu dem Übereinkommen über die gegenseitige Amtshilfe in Steuersachen in seiner geänderten Fassung
 *BGBl Teil I und II - 30.12. 00:00*
 
@@ -649,40 +659,12 @@ Rente 2027 im Überblick: Mehr Geld im Sommer, höhere Altersgrenzen und Neuerun
 
 https://news.google.com/rss/articles/CBMirAFBVV95cUxQQzhmRS1td1R5dThBUnNuQnF5Qm8wMUNFMU9zYzRmMVhnWjZaNWs3eldFdnpPSVljUUFyOUdRZU5vcTF5bFpxejhGVUVsTkZBTUtXeGYwRV90Q2N6RVFHRWxGRnRmSy1Rb0szcEdWejhhcFdVNFJLcFZMeEt4N2hQRE1XTXlQWS1WejFBbnZzUGpqYVZCekNVd01QWnJwOVZ1UGdkTjJ6M2U5Mjdr?oc=5
 
-### Miersch will Steuerentlastungen rückwirkend ab Januar - Berlin Story
-*GN Steuer und Arbeit - 29.12. 00:06*
+### News, Politik: Miersch will Steuerentlastungen rückwirkend ab Januar - tixio - Nachrichten
+*GN Steuer und Arbeit - 29.12. 02:00*
 
-Miersch will Steuerentlastungen rückwirkend ab Januar Berlin Story
+News, Politik: Miersch will Steuerentlastungen rückwirkend ab Januar tixio - Nachrichten
 
-https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzJTTE5nQUFvb2xxbGgyMFhyRXcyaXB6YkdaZlRpeERUZlg2TEtUUUY1Y3RwRTNWNU5kRmFRSFRad0ZuXzl1eXdZMjZ0QlNiZkF5OUJSdjNZeS10ZUpsM2tpdUUxdlpobXgxYU5zT1FwMEozWkdZbklQYndiWnBuS3BUbUs3OFBIU2dDeThLYVo?oc=5
-
-### Krypto-Steuer 2027: Was ab Januar für die Haltefrist gilt - Gründerfreunde
-*GN Steuer und Arbeit - 28.12. 15:00*
-
-Krypto-Steuer 2027: Was ab Januar für die Haltefrist gilt Gründerfreunde
-
-https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BOWItUEhZUG80czM1LXV4QXBCTHBzVkhNMWlRM2d0MzI2YnQtbmE2bTdyTVJTNlBiMVVMRjdYaTI4b2pTbTBwa2pTZ0N3Vm9tV2xVU2QyZTV5aXlDWmo3Z202SW53RjdY?oc=5
-
-### Steueränderungen 2027 für Unternehmer. Ömer Kaya erklärt, was ab Januar gilt - Anwalt.de
-*GN Steuer und Arbeit - 28.12. 12:19*
-
-Steueränderungen 2027 für Unternehmer. Ömer Kaya erklärt, was ab Januar gilt Anwalt.de
-
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOUR4c25vQk5wU29xVENWT1NrRzdsWlcya1VlUXgwc0RaMTEwTTMwNU9iYWszSTNBWE05a3FEal9ZSHVtU2ViQzB2UnBycGVfT3RmOVo0TFpRNVN6VVlRVzFmLTVvTGdzMWw0UHI1ckpNMFB2eVl3OVNDY1QzUjVVMlM4MHVQUkg5blhULTUzWUlCTTMxYXVqTzFYUVpHNm85OHppNWJXcDVySi12b1dMNVBpNVEwcHdjaWdvVWMxOW9udw?oc=5
-
-### Sozialleistungen, Steuern, Verkehr, Umwelt, Gesundheit: Was sich 2027 alles ändert - MDR.de
-*GN Steuer und Arbeit - 28.12. 10:45*
-
-Sozialleistungen, Steuern, Verkehr, Umwelt, Gesundheit: Was sich 2027 alles ändert MDR.de
-
-https://news.google.com/rss/articles/CBMidkFVX3lxTE9fTTdlUHU4c3lHWEN6TXZIXzYtb3RPbGJCazdpX2J5VDd1cWdFaHpjX1NvcnZjOFk5TmhxTi1CNkpMOXdRYmNsMjFrbGFiN2ZPclFvRGNUM1VjbDZkRjZCNlF6NmpUNFNzRU8wbzFnWUtSTmg4TEE?oc=5
-
-### Frühstartrente bis Mindestlohn: Was sich 2027 ändert - vorwärts.de
-*GN Bundestag Gesetz - 28.12. 10:09*
-
-Frühstartrente bis Mindestlohn: Was sich 2027 ändert vorwärts.de
-
-https://news.google.com/rss/articles/CBMijgFBVV95cUxQSTVvdTNHZE1WSjQyUDRhcHhQVGNHTHA2ZXM3ckh5NS1BdV9qWkswN1pjWklHbGMzVl9YOWt6eTBaZ3V4bmxLLUZRUGM2Y2ZsenJ1UnpkZnJKb0p2RmZBQVpQdlBRVDBBZmhGVk9hb2FqSG10bGYzZFdOVTZ4VEJPYl9hdDRDUUxJOTU4SnBR?oc=5
+https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0JTbnJaNmlrQ0QyblpTeVRES2VwNXZidXBFMHZWVXhjVVM3T1ZTTUUyYm5xM1dWaDVMR0gzY2cyRUNSMnA0R2hmQXdvQ3V0MGl1RmF5dUFXXy1rS3pTeHNkbFhQVExlY0s1WVJQeGRXSmc4NEpiZ28yUXRnd1dhRjhVVS1VRkFmb2JsbDhreUJKZw?oc=5
 
 ### Rente mit 67 war einmal: Ab Jahrgang 1968 soll das Rentenalter steigen, Jahrgang 1975 verliert 2,4 Prozent - Merkur.de
 *GN Bundesgesetzblatt - 28.12. 10:07*
@@ -691,68 +673,12 @@ Rente mit 67 war einmal: Ab Jahrgang 1968 soll das Rentenalter steigen, Jahrgang
 
 https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNWthaEwxUWF1aFVEZ0FMYVY0enJGeWl1RWFpaTMxejJULUJXeVIySElqemZjYS05TmFuZ292dlhkWHlDak16T0YtTzE1d0pWcU9fMFNTdTdHQVRYNlNLR3kyY3VIS1Ryd0pDOVY0MzlHeFVYTlFrNEZ3V3dPV00yclQzNFdBTGNKRXlBTTJHZUphRmtWc3d6V1h2VVlvd2N1RHpCazZ5WHU4akZzeU0xZHg1TWdfeUs1dWpRNGd2cEFuUXQxamYyT1M1WHk2ZDJyTTEwQVdxMG41cUl6TzZTVEltRQ?oc=5
 
-### Deutschland: gebrochene Versprechen statt Steuerentlastung - NZZ
-*GN Novelle Reform - 28.12. 09:58*
+### Was ist neu im Januar 2027?
+*BReg Artikel - 31.12. 10:06*
 
-Deutschland: gebrochene Versprechen statt Steuerentlastung NZZ
+Mehr Mindestlohn, weniger Stromkosten und neue digitale Angebote: Viele Neuerungen betreffen den Alltag der Menschen. Weitere Schwerpunkte sind Investitionen, eine gute Altersvorsorge, eine stabile Kranken- und Pflegeversicherung sowie die Stärkung der inneren Sicherheit.
 
-https://news.google.com/rss/articles/CBMingJBVV95cUxNVW83anV6MEdpeG13YUFWRklaLTZPT0o4eGpLX3p5REIweHVfSW1vNjFCTmQxX1Jfc1U3aUVlV3V1d0FzNzJqMkhLZFo5MXpBdm5SU1doSEVwZDA5ZTVvbzNDM3NzZXhidWNuakFFNjZwQ1JhbGxpMHFaS2pUYV9XYzZWRmRvV19FbzVXemVHR0JjTVpleEZEczVmeHMxT0M5bGp1XzZUNUlORFQ0NERhdVctemVGRTJ6Y1pMQkpfbjVPaWdoMUpMdzV3UG5yNlBHdkI1Qm56V2t1OHZmbXY1M2ZFU3l4NmlLUVpsYkVDa2U4djBHNC1GbmI3Q25oVzZrYzlsTjhtNGQxZFNQOGtpWEM1QVEtLV9EZWJldVhR?oc=5
-
-### Kommissionschef warnt vor »Versagen« bei Rentenreform - Spiegel
-*GN Novelle Reform - 28.12. 07:01*
-
-Kommissionschef warnt vor »Versagen« bei Rentenreform Spiegel
-
-https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXByTU5iSEd4aGZHdGJrV0gwdXNTbUFlLW9hQnVEZXpqeFJXR0xuY2x0UE8zS0haQktmTk5nRWtKbkNpRG02VUlnMGhwTnNRdmt4dk5tODExM2FhZmtLWjBJemRJdEdrVV9MRlk0ZXpKWWxUTzJMTl9zVW1Majh0VTRQdnpaelRqQ1AzdHZsN3Z6aWJQd2x6dEtwYkgxOHp1NWw5M0lzV0wwVENkRVY3Ml9DcHBWQUJQa1hYV2ZsNlFudnBnQkE?oc=5
-
-### Wie muss die Rentenreform umgesetzt werden, um zukünftige Generationen zu entlasten und abzusichern? - SWR
-*GN Novelle Reform - 27.12. 23:00*
-
-Wie muss die Rentenreform umgesetzt werden, um zukünftige Generationen zu entlasten und abzusichern? SWR
-
-https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVJpUTRoRXo4SWNYV0JaRGMxbVVwM3pLSzZRRDNhYXBJWS1DOHFkVjNxbUdXd3pLYld5RjVQRjRSaUw1S3ZEaXdWenloLWQ5Qm9RbUdkcGJtd3lDanM1UE5xSXk1TnJMeExDejl0bTFCdDN2M2kzcTZ0SGFZeHY1ajY4aWt1UWc5ZU8zZ2pKdjJHaXBEM0dlOHZQM0JOTW1yRy1BcDZQNmQ?oc=5
-
-### Schon ab 1203 Euro Rente: Diese Pflicht kommt 2027 auf Neurentner zu - Berliner Zeitung
-*GN Steuer und Arbeit - 27.12. 19:18*
-
-Schon ab 1203 Euro Rente: Diese Pflicht kommt 2027 auf Neurentner zu Berliner Zeitung
-
-https://news.google.com/rss/articles/CBMitwFBVV95cUxPOFczaGVPbVdsWE9DS3ZyUlZPaGE2NVFiRDlwRTg5TEJRQkF3Q3RKRW5uS1NxbTZaWkJLMU0yVVktUklvNnc2VUFBZmdGeTlyWW04aVpfeThEU1B6N0VKbDZtY04ycGJfWTNjVWs4Yk16YkQ3bVRCWE45aU9BbURIMVVsQmItS0pVcE55SFBtNEpfaEp5SnQ4dk14c09ZMU1sTFZhYlBKZnMwM2VzNTNSTzI4YlpsbHM?oc=5
-
-### Steuerreform verspätet: Januarlohn vorerst ohne Entlastung – 46 Millionen Abrechnungen neu - myheimat.de
-*GN Steuer und Arbeit - 27.12. 19:02*
-
-Steuerreform verspätet: Januarlohn vorerst ohne Entlastung – 46 Millionen Abrechnungen neu myheimat.de
-
-https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcldXSnVFcVNLOVRaeEMzdEkycnQteHFuLXdoYTlVdjhxMzZtTFVPQko4dDJXMjRoU2VsZWgzX2swZGZMRUZGOGJsY3Z3bmxXc08xS3d2WC1hRkZSaXFzTFluTElnRE9wQ3dpMFIxUVpnYTdrVFFEMW1CMG1TQ0tSMV9FTW9NUGN0OVM0M1BFTjBBNGtMLTBGRmlEVmJ0czhFdlBnMk5KTlpSZWRaMThrd3RpMmYtRldFV1p6NVFSc1d4RzZfMnNqN1EwZE9CMXFIQ2c?oc=5
-
-### Bis zu dieser Rentenhöhe bleiben Rentner ab Januar 2027 steuerfrei - Berliner Kurier
-*GN Steuer und Arbeit - 27.12. 17:44*
-
-Bis zu dieser Rentenhöhe bleiben Rentner ab Januar 2027 steuerfrei Berliner Kurier
-
-https://news.google.com/rss/articles/CBMiggFBVV95cUxOdHVsLWlGemw2bFJpbDQ4VjhVWGp6c1RlWWhNdWlfU1pyVml2djRMaWhtbEtuUlVyaDhMQkpvUGtfVkFoOFpCTThWR0U5cDZsb2lyZnhoa1RyZzR4emlwVkVpSFhpWi1xUjNyOXZCREhfVjBkdHR3VlA1Q0pTRWFyNjhB?oc=5
-
-### Steuer-Wirrwarr: 46 Millionen Lohnabrechnungen müssen neu gemacht werden - BILD
-*GN Steuer und Arbeit - 27.12. 16:14*
-
-Steuer-Wirrwarr: 46 Millionen Lohnabrechnungen müssen neu gemacht werden BILD
-
-https://news.google.com/rss/articles/CBMizAFBVV95cUxQeGR1LUVQMWtfc18wWXhWcjMxM3c2V0dsTWlYZjBOTy1CSm5DaFQyNG9LYlc4UEFtX0xCZ1o3c1pBbWo5TFRKTHhCMGZKY1lOdnE0N0pWNENBb09vYXE1SGd3RzhWSkhLVERFVWtiQzgzOU55akhJX3JTb3hoSXlETEYtZnlyZW1kOTNVbnp4OTI1R21icE5VelJaRjJuZmVDTGZOWXNOM0ltRE54bE9qeW9oaEJRUWQ0RGlwVHdadDc5U2RFSXlOX2FNNnM?oc=5
-
-### Warum müssen 46 Millionen Lohnabrechnungen neu erstellt werden? Die Steuerentlastung kommt später - Nacionale
-*GN Steuer und Arbeit - 27.12. 14:44*
-
-Warum müssen 46 Millionen Lohnabrechnungen neu erstellt werden? Die Steuerentlastung kommt später Nacionale
-
-https://news.google.com/rss/articles/CBMiowFBVV95cUxOemgxSS1TdGRVbzBEdWpCNktRNzhOSG14RlY5cjM4ODBZdURSS1NuOHJPMXlyaVhoaHVZWWUyX0Q2cjlKZVpOb016SU1LZDh0dkhjVW9sRWVZQUtYYWRzSTlHM19KY3FIQ2tnc1VncU55V2J4ekdIVTFlQklSaG5CMGRTdTctZmljSXExVEp4QnVPY2Y0NnlzNVVaOUM2a3JuNlJz?oc=5
-
-### Wohngeld ab Januar: Mindestbetrag steigt von 10 auf 15 Euro im Monat - AD HOC NEWS
-*GN Bundesgesetzblatt - 26.12. 16:01*
-
-Wohngeld ab Januar: Mindestbetrag steigt von 10 auf 15 Euro im Monat AD HOC NEWS
-
-https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkhmRWtHTVROeTV2VlltTTJ1UjRCZUNqakpYd3NyWjFfZ0VfWmtYUXBYVHpsX2JOMU1HMTRwTnlQSGptTTJKREZ2TjBWUGdZU3RGYzAtUC1lZ0RUbC0zMVo3Y3JLZHpLSEJjcnUxeW9rcm5KTjZUREdwdW9XY04wTjZ1aFZYaERpLVdtQmUxSVVVU3poU2dPaXFHbzR4bEhoWWdpRnFqWGRjblB6WndpWlF1STc?oc=5
+https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604
 
 ### Private Altersvorsorge wird attraktiver
 *BReg Artikel - 30.12. 11:20*
@@ -761,12 +687,36 @@ Die private Altersvorsorge wird grundlegend reformiert. Sie bietet höhere Flexi
 
 https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072
 
-### Was ist neu im Januar 2027?
-*BReg Artikel - 28.12. 10:06*
 
-Mehr Mindestlohn, weniger Stromkosten und neue digitale Angebote: Viele Neuerungen betreffen den Alltag der Menschen. Weitere Schwerpunkte sind Investitionen, eine gute Altersvorsorge, eine stabile Kranken- und Pflegeversicherung sowie die Stärkung der inneren Sicherheit.
+## Foerderung
 
-https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604
+### Förderung neuer Solaranlagen: EU-Genehmigung lässt auf sich warten - Epoch Times (Deutsch)
+*GN Bundesgesetzblatt - 31.12. 06:14*
+
+Förderung neuer Solaranlagen: EU-Genehmigung lässt auf sich warten Epoch Times (Deutsch)
+
+https://news.google.com/rss/articles/CBMimAJBVV95cUxPZ1dFM2tXdXpxOWluWlZJR2VOZ2M5akwyY1JyZEhHUTBBcElvZnlhMlZzWkpyRmpsSVRscjZYeUJrbXB6WVhXMUFYWFlxaDluMVA0TkVSOTcyaTc5bThfVElsZzJnbHRSU0xVZUIyTUhENGJOZkhWZTdPVk1xVjJQM3dudDYtWl92MWo1czNhOHV0LXR5TlZfQkk1eUI2TEF1ZHp5M2tTUXhIY0J6Unc5WENhY1ZmajJZWnRDX2F4QXBkU1NIM1Q1VC1jT1N0ZnFzR3RqT0hjLWY5RDBxaDd5Z2RYN2w1ZVFJczRQLWpfMVFoTy1DWW4yU2oxOWNPRXJaSU51dHZmSWhzVGhHcXZFMmlhYnl3dnVJ?oc=5
+
+### Solaranlagen: EU-Genehmigung fehlt noch, Förderlücke droht - Caschys Blog
+*GN Bundesgesetzblatt - 30.12. 14:30*
+
+Solaranlagen: EU-Genehmigung fehlt noch, Förderlücke droht Caschys Blog
+
+https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ3V3bzE4S281U3hVdFQzbEprMmRxUzIyVUs0cXg0TnFsbWExcm5lbmIwelFsbzVtTk9YT2hScXUwSjNZaUh4dHVEY29zY3dzNDU5YTg4aUtuTDBnZXFjRHU1bzJhS1BLYTdpS0poNlNPSms3NG5lNkE1OHJtRlVEekxoZ09xSWtLU2JJeHJkWnNKZw?oc=5
+
+### Fördermittel für Stahl-Transformationsprogramm
+*BT heute im bundestag - 30.12. 14:08*
+
+Wirtschaft und Energie/Antwort Auf das Transformationsprogramm der Salzgitter AG zur CO2-reduzierten Stahlproduktion geht die Bundesregierung in ihrer Antwort auf eine Kleine Anfrage der AfD-Fraktion ein.
+
+https://www.bundestag.de/presse/hib/kurzmeldungen-1247562
+
+### Solaranlagen: Noch keine EU-Genehmigung für Förderung ab 2027 - Spiegel
+*GN Bundesgesetzblatt - 30.12. 14:03*
+
+Solaranlagen: Noch keine EU-Genehmigung für Förderung ab 2027 Spiegel
+
+https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLTlMUWNRc1d0dlJXVkhTMkhxT2FBNGFtWXdqa0Uzd2N2NmxTZG1RZEpSR3VtYnd4LVJmc0NQSnpCYl9BYjlUeTZXNWVCa0hTckI1d1UxY2FmU3E1NFJBb25wX1htOWY5eGgtVXUtSEc5bzNuaERaY0ZibnNFdGJldUEtQnQwZDBIaFlESUtIVFZSMmN4MEVKYVFJRzB1VXNfY0M2Qmc1VHdjNFBYM0U0a2pzLUs5RHJqbGhRTTBnNkxVam1hNWxuaDlpUS1xZHBVYmlaZWM0T3FWVGhf?oc=5
 
 
 ## Arbeit und Unternehmen
